@@ -155,6 +155,10 @@ Coming soon, **only on Google Play** (the link will appear here). Android 8.0 or
 One code per computer. On Android the full version is bought inside the app, with Google Play.
 Just want to say thanks? **[☕ Buy the developer a coffee](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (card, any amount) or **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. In the Android app: Settings › Support ♥ › ☕ (€1.99, through Google Play).
 
+### 🙏 Thanks
+
+A big thank you to **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), who contributed his experience and his pedals to testing PatchPilot.
+
 ### 💬 What to say to the coach: examples
 
 Write the way you'd talk to a guitarist friend: no knob or effect names needed.
@@ -367,6 +371,10 @@ viene ancora **riconosciuto**, ma per comandarlo (lettura delle patch, manopole,
 
 Un codice per ogni computer. Su Android la versione completa si compra dentro l'app, con Google Play.
 Vuoi solo dire grazie? **[☕ Offri un caffè allo sviluppatore](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (carta, importo libero) oppure **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. Nell'app Android: Impostazioni › Sostieni ♥ › ☕ (1,99 €, con Google Play).
+
+### 🙏 Ringraziamenti
+
+Un grande grazie a **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), che ha contribuito con la sua esperienza e i suoi pedali alle prove di PatchPilot.
 
 ### 💬 Cosa dire al coach: esempi
 
