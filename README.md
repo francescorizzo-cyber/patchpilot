@@ -150,7 +150,7 @@ Coming soon, **only on Google Play** (the link will appear here). Android 8.0 or
 1. In PatchPilot open the **Support ♥** page and copy your device code (`PP-ABCD-EFGH`).
 2. Pay **€4.99**:
    - **[💳 Card, Google Pay or Apple Pay (Stripe)](https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01)** — paste the device code: the **unlock code appears right after the payment**.
-   - **[🅿️ PayPal](https://paypal.me/AutoFonicMixer/4.99EUR)** — then write to **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)**: the unlock code arrives by email, usually within a day.
+   - **🅿️ PayPal** — press **Paga con PayPal** in PatchPilot's *Support* page (or use the form on the [website](https://francescorizzo-cyber.github.io/patchpilot/#full)): the unlock code appears right after the payment and also arrives by email.
 
 One code per computer. On Android the full version is bought inside the app, with Google Play.
 Just want to say thanks? **[☕ Buy the developer a coffee](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (card, any amount) or **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. In the Android app: Settings › Support ♥ › ☕ (€1.99, through Google Play).
@@ -369,7 +369,7 @@ viene ancora **riconosciuto**, ma per comandarlo (lettura delle patch, manopole,
 1. In PatchPilot apri la pagina **Sostieni ♥** e copia il codice dispositivo (`PP-ABCD-EFGH`).
 2. Paga **4,99 €**:
    - **[💳 Carta, Google Pay o Apple Pay (Stripe)](https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01)** — incolla il codice dispositivo: il **codice di sblocco appare subito dopo il pagamento**.
-   - **[🅿️ PayPal](https://paypal.me/AutoFonicMixer/4.99EUR)** — poi scrivi ad **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)**: il codice di sblocco arriva per email, di solito entro un giorno.
+   - **🅿️ PayPal** — premi **Paga con PayPal** nella pagina *Sostieni* di PatchPilot (oppure usa il modulo sul [sito](https://francescorizzo-cyber.github.io/patchpilot/it/#full)): il codice di sblocco appare subito dopo il pagamento e arriva anche per email.
 
 Un codice per ogni computer. Su Android la versione completa si compra dentro l'app, con Google Play.
 Vuoi solo dire grazie? **[☕ Offri un caffè allo sviluppatore](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (carta, importo libero) oppure **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. Nell'app Android: Impostazioni › Sostieni ♥ › ☕ (1,99 €, con Google Play).
