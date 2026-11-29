@@ -107,7 +107,7 @@ one click and you help us confirm your model.
 
 The computer program has a **Tester** page: a guided recording that only **listens**. It sends your pedal nothing but
 the standard MIDI identity request, then records what the pedal sends while you change patch and turn a knob.
-Save the file and send it to **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** with brand and model.
+Save the file and send it to **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)** with brand and model.
 
 ## ⬇️ Install
 
@@ -150,10 +150,12 @@ Coming soon, **only on Google Play** (the link will appear here). Android 8.0 or
 1. In PatchPilot open the **Support ♥** page and copy your device code (`PP-ABCD-EFGH`).
 2. Pay **€4.99**:
    - **[💳 Card, Google Pay or Apple Pay (Stripe)](https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01)** — paste the device code: the **unlock code appears right after the payment**.
-   - **[🅿️ PayPal](https://paypal.me/AutoFonicMixer/4.99EUR)** — then write to **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)**: the unlock code arrives by email, usually within a day.
+   - **[🅿️ PayPal](https://paypal.me/AutoFonicMixer/4.99EUR)** — then write to **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)**: the unlock code arrives by email, usually within a day.
 
 One code per computer. On Android the full version is bought inside the app, with Google Play.
 Just want to say thanks? **[☕ Buy the developer a coffee](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (card, any amount) or **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. In the Android app: Settings › Support ♥ › ☕ (€1.99, through Google Play).
+
+Contact: **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)** · Videos: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
 
 ### 🙏 Thanks
 
@@ -324,7 +326,7 @@ un clic e ci aiuti a confermare il tuo modello.
 
 Il programma per computer ha la pagina **Tester**: una registrazione guidata che **ascolta soltanto**. Al pedale manda
 solo la richiesta di identità MIDI standard, poi registra quello che il pedale invia mentre cambi patch e giri una manopola.
-Salva il file e mandalo ad **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** con marca e modello.
+Salva il file e mandalo ad **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)** con marca e modello.
 
 ## ⬇️ Installazione
 
@@ -367,7 +369,7 @@ viene ancora **riconosciuto**, ma per comandarlo (lettura delle patch, manopole,
 1. In PatchPilot apri la pagina **Sostieni ♥** e copia il codice dispositivo (`PP-ABCD-EFGH`).
 2. Paga **4,99 €**:
    - **[💳 Carta, Google Pay o Apple Pay (Stripe)](https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01)** — incolla il codice dispositivo: il **codice di sblocco appare subito dopo il pagamento**.
-   - **[🅿️ PayPal](https://paypal.me/AutoFonicMixer/4.99EUR)** — poi scrivi ad **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)**: il codice di sblocco arriva per email, di solito entro un giorno.
+   - **[🅿️ PayPal](https://paypal.me/AutoFonicMixer/4.99EUR)** — poi scrivi ad **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)**: il codice di sblocco arriva per email, di solito entro un giorno.
 
 Un codice per ogni computer. Su Android la versione completa si compra dentro l'app, con Google Play.
 Vuoi solo dire grazie? **[☕ Offri un caffè allo sviluppatore](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (carta, importo libero) oppure **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. Nell'app Android: Impostazioni › Sostieni ♥ › ☕ (1,99 €, con Google Play).
@@ -445,4 +447,4 @@ canzoni e microfono vengono misurati sul tuo dispositivo. Tutto il resto funzion
 PatchPilot è un progetto indipendente, **non affiliato, approvato o sponsorizzato da Zoom Corporation, Boss/Roland, Valeton, NUX o Line 6**.
 I nomi di marche e modelli sono marchi dei rispettivi proprietari, citati solo per indicare la compatibilità.
 
-Contatti: **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)**
+Contatti: **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)** · Video: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
