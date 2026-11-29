@@ -10,6 +10,7 @@ SITE = "https://francescorizzo-cyber.github.io/patchpilot/"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
 TODAY = datetime.date.today().isoformat()
 RELEASES = "https://github.com/francescorizzo-cyber/patchpilot/releases/latest"
+PLAY = "https://play.google.com/store/apps/details?id=it.rizzo.patchpilot"
 
 STYLE = re.search(r"<style>.*?</style>", open(os.path.join(ROOT, "index.html"), encoding="utf-8").read(), re.S).group(0)
 
@@ -69,47 +70,47 @@ CAP = {
 T = {
     "en": dict(
         lang="en", home=SITE, list_url=SITE + "pedals/", list_dir="pedals", other="it",
-        title="{m} editor for Android, Windows, Mac & Linux – AI tone coach, patch backup | PatchPilot",
-        desc="Free {m} editor: PatchPilot recognises your {m}, backs up your patches and sets the sound you describe — “warmer”, “more reverb”, “80s delay” — right on the pedal. AI coach, offline for simple things and online for complex ones, in 13 languages, tone from a song. Android, Windows, macOS, Linux.",
-        h1="{m} editor and AI tone coach",
+        title="{m} editor for Android, Windows, Mac & Linux – AI tone assistant, patch backup | PatchPilot",
+        desc="Free {m} editor: PatchPilot recognises your {m}, backs up your patches and sets the sound you describe — “warmer”, “more reverb”, “80s delay” — right on the pedal. The AI works offline for simple things and online for complex ones, in 13 languages, tone from a song. Android, Windows, macOS, Linux.",
+        h1="{m} editor with AI: describe the sound",
         lead="Plug your <strong>{m}</strong> into your phone or computer with the USB cable: PatchPilot recognises it, <strong>saves a backup</strong> and lets you <strong>describe the sound</strong> — <span class=say>warmer</span> <span class=say>more reverb</span> <span class=say>80s delay</span> — then sets it on the pedal. No menus, no manual.",
         lead_midi="PatchPilot changes the patch of your <strong>{m}</strong> for every song of your setlist, with standard MIDI messages: in stage mode you see the song in big letters and the pedal follows.",
-        bass=" A bass multi-effects pedal: the coach talks about lows, mids and highs just the same.",
+        bass=" A bass multi-effects pedal: the AI talks about lows, mids and highs just the same.",
         what="What PatchPilot does on the {m}",
         rows=["Recognised by itself", "Reads the patches", "Automatic backup", "PatchPilot sets the sound", "Tuner", "Status"],
         talk="Talk to it",
-        talk_p="With the AI coach, write the way you'd talk to a guitarist friend: <span class=say>70s crunch</span> <span class=say>bright clean for arpeggios</span> <span class=say>too muddy</span> <span class=say>like before but cleaner</span>. Simple things are done by the <strong>offline AI</strong> on the phone, with no internet and for free; complex ones by the <strong>online AI</strong>. In 13 languages: <span class=say>more distorted</span> <span class=say>delay at 120 bpm, dotted eighths</span> <span class=say>turn off the chorus</span> <span class=say>delay mix to 30%</span>.",
+        talk_p="Write to the AI the way you'd talk to a guitarist friend: <span class=say>70s crunch</span> <span class=say>bright clean for arpeggios</span> <span class=say>too muddy</span> <span class=say>like before but cleaner</span>. Simple things are done by the <strong>offline AI</strong> on the phone, with no internet and for free; complex ones by the <strong>online AI</strong>. In 13 languages: <span class=say>more distorted</span> <span class=say>delay at 120 bpm, dotted eighths</span> <span class=say>turn off the chorus</span> <span class=say>delay mix to 30%</span>.",
         safe="Your saved sounds are never overwritten: PatchPilot changes the patch in use, like turning the pedal's own knobs. Factory reset and file deletion are blocked forever.",
-        dl="Download for Windows · Mac · Linux", android="Android: coming soon on Google Play", more="Everything PatchPilot does",
+        dl="Download for Windows · Mac · Linux", android="Android: Google Play", more="Everything PatchPilot does",
         others="Other supported pedals", all="All 37 supported pedals",
-        faq=[("Is there an Android app for the {m}?", "Yes: PatchPilot for Android recognises the {m} as soon as you plug in the USB-C / OTG cable, with the AI sound coach (offline for simple things, online for complex ones) and tone from a song. It is coming soon on Google Play; today PatchPilot runs on Windows, macOS and Linux."),
+        faq=[("Is there an Android app for the {m}?", "Yes: PatchPilot for Android recognises the {m} as soon as you plug in the USB-C / OTG cable, with the AI that sets the sound (offline for simple things, online for complex ones) and tone from a song. It is distributed only on Google Play; PatchPilot also runs on Windows, macOS and Linux."),
              ("Can I back up my {m} patches?", "Yes. {backup}. The backup is a file with date and time that you can export and share."),
              ("Is PatchPilot made by the pedal maker?", "No. PatchPilot is an independent project, not affiliated with Zoom, Boss/Roland, Valeton, NUX or Line 6.")],
-        list_title="Supported pedals: Zoom, Boss, Valeton, NUX, Line 6 – editor and AI tone coach | PatchPilot",
-        list_desc="All 37 pedals PatchPilot supports: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup and AI tone coach.",
+        list_title="Supported pedals: Zoom, Boss, Valeton, NUX, Line 6 – editor and AI tone assistant | PatchPilot",
+        list_desc="All 37 pedals PatchPilot supports: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup and AI tone assistant.",
         list_h1="Supported pedals", list_lead="Choose your pedal to see what PatchPilot does with it.",
         home_name="PatchPilot", indep="PatchPilot is an independent project, not affiliated with ZOOM Corporation, Boss/Roland, Valeton, NUX or Line 6. Brand and model names are trademarks of their owners.",
     ),
     "it": dict(
         lang="it", home=SITE + "it/", list_url=SITE + "it/pedali/", list_dir="it/pedali", other="en",
-        title="Editor {m} per Android, Windows, Mac e Linux – coach del suono AI, backup patch | PatchPilot",
-        desc="Editor gratuito per {m}: PatchPilot riconosce il tuo {m}, fa il backup delle patch e imposta il suono che descrivi — «più caldo», «più riverbero», «delay anni '80» — direttamente sul pedale. Coach AI offline per le cose semplici e online per quelle complesse, in 13 lingue, suono da un brano. Android, Windows, macOS, Linux.",
-        h1="Editor {m} e coach del suono con l'AI",
+        title="Editor {m} per Android, Windows, Mac e Linux – assistente del suono AI, backup patch | PatchPilot",
+        desc="Editor gratuito per {m}: PatchPilot riconosce il tuo {m}, fa il backup delle patch e imposta il suono che descrivi — «più caldo», «più riverbero», «delay anni '80» — direttamente sul pedale. AI offline per le cose semplici e online per quelle complesse, in 13 lingue, suono da un brano. Android, Windows, macOS, Linux.",
+        h1="Editor {m} con l'AI: descrivi il suono",
         lead="Collega il tuo <strong>{m}</strong> al telefono o al computer con il cavo USB: PatchPilot lo riconosce, <strong>salva il backup</strong> e ti lascia <strong>descrivere il suono</strong> — <span class=say>più caldo</span> <span class=say>più riverbero</span> <span class=say>delay anni '80</span> — poi lo imposta sul pedale. Niente menu, niente manuale.",
         lead_midi="PatchPilot cambia la patch del tuo <strong>{m}</strong> per ogni brano della scaletta, con i messaggi MIDI standard: in modalità palco vedi il brano a caratteri grandi e il pedale segue.",
-        bass=" È un multieffetto per basso: il coach parla di bassi, medi e alti allo stesso modo.",
+        bass=" È un multieffetto per basso: l'AI parla di bassi, medi e alti allo stesso modo.",
         what="Cosa fa PatchPilot sul {m}",
         rows=["Si riconosce da solo", "Legge le patch", "Backup automatico", "PatchPilot imposta il suono", "Accordatore", "Stato"],
         talk="Parlagli",
-        talk_p="Con il coach AI scrivi come parleresti a un amico chitarrista: <span class=say>crunch anni '70</span> <span class=say>pulito brillante per arpeggi</span> <span class=say>troppo impastato</span> <span class=say>come prima ma più pulito</span>. Le cose semplici le fa l'<strong>AI offline</strong> sul telefono, senza internet e gratis; quelle complesse l'<strong>AI online</strong>. In 13 lingue: <span class=say>più distorto</span> <span class=say>delay a 120 bpm ottavi puntati</span> <span class=say>spegni il chorus</span> <span class=say>Mix del delay al 30%</span>.",
+        talk_p="Scrivi all'AI come parleresti a un amico chitarrista: <span class=say>crunch anni '70</span> <span class=say>pulito brillante per arpeggi</span> <span class=say>troppo impastato</span> <span class=say>come prima ma più pulito</span>. Le cose semplici le fa l'<strong>AI offline</strong> sul telefono, senza internet e gratis; quelle complesse l'<strong>AI online</strong>. In 13 lingue: <span class=say>più distorto</span> <span class=say>delay a 120 bpm ottavi puntati</span> <span class=say>spegni il chorus</span> <span class=say>Mix del delay al 30%</span>.",
         safe="I suoni che hai salvato non vengono mai sovrascritti: PatchPilot cambia la patch in uso, come girare le manopole del pedale. Ripristino di fabbrica e cancellazione di file sono bloccati per sempre.",
-        dl="Scarica per Windows · Mac · Linux", android="Android: presto su Google Play", more="Tutto quello che fa PatchPilot",
+        dl="Scarica per Windows · Mac · Linux", android="Android: Google Play", more="Tutto quello che fa PatchPilot",
         others="Altri pedali supportati", all="Tutti i 37 pedali supportati",
-        faq=[("Esiste un'app Android per il {m}?", "Sì: PatchPilot per Android riconosce il {m} appena colleghi il cavo USB-C / OTG, con il coach del suono AI (offline per le cose semplici, online per quelle complesse) e il suono da un brano. Arriva presto su Google Play; oggi PatchPilot funziona su Windows, macOS e Linux."),
+        faq=[("Esiste un'app Android per il {m}?", "Sì: PatchPilot per Android riconosce il {m} appena colleghi il cavo USB-C / OTG, con l'AI che imposta il suono (offline per le cose semplici, online per quelle complesse) e il suono da un brano. Si scarica solo da Google Play; PatchPilot funziona anche su Windows, macOS e Linux."),
              ("Posso fare il backup delle patch del {m}?", "Sì. {backup}. Il backup è un file con data e ora che puoi esportare e condividere."),
              ("PatchPilot è fatto dal produttore del pedale?", "No. PatchPilot è un progetto indipendente, non collegato a Zoom, Boss/Roland, Valeton, NUX o Line 6.")],
-        list_title="Pedali supportati: Zoom, Boss, Valeton, NUX, Line 6 – editor e coach del suono AI | PatchPilot",
-        list_desc="Tutti i 37 pedali supportati da PatchPilot: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup e coach del suono AI.",
+        list_title="Pedali supportati: Zoom, Boss, Valeton, NUX, Line 6 – editor e assistente del suono AI | PatchPilot",
+        list_desc="Tutti i 37 pedali supportati da PatchPilot: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup e assistente del suono AI.",
         list_h1="Pedali supportati", list_lead="Scegli il tuo pedale per vedere cosa fa PatchPilot.",
         home_name="PatchPilot", indep="PatchPilot è un progetto indipendente, non collegato a ZOOM Corporation, Boss/Roland, Valeton, NUX o Line 6. I nomi di marchi e modelli appartengono ai rispettivi proprietari.",
     ),
@@ -125,6 +126,20 @@ BACKUP_SENTENCE = {
            "fourc": "Al primo collegamento PatchPilot legge tutte le patch e salva il backup", "g": "Al primo collegamento PatchPilot legge tutte le patch e salva il backup",
            "brand": "PatchPilot salva la patch in uso prima di cambiarla", "brand_m": "PatchPilot salva la patch in uso prima di cambiarla", "midi": "Questo pedale riceve solo i cambi patch, quindi non c'è niente da salvare"},
 }
+
+import sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pagine_seo_lingue as _L
+CAP.update(_L.CAP)
+BACKUP_SENTENCE.update(_L.BACKUP_SENTENCE)
+T.update(_L.T(SITE))
+PEDAL_LANGS = ["en", "it", "es", "fr", "de", "pt"]
+NAMES = {"en": "English", "it": "Italiano", "es": "Español", "fr": "Français", "de": "Deutsch", "pt": "Português"}
+
+
+def pdir(lang):
+    return T[lang]["list_dir"]
+
 
 E = html.escape
 
@@ -161,7 +176,7 @@ def head(lang, title, desc, url, alternates, ld):
 def nav(t, other_url, other_label):
     return (f'<nav><div class="in"><img src="{SITE}img/icona.png" width="30" height="30" alt=""><b>PATCHPILOT</b>'
             f'<a href="{t["home"]}">{"Home"}</a><a href="{t["list_url"]}">{t["list_h1"]}</a>'
-            f'<a href="{t["home"]}#senza-ai">{"Coach"}</a><span class="sp"></span><a href="{other_url}">{other_label}</a></div></nav>\n')
+            f'<a href="{t["home"]}#senza-ai">{"AI"}</a><span class="sp"></span><a href="{other_url}">{other_label}</a></div></nav>\n')
 
 
 # Offri un caffè (24/11/2026)
@@ -181,7 +196,7 @@ def foot(t):
 def app_ld(t, url, name_extra):
     return {"@type": "SoftwareApplication", "name": "PatchPilot", "url": url,
             "operatingSystem": "Android, Windows, macOS, Linux", "applicationCategory": "MultimediaApplication",
-            "applicationSubCategory": f"{name_extra} editor and AI tone coach",
+            "applicationSubCategory": f"{name_extra} editor and AI tone assistant",
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
             "downloadUrl": RELEASES, "author": {"@type": "Person", "name": "Francesco Rizzo"},
             "inLanguage": ["en", "it", "es", "fr", "de", "pt", "nl", "pl", "sv", "da", "sl", "hr", "ja"]}
@@ -197,7 +212,7 @@ def pedal_page(lang, name, kind, bass):
     t, cap = T[lang], CAP[lang][kind]
     m = short(name)
     s = slug(name)
-    url = SITE + ("pedals/" if lang == "en" else "it/pedali/") + s + "/"
+    url = SITE + pdir(lang) + "/" + s + "/"
     other = SITE + ("it/pedali/" if lang == "en" else "pedals/") + s + "/"
     faqs = [(q.format(m=m), a.format(m=m, backup=BACKUP_SENTENCE[lang][kind])) for q, a in t["faq"]]
     ld = {"@context": "https://schema.org", "@graph": [
@@ -208,14 +223,14 @@ def pedal_page(lang, name, kind, bass):
             {"@type": "ListItem", "position": 3, "name": name, "item": url}]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
     ]}
-    alts = [("en", SITE + "pedals/" + s + "/"), ("it", SITE + "it/pedali/" + s + "/"), ("x-default", SITE + "pedals/" + s + "/")]
+    alts = [(l, SITE + pdir(l) + "/" + s + "/") for l in PEDAL_LANGS] + [("x-default", SITE + "pedals/" + s + "/")]
     out = [head(lang, t["title"].format(m=m), t["desc"].format(m=m), url, alts, ld),
            nav(t, other, "Italiano" if lang == "en" else "English"),
            '<div class="hero"><div class="in">',
            f'<p class="k"><a href="{t["list_url"]}">{t["list_h1"]}</a> › {E(name)}</p>',
            f'<h1>{E(t["h1"].format(m=name))}</h1>',
            f'<p class="lead">{(t["lead_midi"] if kind == "midi" else t["lead"]).format(m=E(m))}{t["bass"] if bass else ""}</p>',
-           f'<div class="btns"><a class="btn" href="{RELEASES}">{t["dl"]}</a><span class="btn o">{t["android"]}</span><a class="btn o" href="{t["home"]}">{t["more"]}</a></div>',
+           f'<div class="btns"><a class="btn" href="{RELEASES}">{t["dl"]}</a><a class="btn o" href="{PLAY}">{t["android"]}</a><a class="btn o" href="{t["home"]}">{t["more"]}</a></div>',
            '</div></div>\n<main>',
            f'<h2>{E(t["what"].format(m=m))}</h2>',
            '<div class="tw"><table>']
@@ -230,7 +245,8 @@ def pedal_page(lang, name, kind, bass):
     out.append(f'<h2>{t["others"]}</h2><p>' + " · ".join(
         f'<a href="{t["list_url"]}{slug(n)}/">{E(n)}</a>' for n, _, _ in PEDALS if n != name) + "</p>")
     out.append(foot(t))
-    write(("pedals/" if lang == "en" else "it/pedali/") + s, "\n".join(out))
+    out.insert(-1, '<p class="note">🌍 ' + " · ".join(f'<a href="{u}" hreflang="{l}">{NAMES[l]}</a>' for l, u in alts if l in NAMES) + '</p>')
+    write(pdir(lang) + "/" + s, "\n".join(out))
     return url
 
 
@@ -240,7 +256,7 @@ def list_page(lang):
     other = SITE + ("it/pedali/" if lang == "en" else "pedals/")
     ld = {"@context": "https://schema.org", "@graph": [app_ld(t, url, "Zoom, Boss, Valeton, NUX"),
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "url": url + slug(n) + "/"} for i, (n, _, _) in enumerate(PEDALS)]}]}
-    alts = [("en", SITE + "pedals/"), ("it", SITE + "it/pedali/"), ("x-default", SITE + "pedals/")]
+    alts = [(l, SITE + pdir(l) + "/") for l in PEDAL_LANGS] + [("x-default", SITE + "pedals/")]
     out = [head(lang, t["list_title"], t["list_desc"], url, alts, ld), nav(t, other, "Italiano" if lang == "en" else "English"),
            f'<div class="hero"><div class="in"><h1>{t["list_h1"]}</h1><p class="lead">{t["list_lead"]}</p></div></div>\n<main>',
            '<div class="tw"><table>', f'<tr><th>{t["list_h1"]}</th><th>{t["rows"][3]}</th><th>{t["rows"][5]}</th></tr>']
@@ -294,7 +310,7 @@ EXTRA = {
     "sl": ("Poglej, kako deluje: enako z vsemi pedali, ki se povežejo", "🙋 Imaš pedal Zoom, Boss, Valeton ali NUX? Postani preizkuševalec: 5 minut in polna različica v dar."),
     "ja": ("動作を見る：接続できるすべてのペダルで同じように使えます", "🙋 Zoom・Boss・Valeton・NUX のペダルをお持ちですか？テスターになると、5分でフルバージョンを無料でプレゼント。"),
 }
-VIDEO = "QWVtaYc4J7A"
+VIDEO = "INAwjF8D9zw"
 TESTS = "https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"
 
 
@@ -331,10 +347,11 @@ def lang_page(code):
     url = SITE + code + "/"
     alts = [("en", SITE), ("it", SITE + "it/")] + [(c, SITE + c + "/") for c in LANG_PAGES] + [("x-default", SITE)]
     ld = {"@context": "https://schema.org", **app_ld(None, url, "Zoom, Boss, Valeton, NUX"), "description": short_d, "inLanguage": code}
-    t = dict(home=url, list_url=SITE + "pedals/", list_h1=d["pedals"], indep="Zoom, Boss, Valeton, NUX, Line 6: trademarks of their owners. PatchPilot is an independent project.")
+    plist = SITE + pdir(code) + "/" if code in T else SITE + "pedals/"
+    t = dict(home=url, list_url=plist, list_h1=d["pedals"], indep="Zoom, Boss, Valeton, NUX, Line 6: trademarks of their owners. PatchPilot is an independent project.")
     out = [head(code, d["title"], short_d, url, alts, ld), nav(t, SITE, "English"),
            f'<div class="hero"><div class="in"><p class="k">{d["h"]}</p><h1>{E(short_d)}</h1>',
-           f'<div class="btns"><a class="btn" href="{RELEASES}">{d["dl"]}</a><span class="btn o">{d["android"]}</span><a class="btn o" href="{SITE}pedals/">{d["pedals"]}</a></div>',
+           f'<div class="btns"><a class="btn" href="{RELEASES}">{d["dl"]}</a><a class="btn o" href="{PLAY}">Android: Google Play</a><a class="btn o" href="{plist}">{d["pedals"]}</a></div>',
            f'<img class="shot" src="{SITE}img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg" width="1100" height="800" alt="PatchPilot"></div></div>\n<main>',
            f'<h2>▶️ {E(EXTRA[code][0])}</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VIDEO}" title="PatchPilot" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>',
            f'<div class="gal"><figure><img src="{SITE}img/android-092-chat-en.jpg" width="540" height="960" loading="lazy" alt="PatchPilot Android"></figure>'
@@ -354,7 +371,7 @@ def sitemap(urls):
 if __name__ == "__main__":
     urls = [SITE, SITE + "it/"]
     urls += [lang_page(c) for c in LANG_PAGES]
-    for lang in ("en", "it"):
+    for lang in PEDAL_LANGS:
         urls.append(list_page(lang))
         urls += [pedal_page(lang, n, k, b) for n, k, b in PEDALS]
     urls += [SITE + "libreria/", SITE + "it/libreria/", SITE + "privacy.html"]
