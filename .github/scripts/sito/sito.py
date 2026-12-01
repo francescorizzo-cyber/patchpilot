@@ -319,7 +319,7 @@ def page(lang):
     w(CSS.strip())
     w('</head>\n<body>')
     nav = "".join(f'<a href="{h}">{t}</a>' for h, t in d["nav"])
-    w(f'<nav><div class="in"><img src="{p}img/icona.png" width="30" height="30" alt=""><b>PATCHPILOT</b>{nav}<span class="sp"></span><a href="{d["other"][0]}">{d["other"][1]}</a></div></nav>')
+    w(f'<nav><div class="in"><img src="{p}img/icona.png" width="30" height="30" alt=""><b>PEDALCHAT</b>{nav}<span class="sp"></span><a href="{d["other"][0]}">{d["other"][1]}</a></div></nav>')
     w('<div class="hero"><div class="in">')
     w(f'<p class="k">{d["kicker"]}</p>\n<h1>{html.escape(d["h1"])}</h1>\n<p class="lead">{d["lead"]}</p>')
     w(f'<div class="btns">\n<a class="btn" href="{GH}/releases/latest">{d["b_dl"]}</a>\n<span class="btn o">{d["b_play"]}</span>\n<a class="btn p" href="#full">{d["b_full"]}</a>\n<a class="btn o" href="{GH}/blob/main/{d["testurl"]}">{d["b_test"]}</a>\n</div>')

@@ -174,7 +174,7 @@ def head(lang, title, desc, url, alternates, ld):
 
 
 def nav(t, other_url, other_label):
-    return (f'<nav><div class="in"><img src="{SITE}img/icona.png" width="30" height="30" alt=""><b>PATCHPILOT</b>'
+    return (f'<nav><div class="in"><img src="{SITE}img/icona.png" width="30" height="30" alt=""><b>PEDALCHAT</b>'
             f'<a href="{t["home"]}">{"Home"}</a><a href="{t["list_url"]}">{t["list_h1"]}</a>'
             f'<a href="{t["home"]}#senza-ai">{"AI"}</a><span class="sp"></span><a href="{other_url}">{other_label}</a></div></nav>\n')
 
