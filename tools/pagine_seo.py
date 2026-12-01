@@ -70,61 +70,61 @@ CAP = {
 T = {
     "en": dict(
         lang="en", home=SITE, list_url=SITE + "pedals/", list_dir="pedals", other="it",
-        title="{m} editor for Android, Windows, Mac & Linux – AI tone assistant, patch backup | PatchPilot",
-        desc="Free {m} editor: PatchPilot recognises your {m}, backs up your patches and sets the sound you describe — “warmer”, “more reverb”, “80s delay” — right on the pedal. The AI works offline for simple things and online for complex ones, in 13 languages, tone from a song. Android, Windows, macOS, Linux.",
+        title="{m} editor for Android, Windows, Mac & Linux – AI tone assistant, patch backup | PedalChat",
+        desc="Free {m} editor: PedalChat recognises your {m}, backs up your patches and sets the sound you describe — “warmer”, “more reverb”, “80s delay” — right on the pedal. The AI works offline for simple things and online for complex ones, in 13 languages, tone from a song. Android, Windows, macOS, Linux.",
         h1="{m} editor with AI: describe the sound",
-        lead="Plug your <strong>{m}</strong> into your phone or computer with the USB cable: PatchPilot recognises it, <strong>saves a backup</strong> and lets you <strong>describe the sound</strong> — <span class=say>warmer</span> <span class=say>more reverb</span> <span class=say>80s delay</span> — then sets it on the pedal. No menus, no manual.",
-        lead_midi="PatchPilot changes the patch of your <strong>{m}</strong> for every song of your setlist, with standard MIDI messages: in stage mode you see the song in big letters and the pedal follows.",
+        lead="Plug your <strong>{m}</strong> into your phone or computer with the USB cable: PedalChat recognises it, <strong>saves a backup</strong> and lets you <strong>describe the sound</strong> — <span class=say>warmer</span> <span class=say>more reverb</span> <span class=say>80s delay</span> — then sets it on the pedal. No menus, no manual.",
+        lead_midi="PedalChat changes the patch of your <strong>{m}</strong> for every song of your setlist, with standard MIDI messages: in stage mode you see the song in big letters and the pedal follows.",
         bass=" A bass multi-effects pedal: the AI talks about lows, mids and highs just the same.",
-        what="What PatchPilot does on the {m}",
-        rows=["Recognised by itself", "Reads the patches", "Automatic backup", "PatchPilot sets the sound", "Tuner", "Status"],
+        what="What PedalChat does on the {m}",
+        rows=["Recognised by itself", "Reads the patches", "Automatic backup", "PedalChat sets the sound", "Tuner", "Status"],
         talk="Talk to it",
         talk_p="Write to the AI the way you'd talk to a guitarist friend: <span class=say>70s crunch</span> <span class=say>bright clean for arpeggios</span> <span class=say>too muddy</span> <span class=say>like before but cleaner</span>. Simple things are done by the <strong>offline AI</strong> on the phone, with no internet and for free; complex ones by the <strong>online AI</strong>. In 13 languages: <span class=say>more distorted</span> <span class=say>delay at 120 bpm, dotted eighths</span> <span class=say>turn off the chorus</span> <span class=say>delay mix to 30%</span>.",
-        safe="Your saved sounds are never overwritten: PatchPilot changes the patch in use, like turning the pedal's own knobs. Factory reset and file deletion are blocked forever.",
-        dl="Download for Windows · Mac · Linux", android="Android: Google Play", more="Everything PatchPilot does",
+        safe="Your saved sounds are never overwritten: PedalChat changes the patch in use, like turning the pedal's own knobs. Factory reset and file deletion are blocked forever.",
+        dl="Download for Windows · Mac · Linux", android="Android: Google Play", more="Everything PedalChat does",
         others="Other supported pedals", all="All 37 supported pedals",
-        faq=[("Is there an Android app for the {m}?", "Yes: PatchPilot for Android recognises the {m} as soon as you plug in the USB-C / OTG cable, with the AI that sets the sound (offline for simple things, online for complex ones) and tone from a song. It is distributed only on Google Play; PatchPilot also runs on Windows, macOS and Linux."),
+        faq=[("Is there an Android app for the {m}?", "Yes: PedalChat for Android recognises the {m} as soon as you plug in the USB-C / OTG cable, with the AI that sets the sound (offline for simple things, online for complex ones) and tone from a song. It is distributed only on Google Play; PedalChat also runs on Windows, macOS and Linux."),
              ("Can I back up my {m} patches?", "Yes. {backup}. The backup is a file with date and time that you can export and share."),
-             ("Is PatchPilot made by the pedal maker?", "No. PatchPilot is an independent project, not affiliated with Zoom, Boss/Roland, Valeton, NUX or Line 6.")],
-        list_title="Supported pedals: Zoom, Boss, Valeton, NUX, Line 6 – editor and AI tone assistant | PatchPilot",
-        list_desc="All 37 pedals PatchPilot supports: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup and AI tone assistant.",
-        list_h1="Supported pedals", list_lead="Choose your pedal to see what PatchPilot does with it.",
-        home_name="PatchPilot", indep="PatchPilot is an independent project, not affiliated with ZOOM Corporation, Boss/Roland, Valeton, NUX or Line 6. Brand and model names are trademarks of their owners.",
+             ("Is PedalChat made by the pedal maker?", "No. PedalChat is an independent project, not affiliated with Zoom, Boss/Roland, Valeton, NUX or Line 6.")],
+        list_title="Supported pedals: Zoom, Boss, Valeton, NUX, Line 6 – editor and AI tone assistant | PedalChat",
+        list_desc="All 37 pedals PedalChat supports: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup and AI tone assistant.",
+        list_h1="Supported pedals", list_lead="Choose your pedal to see what PedalChat does with it.",
+        home_name="PedalChat", indep="PedalChat is an independent project, not affiliated with ZOOM Corporation, Boss/Roland, Valeton, NUX or Line 6. Brand and model names are trademarks of their owners.",
     ),
     "it": dict(
         lang="it", home=SITE + "it/", list_url=SITE + "it/pedali/", list_dir="it/pedali", other="en",
-        title="Editor {m} per Android, Windows, Mac e Linux – assistente del suono AI, backup patch | PatchPilot",
-        desc="Editor gratuito per {m}: PatchPilot riconosce il tuo {m}, fa il backup delle patch e imposta il suono che descrivi — «più caldo», «più riverbero», «delay anni '80» — direttamente sul pedale. AI offline per le cose semplici e online per quelle complesse, in 13 lingue, suono da un brano. Android, Windows, macOS, Linux.",
+        title="Editor {m} per Android, Windows, Mac e Linux – assistente del suono AI, backup patch | PedalChat",
+        desc="Editor gratuito per {m}: PedalChat riconosce il tuo {m}, fa il backup delle patch e imposta il suono che descrivi — «più caldo», «più riverbero», «delay anni '80» — direttamente sul pedale. AI offline per le cose semplici e online per quelle complesse, in 13 lingue, suono da un brano. Android, Windows, macOS, Linux.",
         h1="Editor {m} con l'AI: descrivi il suono",
-        lead="Collega il tuo <strong>{m}</strong> al telefono o al computer con il cavo USB: PatchPilot lo riconosce, <strong>salva il backup</strong> e ti lascia <strong>descrivere il suono</strong> — <span class=say>più caldo</span> <span class=say>più riverbero</span> <span class=say>delay anni '80</span> — poi lo imposta sul pedale. Niente menu, niente manuale.",
-        lead_midi="PatchPilot cambia la patch del tuo <strong>{m}</strong> per ogni brano della scaletta, con i messaggi MIDI standard: in modalità palco vedi il brano a caratteri grandi e il pedale segue.",
+        lead="Collega il tuo <strong>{m}</strong> al telefono o al computer con il cavo USB: PedalChat lo riconosce, <strong>salva il backup</strong> e ti lascia <strong>descrivere il suono</strong> — <span class=say>più caldo</span> <span class=say>più riverbero</span> <span class=say>delay anni '80</span> — poi lo imposta sul pedale. Niente menu, niente manuale.",
+        lead_midi="PedalChat cambia la patch del tuo <strong>{m}</strong> per ogni brano della scaletta, con i messaggi MIDI standard: in modalità palco vedi il brano a caratteri grandi e il pedale segue.",
         bass=" È un multieffetto per basso: l'AI parla di bassi, medi e alti allo stesso modo.",
-        what="Cosa fa PatchPilot sul {m}",
-        rows=["Si riconosce da solo", "Legge le patch", "Backup automatico", "PatchPilot imposta il suono", "Accordatore", "Stato"],
+        what="Cosa fa PedalChat sul {m}",
+        rows=["Si riconosce da solo", "Legge le patch", "Backup automatico", "PedalChat imposta il suono", "Accordatore", "Stato"],
         talk="Parlagli",
         talk_p="Scrivi all'AI come parleresti a un amico chitarrista: <span class=say>crunch anni '70</span> <span class=say>pulito brillante per arpeggi</span> <span class=say>troppo impastato</span> <span class=say>come prima ma più pulito</span>. Le cose semplici le fa l'<strong>AI offline</strong> sul telefono, senza internet e gratis; quelle complesse l'<strong>AI online</strong>. In 13 lingue: <span class=say>più distorto</span> <span class=say>delay a 120 bpm ottavi puntati</span> <span class=say>spegni il chorus</span> <span class=say>Mix del delay al 30%</span>.",
-        safe="I suoni che hai salvato non vengono mai sovrascritti: PatchPilot cambia la patch in uso, come girare le manopole del pedale. Ripristino di fabbrica e cancellazione di file sono bloccati per sempre.",
-        dl="Scarica per Windows · Mac · Linux", android="Android: Google Play", more="Tutto quello che fa PatchPilot",
+        safe="I suoni che hai salvato non vengono mai sovrascritti: PedalChat cambia la patch in uso, come girare le manopole del pedale. Ripristino di fabbrica e cancellazione di file sono bloccati per sempre.",
+        dl="Scarica per Windows · Mac · Linux", android="Android: Google Play", more="Tutto quello che fa PedalChat",
         others="Altri pedali supportati", all="Tutti i 37 pedali supportati",
-        faq=[("Esiste un'app Android per il {m}?", "Sì: PatchPilot per Android riconosce il {m} appena colleghi il cavo USB-C / OTG, con l'AI che imposta il suono (offline per le cose semplici, online per quelle complesse) e il suono da un brano. Si scarica solo da Google Play; PatchPilot funziona anche su Windows, macOS e Linux."),
+        faq=[("Esiste un'app Android per il {m}?", "Sì: PedalChat per Android riconosce il {m} appena colleghi il cavo USB-C / OTG, con l'AI che imposta il suono (offline per le cose semplici, online per quelle complesse) e il suono da un brano. Si scarica solo da Google Play; PedalChat funziona anche su Windows, macOS e Linux."),
              ("Posso fare il backup delle patch del {m}?", "Sì. {backup}. Il backup è un file con data e ora che puoi esportare e condividere."),
-             ("PatchPilot è fatto dal produttore del pedale?", "No. PatchPilot è un progetto indipendente, non collegato a Zoom, Boss/Roland, Valeton, NUX o Line 6.")],
-        list_title="Pedali supportati: Zoom, Boss, Valeton, NUX, Line 6 – editor e assistente del suono AI | PatchPilot",
-        list_desc="Tutti i 37 pedali supportati da PatchPilot: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup e assistente del suono AI.",
-        list_h1="Pedali supportati", list_lead="Scegli il tuo pedale per vedere cosa fa PatchPilot.",
-        home_name="PatchPilot", indep="PatchPilot è un progetto indipendente, non collegato a ZOOM Corporation, Boss/Roland, Valeton, NUX o Line 6. I nomi di marchi e modelli appartengono ai rispettivi proprietari.",
+             ("PedalChat è fatto dal produttore del pedale?", "No. PedalChat è un progetto indipendente, non collegato a Zoom, Boss/Roland, Valeton, NUX o Line 6.")],
+        list_title="Pedali supportati: Zoom, Boss, Valeton, NUX, Line 6 – editor e assistente del suono AI | PedalChat",
+        list_desc="Tutti i 37 pedali supportati da PedalChat: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup e assistente del suono AI.",
+        list_h1="Pedali supportati", list_lead="Scegli il tuo pedale per vedere cosa fa PedalChat.",
+        home_name="PedalChat", indep="PedalChat è un progetto indipendente, non collegato a ZOOM Corporation, Boss/Roland, Valeton, NUX o Line 6. I nomi di marchi e modelli appartengono ai rispettivi proprietari.",
     ),
 }
 
 BACKUP_SENTENCE = {
-    "en": {"classic_t": "PatchPilot reads all 50 patches and saves a backup at every connection", "classic": "PatchPilot reads all the patches and saves a backup at every connection",
-           "plus": "At the first connection PatchPilot reads all the patches and saves a backup", "four": "At the first connection PatchPilot reads all the patches and saves a backup",
-           "fourc": "At the first connection PatchPilot reads all the patches and saves a backup", "g": "At the first connection PatchPilot reads all the patches and saves a backup",
-           "brand": "PatchPilot saves the patch in use before changing it", "brand_m": "PatchPilot saves the patch in use before changing it", "midi": "This pedal only receives patch changes, so there is nothing to back up"},
-    "it": {"classic_t": "PatchPilot legge tutte le 50 patch e salva il backup a ogni collegamento", "classic": "PatchPilot legge tutte le patch e salva il backup a ogni collegamento",
-           "plus": "Al primo collegamento PatchPilot legge tutte le patch e salva il backup", "four": "Al primo collegamento PatchPilot legge tutte le patch e salva il backup",
-           "fourc": "Al primo collegamento PatchPilot legge tutte le patch e salva il backup", "g": "Al primo collegamento PatchPilot legge tutte le patch e salva il backup",
-           "brand": "PatchPilot salva la patch in uso prima di cambiarla", "brand_m": "PatchPilot salva la patch in uso prima di cambiarla", "midi": "Questo pedale riceve solo i cambi patch, quindi non c'è niente da salvare"},
+    "en": {"classic_t": "PedalChat reads all 50 patches and saves a backup at every connection", "classic": "PedalChat reads all the patches and saves a backup at every connection",
+           "plus": "At the first connection PedalChat reads all the patches and saves a backup", "four": "At the first connection PedalChat reads all the patches and saves a backup",
+           "fourc": "At the first connection PedalChat reads all the patches and saves a backup", "g": "At the first connection PedalChat reads all the patches and saves a backup",
+           "brand": "PedalChat saves the patch in use before changing it", "brand_m": "PedalChat saves the patch in use before changing it", "midi": "This pedal only receives patch changes, so there is nothing to back up"},
+    "it": {"classic_t": "PedalChat legge tutte le 50 patch e salva il backup a ogni collegamento", "classic": "PedalChat legge tutte le patch e salva il backup a ogni collegamento",
+           "plus": "Al primo collegamento PedalChat legge tutte le patch e salva il backup", "four": "Al primo collegamento PedalChat legge tutte le patch e salva il backup",
+           "fourc": "Al primo collegamento PedalChat legge tutte le patch e salva il backup", "g": "Al primo collegamento PedalChat legge tutte le patch e salva il backup",
+           "brand": "PedalChat salva la patch in uso prima di cambiarla", "brand_m": "PedalChat salva la patch in uso prima di cambiarla", "midi": "Questo pedale riceve solo i cambi patch, quindi non c'è niente da salvare"},
 }
 
 import sys as _sys
@@ -161,7 +161,7 @@ def head(lang, title, desc, url, alternates, ld):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg">
-<meta property="og:site_name" content="PatchPilot">
+<meta property="og:site_name" content="PedalChat">
 <meta property="og:url" content="{url}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -194,7 +194,7 @@ def foot(t):
 
 
 def app_ld(t, url, name_extra):
-    return {"@type": "SoftwareApplication", "name": "PatchPilot", "url": url,
+    return {"@type": "SoftwareApplication", "name": "PedalChat", "url": url,
             "operatingSystem": "Android, Windows, macOS, Linux", "applicationCategory": "MultimediaApplication",
             "applicationSubCategory": f"{name_extra} editor and AI tone assistant",
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
@@ -218,7 +218,7 @@ def pedal_page(lang, name, kind, bass):
     ld = {"@context": "https://schema.org", "@graph": [
         app_ld(t, url, m),
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "PatchPilot", "item": t["home"]},
+            {"@type": "ListItem", "position": 1, "name": "PedalChat", "item": t["home"]},
             {"@type": "ListItem", "position": 2, "name": t["list_h1"], "item": t["list_url"]},
             {"@type": "ListItem", "position": 3, "name": name, "item": url}]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
@@ -272,28 +272,28 @@ def list_page(lang):
 
 LANG_PAGES = {
     "es": dict(name="Español", h="Editor para pedales multiefectos con IA", dl="Descargar para Windows · Mac · Linux", android="Android: muy pronto en Google Play", pedals="Pedales compatibles",
-               title="PatchPilot – editor de pedales Zoom, Boss, Valeton, NUX con IA: di el sonido y se ajusta en el pedal", sec="Español"),
+               title="PedalChat – editor de pedales Zoom, Boss, Valeton, NUX con IA: di el sonido y se ajusta en el pedal", sec="Español"),
     "fr": dict(name="Français", h="Éditeur de pédales multi-effets avec IA", dl="Télécharger pour Windows · Mac · Linux", android="Android : bientôt sur Google Play", pedals="Pédales compatibles",
-               title="PatchPilot – éditeur pour pédales Zoom, Boss, Valeton, NUX avec IA : décris le son, il se règle sur la pédale", sec="Français"),
+               title="PedalChat – éditeur pour pédales Zoom, Boss, Valeton, NUX avec IA : décris le son, il se règle sur la pédale", sec="Français"),
     "de": dict(name="Deutsch", h="Editor für Multieffektpedale mit KI", dl="Download für Windows · Mac · Linux", android="Android: bald bei Google Play", pedals="Unterstützte Pedale",
-               title="PatchPilot – Editor für Zoom-, Boss-, Valeton- und NUX-Pedale mit KI: Sound beschreiben, das Pedal stellt sich ein", sec="Deutsch"),
+               title="PedalChat – Editor für Zoom-, Boss-, Valeton- und NUX-Pedale mit KI: Sound beschreiben, das Pedal stellt sich ein", sec="Deutsch"),
     "pt": dict(name="Português", h="Editor de pedaleiras multiefeitos com IA", dl="Baixar para Windows · Mac · Linux", android="Android: em breve no Google Play", pedals="Pedaleiras compatíveis",
-               title="PatchPilot – editor de pedaleiras Zoom, Boss, Valeton, NUX com IA: diga o som e ele se ajusta na pedaleira", sec="Português"),
+               title="PedalChat – editor de pedaleiras Zoom, Boss, Valeton, NUX com IA: diga o som e ele se ajusta na pedaleira", sec="Português"),
     # (27/11/2026) Nuove lingue, come l'app
     "nl": dict(name="Nederlands", h="Editor voor multi-effectpedalen met AI", dl="Download voor Windows · Linux", android="Android: binnenkort op Google Play", pedals="Ondersteunde pedalen",
-               title="PatchPilot – editor voor Zoom-, Boss-, Valeton- en NUX-pedalen met AI: beschrijf de sound, het pedaal stelt zich in", sec="Nederlands"),
+               title="PedalChat – editor voor Zoom-, Boss-, Valeton- en NUX-pedalen met AI: beschrijf de sound, het pedaal stelt zich in", sec="Nederlands"),
     "pl": dict(name="Polski", h="Edytor multiefektów gitarowych z AI", dl="Pobierz dla Windows · Linux", android="Android: wkrótce w Google Play", pedals="Obsługiwane urządzenia",
-               title="PatchPilot – edytor efektów Zoom, Boss, Valeton, NUX z AI: opisz brzmienie, a efekt ustawi się sam", sec="Polski"),
+               title="PedalChat – edytor efektów Zoom, Boss, Valeton, NUX z AI: opisz brzmienie, a efekt ustawi się sam", sec="Polski"),
     "sv": dict(name="Svenska", h="Redigerare för multieffektpedaler med AI", dl="Ladda ner för Windows · Linux", android="Android: snart på Google Play", pedals="Pedaler som stöds",
-               title="PatchPilot – redigerare för Zoom-, Boss-, Valeton- och NUX-pedaler med AI: beskriv ljudet, pedalen ställer in sig", sec="Svenska"),
+               title="PedalChat – redigerare för Zoom-, Boss-, Valeton- och NUX-pedaler med AI: beskriv ljudet, pedalen ställer in sig", sec="Svenska"),
     "da": dict(name="Dansk", h="Editor til multieffektpedaler med AI", dl="Download til Windows · Linux", android="Android: snart på Google Play", pedals="Understøttede pedaler",
-               title="PatchPilot – editor til Zoom-, Boss-, Valeton- og NUX-pedaler med AI: beskriv lyden, pedalen indstiller sig", sec="Dansk"),
+               title="PedalChat – editor til Zoom-, Boss-, Valeton- og NUX-pedaler med AI: beskriv lyden, pedalen indstiller sig", sec="Dansk"),
     "hr": dict(name="Hrvatski", h="Uređivač multiefekt pedala s AI-jem", dl="Preuzmi za Windows · Linux", android="Android: uskoro na Google Playu", pedals="Podržani pedali",
-               title="PatchPilot – uređivač Zoom, Boss, Valeton i NUX pedala s AI-jem: opiši zvuk, pedal se sam podesi", sec="Hrvatski"),
+               title="PedalChat – uređivač Zoom, Boss, Valeton i NUX pedala s AI-jem: opiši zvuk, pedal se sam podesi", sec="Hrvatski"),
     "sl": dict(name="Slovenščina", h="Urejevalnik multiefektnih pedalov z AI", dl="Prenos za Windows · Linux", android="Android: kmalu na Google Play", pedals="Podprti pedali",
-               title="PatchPilot – urejevalnik pedalov Zoom, Boss, Valeton in NUX z AI: opiši zvok, pedal se nastavi sam", sec="Slovenščina"),
+               title="PedalChat – urejevalnik pedalov Zoom, Boss, Valeton in NUX z AI: opiši zvok, pedal se nastavi sam", sec="Slovenščina"),
     "ja": dict(name="日本語", h="AI搭載マルチエフェクター・エディター", dl="Windows · Linux 版をダウンロード", android="Android：まもなく Google Play で公開", pedals="対応ペダル",
-               title="PatchPilot – Zoom・Boss・Valeton・NUX ペダル用AIエディター：欲しい音を伝えるとペダルが自動設定", sec="日本語"),
+               title="PedalChat – Zoom・Boss・Valeton・NUX ペダル用AIエディター：欲しい音を伝えるとペダルが自動設定", sec="日本語"),
 }
 
 # (27/11/2026) Video, screenshot Android e invito ai tester, in ogni lingua
@@ -348,14 +348,14 @@ def lang_page(code):
     alts = [("en", SITE), ("it", SITE + "it/")] + [(c, SITE + c + "/") for c in LANG_PAGES] + [("x-default", SITE)]
     ld = {"@context": "https://schema.org", **app_ld(None, url, "Zoom, Boss, Valeton, NUX"), "description": short_d, "inLanguage": code}
     plist = SITE + pdir(code) + "/" if code in T else SITE + "pedals/"
-    t = dict(home=url, list_url=plist, list_h1=d["pedals"], indep="Zoom, Boss, Valeton, NUX, Line 6: trademarks of their owners. PatchPilot is an independent project.")
+    t = dict(home=url, list_url=plist, list_h1=d["pedals"], indep="Zoom, Boss, Valeton, NUX, Line 6: trademarks of their owners. PedalChat is an independent project.")
     out = [head(code, d["title"], short_d, url, alts, ld), nav(t, SITE, "English"),
            f'<div class="hero"><div class="in"><p class="k">{d["h"]}</p><h1>{E(short_d)}</h1>',
            f'<div class="btns"><a class="btn" href="{RELEASES}">{d["dl"]}</a><a class="btn o" href="{PLAY}">Android: Google Play</a><a class="btn o" href="{plist}">{d["pedals"]}</a></div>',
-           f'<img class="shot" src="{SITE}img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg" width="1100" height="800" alt="PatchPilot"></div></div>\n<main>',
-           f'<h2>▶️ {E(EXTRA[code][0])}</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VIDEO}" title="PatchPilot" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>',
-           f'<div class="gal"><figure><img src="{SITE}img/android-092-chat-en.jpg" width="540" height="960" loading="lazy" alt="PatchPilot Android"></figure>'
-           f'<figure><img src="{SITE}img/android-092-fx-en.jpg" width="540" height="960" loading="lazy" alt="PatchPilot Android"></figure></div>',
+           f'<img class="shot" src="{SITE}img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg" width="1100" height="800" alt="PedalChat"></div></div>\n<main>',
+           f'<h2>▶️ {E(EXTRA[code][0])}</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VIDEO}" title="PedalChat" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>',
+           f'<div class="gal"><figure><img src="{SITE}img/android-092-chat-en.jpg" width="540" height="960" loading="lazy" alt="PedalChat Android"></figure>'
+           f'<figure><img src="{SITE}img/android-092-fx-en.jpg" width="540" height="960" loading="lazy" alt="PedalChat Android"></figure></div>',
            f'<p class="note"><a href="{TESTS}"><strong>{E(EXTRA[code][1])}</strong></a></p>',
            md_to_html(full), foot(t)]
     write(code, "\n".join(out))

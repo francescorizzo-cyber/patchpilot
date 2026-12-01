@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Follow the [5-minute test guide](https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md) first. · Prima segui la [guida di prova in 5 minuti](https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#italiano).
-        PatchPilot never saves over your patches and never resets or deletes anything. · PatchPilot non salva mai sopra le tue patch e non ripristina né cancella niente.
+        PedalChat never saves over your patches and never resets or deletes anything. · PedalChat non salva mai sopra le tue patch e non ripristina né cancella niente.
         📧 Send the MIDI log (**Registro → Condividi registro**) to autofonic.mixer@gmail.com, or attach it here. · Manda il registro MIDI ad autofonic.mixer@gmail.com, o allegalo qui.
         🙏 G6, G11 and B6 owners: your log is especially precious! · Chi ha G6, G11 o B6: il vostro registro è preziosissimo!
   - type: dropdown
@@ -37,7 +37,7 @@ body:
         - label: "Effects and parameters correct / Effetti e parametri giusti (Editor)"
         - label: "Effect names from .ZD2 files / Nomi effetti dai file .ZD2"
         - label: "Tuner / Accordatore"
-        - label: "Knobs moved by PatchPilot change the sound / Le manopole girate da PatchPilot cambiano il suono"
+        - label: "Knobs moved by PedalChat change the sound / Le manopole girate da PedalChat cambiano il suono"
         - label: "Ask for a sound worked on the pedal / «Chiedi un suono» ha funzionato sul pedale"
         - label: "Log shared / Registro condiviso"
   - type: textarea

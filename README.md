@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="immagini/icona.png" width="120" alt="PatchPilot">
+<img src="immagini/icona.png" width="120" alt="PedalChat">
 
-# 🎛️ PatchPilot
+# 🎛️ PedalChat
 
 ### 💬 Chat with your pedal. Tell it the sound you want: it sets itself up.
 #### 🇮🇹 Chatta con il tuo pedale. Digli che suono vuoi: si imposta da solo.
@@ -18,20 +18,20 @@
 
 🌐 **Website:** https://francescorizzo-cyber.github.io/patchpilot/ · 🇮🇹 *[Italiano più sotto](#italiano)*
 
-![PatchPilot](immagini/00_copertina.png)
+![PedalChat](immagini/00_copertina.png)
 
 </div>
 
 > **📱 Android 0.9.2 – chat with your pedal** · 🇮🇹 *chatta con il tuo pedale*
-> ▶️ [Video: PatchPilot – the same on every pedal that connects](https://youtu.be/QWVtaYc4J7A) — your pedal answers in the first person,
+> ▶️ [Video: PedalChat – the same on every pedal that connects](https://youtu.be/QWVtaYc4J7A) — your pedal answers in the first person,
 > every change is **✓ verified on the pedal**, it suggests **only effects your model really has**, **＋ FX** on the screen,
 > 👎 to report a wrong answer, quick commands tailored to your pedal.
 > *Il pedale risponde in prima persona, ogni modifica è **✓ verificata sul pedale**, propone **solo gli effetti che il tuo
 > modello ha davvero**, **＋ FX** sullo schermo, 👎 per segnalare una risposta sbagliata, comandi rapidi adatti al tuo pedale.*
 
 Multi-effects pedals are full of sounds, but getting the one you hear in your head means menus, tiny displays,
-and knowing which of dozens of knobs to turn. **PatchPilot does that part for you.** You plug in the cable and
-write what you want — *“warm blues crunch”*, *“less reverb, more presence for the solo”* — and PatchPilot
+and knowing which of dozens of knobs to turn. **PedalChat does that part for you.** You plug in the cable and
+write what you want — *“warm blues crunch”*, *“less reverb, more presence for the solo”* — and PedalChat
 chooses the effects, sets the knobs **on your pedal** and tells you in one line what it did.
 
 You don't need to know what a compressor is, which knob is which, or how your model's menus work.
@@ -43,15 +43,15 @@ You don't need to know what a compressor is, which knob is which, or how your mo
 
 | | | |
 |:---:|---|---|
-| **1** | 🔌 **Plug in** 🆕 | PatchPilot **recognises your pedal by itself** and connects as soon as you plug the cable in. On pedals that allow it, it reads **all your patches** and saves a **dated backup** before touching anything. No ports to choose, no boxes to tick. |
-| **2** | 💬 **Ask for a sound** 🆕 | Press **“Ask for a sound”** and write it in your own words. The AI assistant builds it with your pedal's real effects and **PatchPilot sets it on the pedal**: effects, on/off and knobs. No list of knobs to turn by hand. Or load **20–30 seconds of a song** (or record it with the microphone): PatchPilot measures distortion, tone, delay, reverb and modulation and builds a patch close to it. |
+| **1** | 🔌 **Plug in** 🆕 | PedalChat **recognises your pedal by itself** and connects as soon as you plug the cable in. On pedals that allow it, it reads **all your patches** and saves a **dated backup** before touching anything. No ports to choose, no boxes to tick. |
+| **2** | 💬 **Ask for a sound** 🆕 | Press **“Ask for a sound”** and write it in your own words. The AI assistant builds it with your pedal's real effects and **PedalChat sets it on the pedal**: effects, on/off and knobs. No list of knobs to turn by hand. Or load **20–30 seconds of a song** (or record it with the microphone): PedalChat measures distortion, tone, delay, reverb and modulation and builds a patch close to it. |
 | **3** | 🎯 **Fine-tune by talking** 🆕 | *“Too muddy.”* *“Like before, but less distorted.”* *“You do it.”* The **sound coach** changes only what is needed and explains it in one line. **Every step is saved as a variant**: one click takes you back to any earlier step, or to how it was at the start. |
 
 Then you play: **setlist, stage mode and songs that follow the tempo** tell you which sound comes next.
 
 ### 🛡️ Your saved sounds are never overwritten
 
-- PatchPilot works on the **patch in use**, exactly as when you turn the pedal's own knobs: it **never saves over your patches**.
+- PedalChat works on the **patch in use**, exactly as when you turn the pedal's own knobs: it **never saves over your patches**.
   Like the sound? Save it on the pedal, or keep it as a variant on the computer. Don't like it? Change patch and everything is back as it was.
 - Before the first change, on pedals that allow it, it saves a **backup of all your patches** with date and time (never overwritten).
 - **Factory reset and deleting files in the pedal are blocked forever** in the code. Saving to the pedal's memory and sending whole patches stay blocked until a model has been tested.
@@ -59,11 +59,11 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 ## 🎸 Everything it does
 
 **Sound, without the manual**
-- 💬 **Ask for a sound** 🆕 — describe it, PatchPilot builds it on the pedal. It can also add effects the patch doesn't have yet (old MultiStomp family).
+- 💬 **Ask for a sound** 🆕 — describe it, PedalChat builds it on the pedal. It can also add effects the patch doesn't have yet (old MultiStomp family).
 - 🎯 **Sound coach** 🆕 — keep talking, it changes 1–3 things at a time, every step can be undone.
 - 🎵 **Sound from a song** 🆕 — 20–30 s from a file or the microphone; measured on your computer, the audio never leaves it.
 - 🎓 **The teacher** 🆕 — *“Explain this patch”*: what each effect and knob does, how they work together, a small experiment to try.
-- 🎛️ **Knobs turned by PatchPilot** 🆕 — move a knob in the editor and it moves on the pedal.
+- 🎛️ **Knobs turned by PedalChat** 🆕 — move a knob in the editor and it moves on the pedal.
 - 💾 **Variants** 🆕 — *“clean verse”*, *“solo with more gain”*: several versions of the same patch, on your computer.
 
 **Look inside your pedal**
@@ -79,7 +79,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 - 🌊 **Gradual transitions**: the sound changes little by little, like a virtual expression pedal
 
 **Volume**
-- 🔊 **Every patch at the same volume**: play the same riff with each patch, PatchPilot measures loudness as the ear hears it (LUFS) and tells you the level to set · 📈 audio level meter · 🎚️ MIDI faders
+- 🔊 **Every patch at the same volume**: play the same riff with each patch, PedalChat measures loudness as the ear hears it (LUFS) and tells you the level to set · 📈 audio level meter · 🎚️ MIDI faders
 
 **Community**
 - 📚 **[Patch library](https://francescorizzo-cyber.github.io/patchpilot/libreria/)**: patches shared by users, free (CC0), searchable by song, artist, genre and pedal; share yours with one click
@@ -88,7 +88,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 
 ## 🎚️ Supported pedals: 37 + any MIDI pedal
 
-| Pedals | Recognised by itself | Reads the patches | PatchPilot sets the sound | Status |
+| Pedals | Recognised by itself | Reads the patches | PedalChat sets the sound | Status |
 |---|:---:|:---:|:---:|---|
 | **Zoom MS-50G** | ✅ | ✅ all 50 + backup | ✅ in one go, effects included | ✅ **tested on a real pedal** |
 | **Zoom MS-60B · MS-70CDR · G1on · G1Xon · B1on · B1Xon · G3 · G3X · B3** 🆕 | ✅ | ✅ + backup | ✅ in one go, effects included | 🧪 in test |
@@ -116,7 +116,7 @@ Save the file and send it to **[autofonic.mixer+patchpilot@gmail.com](mailto:aut
 From **[Releases](../../releases/latest)**, Java included:
 
 - **Windows 10/11**: `PatchPilot-x.y.z-windows-x64-setup.exe` (installer) or `…-portatile.zip` (no install). If SmartScreen warns you: **More info → Run anyway**.
-- **macOS** (version 0.9.0, [here](../../releases/tag/v0.9.0)): `…-macos-arm64.dmg` (Apple Silicon M1–M4) or `…-macos-x64.dmg` (Intel). Drag PatchPilot into Applications; the first time **System Settings → Privacy & Security → Open Anyway**. *Mac testers wanted.*
+- **macOS** (version 0.9.0, [here](../../releases/tag/v0.9.0)): `…-macos-arm64.dmg` (Apple Silicon M1–M4) or `…-macos-x64.dmg` (Intel). Drag PedalChat into Applications; the first time **System Settings → Privacy & Security → Open Anyway**. *Mac testers wanted.*
 - **Linux**: `…-linux-x64.deb` (`sudo apt install ./PatchPilot-….deb`) or `…-linux-x64.tar.gz` (run `PatchPilot/bin/PatchPilot`).
 
 Then **plug the pedal in with its USB cable**: that's it. *(Close Guitar Lab or other editors first: the pedal talks to one program at a time.)*
@@ -134,7 +134,7 @@ Coming soon, **only on Google Play** (the link will appear here). Android 8.0 or
 
 ## 🔑 Full version: €4.99, one time only
 
-**7 days with everything on**, AI assistant included (up to 50 requests a day). After the trial PatchPilot still
+**7 days with everything on**, AI assistant included (up to 50 requests a day). After the trial PedalChat still
 **recognizes** your pedal, but to control it (reading patches, knobs, coach, tuner, setlist) you need the full version.
 
 | | After the 7-day trial | Full version |
@@ -147,10 +147,10 @@ Coming soon, **only on Google Play** (the link will appear here). Android 8.0 or
 | Variants | — | ✅ |
 | AI: ask for a sound, coach, sound from a song, teacher | — | ✅ 300 AI requests in 12 months (up to 10 a day) |
 
-1. In PatchPilot open the **Support ♥** page and copy your device code (`PP-ABCD-EFGH`).
+1. In PedalChat open the **Support ♥** page and copy your device code (`PP-ABCD-EFGH`).
 2. Pay **€4.99**:
    - **[💳 Card, Google Pay or Apple Pay (Stripe)](https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01)** — paste the device code: the **unlock code appears right after the payment**.
-   - **🅿️ PayPal** — press **Paga con PayPal** in PatchPilot's *Support* page (or use the form on the [website](https://francescorizzo-cyber.github.io/patchpilot/#full)): the unlock code appears right after the payment and also arrives by email.
+   - **🅿️ PayPal** — press **Paga con PayPal** in PedalChat's *Support* page (or use the form on the [website](https://francescorizzo-cyber.github.io/patchpilot/#full)): the unlock code appears right after the payment and also arrives by email.
 
 One code per computer. On Android the full version is bought inside the app, with Google Play.
 Just want to say thanks? **[☕ Buy the developer a coffee](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (card, any amount) or **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. In the Android app: Settings › Support ♥ › ☕ (€1.99, through Google Play).
@@ -159,7 +159,7 @@ Contact: **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpi
 
 ### 🙏 Thanks
 
-A big thank you to **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), who contributed his experience and his pedals to testing PatchPilot.
+A big thank you to **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), who contributed his experience and his pedals to testing PedalChat.
 
 ### 💬 What to say to the coach: examples
 
@@ -211,7 +211,7 @@ Free sentences like *"Gilmour's solo sound"* are a job for the AI coach. The **�
 
 ### 🤖 AI assistant: free and paid requests
 
-Every message to the assistant is one request: "Ask for a sound", every coach step, "Tone from a song", "Explain this patch". The rest of PatchPilot uses no requests.
+Every message to the assistant is one request: "Ask for a sound", every coach step, "Tone from a song", "Explain this patch". The rest of PedalChat uses no requests.
 
 | | Requests | Price |
 |---|---|---|
@@ -220,14 +220,14 @@ Every message to the assistant is one request: "Ask for a sound", every coach st
 | **AI renewal** after 12 months | 300 more in 12 months (up to 10 a day) | [€2.99](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
 | **100 extra requests** | never expire; used automatically when the day's requests or the included months run out | €1.99, as often as you like |
 
-The 100 requests work with the unlocked full version. On computers: **[💳 buy 100 requests by card (€1.99)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** typing your device code, or use the button on the **Support ♥** page; they show up by themselves at your next request. Paid with PayPal? Write to us with your device code: you get an **AI code** to type on the **Support ♥** page. On Android they are bought inside the app with Google Play. When the AI is no longer active, the rest of PatchPilot stays yours forever.
+The 100 requests work with the unlocked full version. On computers: **[💳 buy 100 requests by card (€1.99)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** typing your device code, or use the button on the **Support ♥** page; they show up by themselves at your next request. Paid with PayPal? Write to us with your device code: you get an **AI code** to type on the **Support ♥** page. On Android they are bought inside the app with Google Play. When the AI is no longer active, the rest of PedalChat stays yours forever.
 
 ## 📄 Privacy & license
 
 No account, no ads, no analytics. The AI functions send only your request and the patch values (numbers) to the service — **never audio**:
 songs and microphone are measured on your device. Everything else works offline. [Privacy policy](https://francescorizzo-cyber.github.io/patchpilot/privacy.html) · [License](LICENSE).
 
-PatchPilot is an independent project, **not affiliated with, endorsed or sponsored by Zoom Corporation, Boss/Roland, Valeton, NUX or Line 6**.
+PedalChat is an independent project, **not affiliated with, endorsed or sponsored by Zoom Corporation, Boss/Roland, Valeton, NUX or Line 6**.
 Brand and model names are trademarks of their owners, mentioned only to describe compatibility.
 
 ---
@@ -238,19 +238,19 @@ Brand and model names are trademarks of their owners, mentioned only to describe
 
 <div align="center">
 
-### Collega il pedale. Di' che suono vuoi. Al resto pensa PatchPilot.
+### Collega il pedale. Di' che suono vuoi. Al resto pensa PedalChat.
 
 **37 pedali**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 7 Boss, Valeton, NUX e Line 6** — più qualsiasi pedale MIDI — su **Windows, macOS e Linux**, presto su **Android**
 
 🌐 **Sito:** https://francescorizzo-cyber.github.io/patchpilot/it/
 
-![PatchPilot](immagini/00_copertina_it.png)
+![PedalChat](immagini/00_copertina_it.png)
 
 </div>
 
 I multieffetto a pedale sono pieni di suoni, ma arrivare a quello che hai in testa vuol dire menu, display minuscoli
-e sapere quale manopola girare tra decine. **Quella parte la fa PatchPilot.** Attacchi il cavo e scrivi cosa vuoi —
-*«crunch blues caldo»*, *«meno riverbero, più presenza nell'assolo»* — e PatchPilot sceglie gli effetti,
+e sapere quale manopola girare tra decine. **Quella parte la fa PedalChat.** Attacchi il cavo e scrivi cosa vuoi —
+*«crunch blues caldo»*, *«meno riverbero, più presenza nell'assolo»* — e PedalChat sceglie gli effetti,
 imposta le manopole **sul tuo pedale** e ti dice in una riga cosa ha fatto.
 
 Non serve sapere cos'è un compressore, quale manopola è quale o come funzionano i menu del tuo modello.
@@ -262,15 +262,15 @@ Non serve sapere cos'è un compressore, quale manopola è quale o come funzionan
 
 | | | |
 |:---:|---|---|
-| **1** | 🔌 **Collega** 🆕 | PatchPilot **riconosce il pedale da solo** e si collega appena attacchi il cavo. Sui pedali che lo permettono legge **tutte le tue patch** e salva un **backup con data e ora** prima di toccare qualsiasi cosa. Niente porte da scegliere, niente caselle da spuntare. |
-| **2** | 💬 **Chiedi un suono** 🆕 | Premi **«Chiedi un suono»** e scrivilo con parole tue. L'assistente AI lo costruisce con gli effetti veri del tuo pedale e **PatchPilot lo imposta sul pedale**: effetti, acceso/spento e manopole. Nessun elenco di manopole da girare a mano. Oppure carica **20–30 secondi di una canzone** (o falla sentire al microfono): PatchPilot misura distorsione, timbro, delay, riverbero e modulazione e costruisce una patch che ci somiglia. |
+| **1** | 🔌 **Collega** 🆕 | PedalChat **riconosce il pedale da solo** e si collega appena attacchi il cavo. Sui pedali che lo permettono legge **tutte le tue patch** e salva un **backup con data e ora** prima di toccare qualsiasi cosa. Niente porte da scegliere, niente caselle da spuntare. |
+| **2** | 💬 **Chiedi un suono** 🆕 | Premi **«Chiedi un suono»** e scrivilo con parole tue. L'assistente AI lo costruisce con gli effetti veri del tuo pedale e **PedalChat lo imposta sul pedale**: effetti, acceso/spento e manopole. Nessun elenco di manopole da girare a mano. Oppure carica **20–30 secondi di una canzone** (o falla sentire al microfono): PedalChat misura distorsione, timbro, delay, riverbero e modulazione e costruisce una patch che ci somiglia. |
 | **3** | 🎯 **Rifinisci parlando** 🆕 | *«Troppo impastato.»* *«Come prima ma meno distorto.»* *«Fallo tu.»* Il **coach del suono** cambia solo quello che serve e lo spiega in una riga. **Ogni passo resta salvato come variante**: con un clic torni a qualsiasi passo precedente, o a com'era all'inizio. |
 
 Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono qual è il suono successivo.
 
 ### 🛡️ I suoni che hai salvato non vengono mai sovrascritti
 
-- PatchPilot lavora sulla **patch in uso**, proprio come quando giri le manopole del pedale: **non salva mai sopra le tue patch**.
+- PedalChat lavora sulla **patch in uso**, proprio come quando giri le manopole del pedale: **non salva mai sopra le tue patch**.
   Il suono ti piace? Lo salvi sul pedale, oppure lo tieni come variante sul computer. Non ti piace? Cambi patch e torna tutto com'era.
 - Prima della prima modifica, sui pedali che lo permettono, salva un **backup di tutte le patch** con data e ora (mai sovrascritto).
 - **Ripristino di fabbrica e cancellazione di file nel pedale sono vietati per sempre** nel codice. Il salvataggio nella memoria del pedale e l'invio di patch intere restano bloccati finché un modello non è stato provato.
@@ -278,11 +278,11 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 ## 🎸 Tutto quello che fa
 
 **Il suono, senza il manuale**
-- 💬 **Chiedi un suono** 🆕 — lo descrivi, PatchPilot lo costruisce sul pedale. Può anche aggiungere effetti che la patch non ha ancora (famiglia dei vecchi MultiStomp).
+- 💬 **Chiedi un suono** 🆕 — lo descrivi, PedalChat lo costruisce sul pedale. Può anche aggiungere effetti che la patch non ha ancora (famiglia dei vecchi MultiStomp).
 - 🎯 **Coach del suono** 🆕 — continui a parlare, cambia 1–3 cose alla volta, ogni passo si può annullare.
 - 🎵 **Suono preso da un brano** 🆕 — 20–30 s da file o dal microfono; misurato sul tuo computer, l'audio non esce mai.
 - 🎓 **Il maestro** 🆕 — *«Spiegami questa patch»*: a cosa serve ogni effetto e ogni manopola, come lavorano insieme, un piccolo esperimento da provare.
-- 🎛️ **Manopole girate da PatchPilot** 🆕 — muovi una manopola nell'editor e si muove sul pedale.
+- 🎛️ **Manopole girate da PedalChat** 🆕 — muovi una manopola nell'editor e si muove sul pedale.
 - 💾 **Varianti** 🆕 — *«strofa pulita»*, *«assolo con più gain»*: più versioni della stessa patch, sul tuo computer.
 
 **Guarda dentro il pedale**
@@ -298,16 +298,16 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 - 🌊 **Passaggi graduali**: il suono cambia piano piano, come con un pedale d'espressione virtuale
 
 **Volume**
-- 🔊 **Tutte le patch allo stesso volume**: suoni lo stesso giro con ogni patch, PatchPilot misura il volume come lo sente l'orecchio (LUFS) e ti dice il livello da impostare · 📈 misuratore del livello audio · 🎚️ fader MIDI
+- 🔊 **Tutte le patch allo stesso volume**: suoni lo stesso giro con ogni patch, PedalChat misura il volume come lo sente l'orecchio (LUFS) e ti dice il livello da impostare · 📈 misuratore del livello audio · 🎚️ fader MIDI
 
 **Comunità**
-- 📚 **[Libreria di patch](https://francescorizzo-cyber.github.io/patchpilot/it/libreria/)**: patch condivise da chi usa PatchPilot, libere (CC0), da cercare per brano, artista, genere e pedale; condividi la tua con un clic
+- 📚 **[Libreria di patch](https://francescorizzo-cyber.github.io/patchpilot/it/libreria/)**: patch condivise da chi usa PedalChat, libere (CC0), da cercare per brano, artista, genere e pedale; condividi la tua con un clic
 - 🙋 **Pagina Tester**: il tuo pedale non c'è? Una registrazione guidata che ascolta soltanto ci aiuta ad aggiungerlo
 - 🌍 **13 lingue** 🆕: italiano, English, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語
 
 ## 🎚️ Pedali supportati: 37 + qualsiasi pedale MIDI
 
-| Pedali | Riconosciuto da solo | Legge le patch | PatchPilot imposta il suono | Stato |
+| Pedali | Riconosciuto da solo | Legge le patch | PedalChat imposta il suono | Stato |
 |---|:---:|:---:|:---:|---|
 | **Zoom MS-50G** | ✅ | ✅ tutte le 50 + backup | ✅ in un colpo solo, effetti compresi | ✅ **provato su un pedale vero** |
 | **Zoom MS-60B · MS-70CDR · G1on · G1Xon · B1on · B1Xon · G3 · G3X · B3** 🆕 | ✅ | ✅ + backup | ✅ in un colpo solo, effetti compresi | 🧪 in prova |
@@ -335,7 +335,7 @@ Salva il file e mandalo ad **[autofonic.mixer+patchpilot@gmail.com](mailto:autof
 Da **[Releases](../../releases/latest)**, con Java incluso:
 
 - **Windows 10/11**: `PatchPilot-x.y.z-windows-x64-setup.exe` (installatore) oppure `…-portatile.zip` (senza installazione). Se SmartScreen avvisa: **Ulteriori informazioni → Esegui comunque**.
-- **macOS** (versione 0.9.0, [qui](../../releases/tag/v0.9.0)): `…-macos-arm64.dmg` (Apple Silicon M1–M4) oppure `…-macos-x64.dmg` (Intel). Trascina PatchPilot in Applicazioni; la prima volta **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque**. *Cerchiamo tester con il Mac.*
+- **macOS** (versione 0.9.0, [qui](../../releases/tag/v0.9.0)): `…-macos-arm64.dmg` (Apple Silicon M1–M4) oppure `…-macos-x64.dmg` (Intel). Trascina PedalChat in Applicazioni; la prima volta **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque**. *Cerchiamo tester con il Mac.*
 - **Linux**: `…-linux-x64.deb` (`sudo apt install ./PatchPilot-….deb`) oppure `…-linux-x64.tar.gz` (avvia `PatchPilot/bin/PatchPilot`).
 
 Poi **collega il pedale con il suo cavo USB**: fatto. *(Chiudi prima Guitar Lab o altri editor: il pedale parla con un programma alla volta.)*
@@ -366,17 +366,17 @@ viene ancora **riconosciuto**, ma per comandarlo (lettura delle patch, manopole,
 | Varianti | — | ✅ |
 | AI: chiedi un suono, coach, suono da un brano, maestro | — | ✅ 300 richieste AI in 12 mesi (massimo 10 al giorno) |
 
-1. In PatchPilot apri la pagina **Sostieni ♥** e copia il codice dispositivo (`PP-ABCD-EFGH`).
+1. In PedalChat apri la pagina **Sostieni ♥** e copia il codice dispositivo (`PP-ABCD-EFGH`).
 2. Paga **4,99 €**:
    - **[💳 Carta, Google Pay o Apple Pay (Stripe)](https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01)** — incolla il codice dispositivo: il **codice di sblocco appare subito dopo il pagamento**.
-   - **🅿️ PayPal** — premi **Paga con PayPal** nella pagina *Sostieni* di PatchPilot (oppure usa il modulo sul [sito](https://francescorizzo-cyber.github.io/patchpilot/it/#full)): il codice di sblocco appare subito dopo il pagamento e arriva anche per email.
+   - **🅿️ PayPal** — premi **Paga con PayPal** nella pagina *Sostieni* di PedalChat (oppure usa il modulo sul [sito](https://francescorizzo-cyber.github.io/patchpilot/it/#full)): il codice di sblocco appare subito dopo il pagamento e arriva anche per email.
 
 Un codice per ogni computer. Su Android la versione completa si compra dentro l'app, con Google Play.
 Vuoi solo dire grazie? **[☕ Offri un caffè allo sviluppatore](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (carta, importo libero) oppure **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. Nell'app Android: Impostazioni › Sostieni ♥ › ☕ (1,99 €, con Google Play).
 
 ### 🙏 Ringraziamenti
 
-Un grande grazie a **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), che ha contribuito con la sua esperienza e i suoi pedali alle prove di PatchPilot.
+Un grande grazie a **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), che ha contribuito con la sua esperienza e i suoi pedali alle prove di PedalChat.
 
 ### 💬 Cosa dire al coach: esempi
 
@@ -428,7 +428,7 @@ Le frasi libere come *«il suono dell'assolo di Gilmour»* restano un lavoro per
 
 ### 🤖 Assistente AI: richieste gratis e a pagamento
 
-Ogni messaggio all'assistente è una richiesta: «Chiedi un suono», ogni passo del coach, «Suono preso da un brano», «Spiegami questa patch». Tutto il resto di PatchPilot non usa richieste.
+Ogni messaggio all'assistente è una richiesta: «Chiedi un suono», ogni passo del coach, «Suono preso da un brano», «Spiegami questa patch». Tutto il resto di PedalChat non usa richieste.
 
 | | Richieste | Prezzo |
 |---|---|---|
@@ -437,14 +437,14 @@ Ogni messaggio all'assistente è una richiesta: «Chiedi un suono», ogni passo 
 | **Rinnovo AI** dopo i 12 mesi | altre 300 in 12 mesi (massimo 10 al giorno) | [2,99 €](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
 | **100 richieste in più** | non scadono mai; si usano da sole quando finiscono quelle del giorno o i mesi inclusi | 1,99 €, quante volte vuoi |
 
-Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[💳 compra 100 richieste con la carta (1,99 €)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** scrivendo il codice dispositivo, oppure dal pulsante nella pagina **Sostieni ♥**; compaiono da sole alla richiesta successiva. Paghi con PayPal? Scrivici con il codice dispositivo: ricevi un **codice AI** da scrivere nella pagina **Sostieni ♥**. Su Android si comprano dentro l'app con Google Play. Quando l'AI non è più attiva, il resto di PatchPilot resta tuo per sempre.
+Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[💳 compra 100 richieste con la carta (1,99 €)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** scrivendo il codice dispositivo, oppure dal pulsante nella pagina **Sostieni ♥**; compaiono da sole alla richiesta successiva. Paghi con PayPal? Scrivici con il codice dispositivo: ricevi un **codice AI** da scrivere nella pagina **Sostieni ♥**. Su Android si comprano dentro l'app con Google Play. Quando l'AI non è più attiva, il resto di PedalChat resta tuo per sempre.
 
 ## 📄 Privacy e licenza
 
 Nessun account, nessuna pubblicità, nessuno strumento di analisi. Le funzioni AI mandano al servizio solo la tua richiesta e i valori della patch (numeri) — **mai l'audio**:
 canzoni e microfono vengono misurati sul tuo dispositivo. Tutto il resto funziona senza internet. [Informativa privacy](https://francescorizzo-cyber.github.io/patchpilot/privacy.html) · [Licenza](LICENSE).
 
-PatchPilot è un progetto indipendente, **non affiliato, approvato o sponsorizzato da Zoom Corporation, Boss/Roland, Valeton, NUX o Line 6**.
+PedalChat è un progetto indipendente, **non affiliato, approvato o sponsorizzato da Zoom Corporation, Boss/Roland, Valeton, NUX o Line 6**.
 I nomi di marche e modelli sono marchi dei rispettivi proprietari, citati solo per indicare la compatibilità.
 
 Contatti: **[autofonic.mixer+patchpilot@gmail.com](mailto:autofonic.mixer+patchpilot@gmail.com)** · Video: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**

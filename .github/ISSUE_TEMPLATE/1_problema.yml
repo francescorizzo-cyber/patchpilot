@@ -1,5 +1,5 @@
 name: "🐞 Something doesn't work / Qualcosa non funziona"
-description: "Report a problem with PatchPilot · Segnala un problema"
+description: "Report a problem with PedalChat · Segnala un problema"
 labels: ["bug"]
 body:
   - type: markdown
@@ -29,7 +29,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: "PatchPilot version / Versione"
+      label: "PedalChat version / Versione"
       placeholder: "e.g. 0.6.3 (Collega tab / scheda Collega)"
   - type: dropdown
     id: cable

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Libreria della comunità di PatchPilot: controllo e archiviazione delle patch mandate con il modulo
+Libreria della comunità di PedalChat: controllo e archiviazione delle patch mandate con il modulo
 ".github/ISSUE_TEMPLATE/4_libreria.yml".
 
   python3 libreria.py controlla   -> legge la segnalazione (GITHUB_EVENT_PATH), controlla la patch, risponde con un commento
@@ -66,7 +66,7 @@ def check(o):
     if not isinstance(o, dict):
         return ["il contenuto non è un oggetto JSON"], None
     if o.get("format") != FORMAT:
-        errors.append("non è una patch della libreria di PatchPilot (format)")
+        errors.append("non è una patch della libreria di PedalChat (format)")
     if o.get("version") != 1:
         errors.append("versione del file non supportata")
     model = o.get("model")
@@ -150,7 +150,7 @@ def extract(body):
     s, e = body.find("{"), body.rfind("}")
     if 0 <= s < e:
         return json.loads(body[s:e + 1])
-    raise ValueError("non trovo la patch: usa «Condividi nella libreria…» in PatchPilot, oppure trascina qui il file .json")
+    raise ValueError("non trovo la patch: usa «Condividi nella libreria…» in PedalChat, oppure trascina qui il file .json")
 
 
 def existing_ids():
