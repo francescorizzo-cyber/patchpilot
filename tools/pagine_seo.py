@@ -310,7 +310,7 @@ EXTRA = {
     "sl": ("Poglej, kako deluje: enako z vsemi pedali, ki se povežejo", "🙋 Imaš pedal Zoom, Boss, Valeton ali NUX? Postani preizkuševalec: 5 minut in polna različica v dar."),
     "ja": ("動作を見る：接続できるすべてのペダルで同じように使えます", "🙋 Zoom・Boss・Valeton・NUX のペダルをお持ちですか？テスターになると、5分でフルバージョンを無料でプレゼント。"),
 }
-VIDEO = "INAwjF8D9zw"
+VIDEO = "ArSkYng9zXE"
 TESTS = "https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"
 
 
