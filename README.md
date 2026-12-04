@@ -162,7 +162,7 @@ Contact: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalcha
 
 ### 🙏 Thanks
 
-A big thank you to **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), who contributed his experience and his pedals to testing PedalChat.
+A big thank you to **Leonardo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), who brought his experience as a musician and his pedals to designing and testing PedalChat.
 
 ### 💬 What to say to the coach: examples
 
@@ -379,7 +379,7 @@ Vuoi solo dire grazie? **[☕ Offri un caffè allo sviluppatore](https://buy.str
 
 ### 🙏 Ringraziamenti
 
-Un grande grazie a **Leo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), che ha contribuito con la sua esperienza e i suoi pedali alle prove di PedalChat.
+Un grande grazie a **Leonardo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), che ha messo a disposizione la sua esperienza da musicista e i suoi pedali per progettare e provare PedalChat.
 
 ### 💬 Cosa dire al coach: esempi
 
