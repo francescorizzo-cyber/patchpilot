@@ -7,7 +7,9 @@
 ### 💬 Chat with your pedal. Tell it the sound you want: it sets itself up.
 #### 🇮🇹 Chatta con il tuo pedale. Digli che suono vuoi: si imposta da solo.
 
-**37 pedals**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 7 Boss, Valeton, NUX and Line 6** — plus any MIDI pedal — on **Windows, macOS & Linux**, soon on **Android**
+**AI for guitar pedals · AI per pedali multieffetto** — a chat for your pedal / una chat per il tuo pedale. *Formerly PatchPilot · prima si chiamava PatchPilot.*
+
+**37 pedals**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 7 Boss, Valeton, NUX and Line 6** — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
 
 [![Windows](https://img.shields.io/badge/⬇_Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Linux](https://img.shields.io/badge/⬇_Download-Linux-333333?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
