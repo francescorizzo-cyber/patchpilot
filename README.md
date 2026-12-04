@@ -11,8 +11,8 @@
 
 [![Windows](https://img.shields.io/badge/⬇_Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Linux](https://img.shields.io/badge/⬇_Download-Linux-333333?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
-[![macOS](https://img.shields.io/badge/⬇_Download-macOS-555555?style=for-the-badge&logo=apple&logoColor=white)](../../releases/latest)
-[![Android](https://img.shields.io/badge/⬇_Download-Android_APK-45b86e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/francescorizzo-cyber/patchpilot/releases/download/v0.9.10/PedalChat-0.9.10-android.apk)
+[![macOS](https://img.shields.io/badge/⬇_Download-macOS_0.9.10-555555?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/v0.9.10)
+[![Android](https://img.shields.io/badge/⬇_Download-Android_APK-45b86e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/francescorizzo-cyber/patchpilot/releases/download/v0.9.12/PedalChat-0.9.12-android.apk)
 [![Testers](https://img.shields.io/badge/🙋_Testers-wanted-0e4a57?style=for-the-badge)](TEST.md#english)
 [![Full version](https://img.shields.io/badge/🔑_Full_version-€4.99-003087?style=for-the-badge&logo=paypal&logoColor=white)](#-full-version-699-one-time-only)
 
@@ -36,7 +36,7 @@ chooses the effects, sets the knobs **on your pedal** and tells you in one line 
 
 You don't need to know what a compressor is, which knob is which, or how your model's menus work.
 
-> 📦 **Today's download is version 0.9.10**, the same on Windows, macOS, Linux and Android (APK): ▲▼ on the on-screen pedal change patch, and the APK unlocks by itself after paying.
+> 📦 **Today's download is version 0.9.12** for Windows, Linux and Android (APK): reports now include pedal, firmware and system. macOS: [version 0.9.10](../../releases/tag/v0.9.10), a version signed by Apple is coming.
 > 🧪 **Beta**: tested on a real **Zoom MS-50G**; the other models still wait for testers. [Got one? Help us in 5 minutes](TEST.md#english).
 
 ## ✨ How it works: three steps, no settings
@@ -123,7 +123,7 @@ Then **plug the pedal in with its USB cable**: that's it. *(Close Guitar Lab or 
 
 ### 📱 Android
 
-**[⬇ Download PedalChat-0.9.10-android.apk](https://github.com/francescorizzo-cyber/patchpilot/releases/download/v0.9.10/PedalChat-0.9.10-android.apk)** — soon also on Google Play (if you later switch to the Play version, uninstall the APK first). Android 8.0 or later with USB host (OTG) and a USB-C/OTG cable.
+**[⬇ Download PedalChat-0.9.12-android.apk](https://github.com/francescorizzo-cyber/patchpilot/releases/download/v0.9.12/PedalChat-0.9.12-android.apk)** — soon also on Google Play (if you later switch to the Play version, uninstall the APK first). Android 8.0 or later with USB host (OTG) and a USB-C/OTG cable.
 
 - 🔌 **Just plug it in**: the pedal is recognized by itself, no buttons and no MIDI settings.
 - 💬 **AI sound coach**: type "more distortion" or "80s delay", the AI turns the knobs, switches effects on and adds the missing ones, then tells you in one line what it did. Every step can be undone.
@@ -255,7 +255,7 @@ imposta le manopole **sul tuo pedale** e ti dice in una riga cosa ha fatto.
 
 Non serve sapere cos'è un compressore, quale manopola è quale o come funzionano i menu del tuo modello.
 
-> 📦 **Il download di oggi è la versione 0.9.10**, uguale su Windows, macOS, Linux e Android (APK): le frecce ▲▼ del pedale a schermo cambiano patch e l'APK si sblocca da solo dopo il pagamento.
+> 📦 **Il download di oggi è la versione 0.9.12** per Windows, Linux e Android (APK): i rapporti ora indicano pedale, firmware e sistema. macOS: [versione 0.9.10](../../releases/tag/v0.9.10), in arrivo la versione firmata da Apple.
 > 🧪 **Beta**: provata su uno **Zoom MS-50G** vero; gli altri modelli aspettano i tester. [Ne hai uno? Aiutaci in 5 minuti](TEST.md#italiano).
 
 ## ✨ Come funziona: tre passi, nessuna impostazione
@@ -342,7 +342,7 @@ Poi **collega il pedale con il suo cavo USB**: fatto. *(Chiudi prima Guitar Lab 
 
 ### 📱 Android
 
-**[⬇ Scarica PedalChat-0.9.10-android.apk](https://github.com/francescorizzo-cyber/patchpilot/releases/download/v0.9.10/PedalChat-0.9.10-android.apk)** — presto anche su Google Play (se poi passi alla versione Play, prima disinstalla l'APK). Android 8.0 o successivo con USB host (OTG) e un cavo USB-C/OTG.
+**[⬇ Scarica PedalChat-0.9.12-android.apk](https://github.com/francescorizzo-cyber/patchpilot/releases/download/v0.9.12/PedalChat-0.9.12-android.apk)** — presto anche su Google Play (se poi passi alla versione Play, prima disinstalla l'APK). Android 8.0 o successivo con USB host (OTG) e un cavo USB-C/OTG.
 
 - 🔌 **Collega e basta**: il pedale viene riconosciuto da solo, niente pulsanti e niente impostazioni MIDI.
 - 💬 **Coach del suono con l'AI**: scrivi «più distorto» o «delay anni '80», l'AI gira le manopole, accende gli effetti e aggiunge quelli che mancano, poi ti dice in una riga cosa ha fatto. Ogni passo si annulla.
