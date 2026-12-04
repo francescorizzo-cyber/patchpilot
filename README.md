@@ -15,6 +15,7 @@
 [![Linux](https://img.shields.io/badge/⬇_Download-Linux-333333?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
 [![macOS](https://img.shields.io/badge/⬇_Download-macOS_0.9.10-555555?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/v0.9.10)
 [![Google Play](https://img.shields.io/badge/Google_Play-PedalChat-45b86e?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=it.rizzo.patchpilot)
+![App Store](https://img.shields.io/badge/App_Store-coming_soon_·_a_breve-777777?style=for-the-badge&logo=apple&logoColor=white)
 [![Testers](https://img.shields.io/badge/🙋_Testers-wanted-0e4a57?style=for-the-badge)](TEST.md#english)
 [![Full version](https://img.shields.io/badge/🔑_Full_version-€4.99-003087?style=for-the-badge&logo=paypal&logoColor=white)](#-full-version-699-one-time-only)
 
