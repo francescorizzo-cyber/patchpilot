@@ -39,7 +39,7 @@ chooses the effects, sets the knobs **on your pedal** and tells you in one line 
 
 You don't need to know what a compressor is, which knob is which, or how your model's menus work.
 
-> 📦 **Today's download is version 0.9.12** for Windows and Linux, Android on [Google Play](https://play.google.com/store/apps/details?id=it.rizzo.patchpilot): reports now include pedal, firmware and system. macOS: [version 0.9.10](../../releases/tag/v0.9.10), a version signed by Apple is coming.
+> 📦 **Today's download is version 0.9.13** for Windows and Linux, Android on [Google Play](https://play.google.com/store/apps/details?id=it.rizzo.patchpilot): an example to try without a pedal, the real pedal picked before virtual MIDI ports, safer self-test. macOS: [version 0.9.10](../../releases/tag/v0.9.10), a version signed by Apple is coming.
 > 🧪 **Beta**: tested on a real **Zoom MS-50G**; the other models still wait for testers. [Got one? Help us in 5 minutes](TEST.md#english).
 
 ## ✨ How it works: three steps, no settings
@@ -258,7 +258,7 @@ imposta le manopole **sul tuo pedale** e ti dice in una riga cosa ha fatto.
 
 Non serve sapere cos'è un compressore, quale manopola è quale o come funzionano i menu del tuo modello.
 
-> 📦 **Il download di oggi è la versione 0.9.12** per Windows e Linux, Android su [Google Play](https://play.google.com/store/apps/details?id=it.rizzo.patchpilot): i rapporti ora indicano pedale, firmware e sistema. macOS: [versione 0.9.10](../../releases/tag/v0.9.10), in arrivo la versione firmata da Apple.
+> 📦 **Il download di oggi è la versione 0.9.13** per Windows e Linux, Android su [Google Play](https://play.google.com/store/apps/details?id=it.rizzo.patchpilot): esempio da provare senza pedale, il pedale vero scelto prima delle porte MIDI virtuali, autotest più sicuro. macOS: [versione 0.9.10](../../releases/tag/v0.9.10), in arrivo la versione firmata da Apple.
 > 🧪 **Beta**: provata su uno **Zoom MS-50G** vero; gli altri modelli aspettano i tester. [Ne hai uno? Aiutaci in 5 minuti](TEST.md#italiano).
 
 ## ✨ Come funziona: tre passi, nessuna impostazione
