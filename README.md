@@ -164,6 +164,8 @@ Contact: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalcha
 
 A big thank you to **Leonardo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), who brought his experience as a musician and his pedals to designing and testing PedalChat.
 
+Thanks also to **TJ Mac**, the first tester from the Facebook groups: his logs from a Zoom G3X and an MS-50G loaded with NAM profiles made G3/G3X patch reading and custom effects possible.
+
 ### 💬 What to say to the coach: examples
 
 Write the way you'd talk to a guitarist friend: no knob or effect names needed.
@@ -380,6 +382,8 @@ Vuoi solo dire grazie? **[☕ Offri un caffè allo sviluppatore](https://buy.str
 ### 🙏 Ringraziamenti
 
 Un grande grazie a **Leonardo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), che ha messo a disposizione la sua esperienza da musicista e i suoi pedali per progettare e provare PedalChat.
+
+Grazie anche a **TJ Mac**, il primo tester arrivato dai gruppi Facebook: i suoi registri da una Zoom G3X e da un MS-50G con profili NAM hanno permesso la lettura delle patch G3/G3X e il riconoscimento degli effetti personalizzati.
 
 ### 💬 Cosa dire al coach: esempi
 
