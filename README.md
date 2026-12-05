@@ -101,6 +101,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 | **Zoom G6 · G11 · B6** | choose it once | ✅ | ✅ 🆕 one change at a time | 🧪 not yet tried on a real pedal |
 | **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE · Valeton GP-200** 🆕 | ✅ | ✅ patch in use | ✅ one change at a time | 🧪 in test |
 | **Boss Katana MkI · NUX Mighty Lite BT MkII** 🆕 | choose it once | ✅ patch in use | ✅ one change at a time | 🧪 in test |
+| **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | choose it once · MIDI interface | ✅ preset, scenes, blocks, channels, Amp/Drive/Delay/Reverb/Comp knobs | ✅ blocks, channels, scenes, knobs (not saved to the pedal) | 🧪 in test |
 | **Line 6 HX Stomp** 🆕 · **any MIDI pedal, any brand** | – | – | patch change for every song of the setlist, MIDI controls | standard MIDI |
 
 On models still *in test* everything works as on the MS-50G, with a **“Model in testing”** notice and a **“Send the log…”** button:
@@ -324,6 +325,7 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 | **Zoom G6 · G11 · B6** | lo scegli una volta | ✅ | ✅ 🆕 una modifica alla volta | 🧪 non ancora provati su un pedale vero |
 | **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE · Valeton GP-200** 🆕 | ✅ | ✅ patch in uso | ✅ una modifica alla volta | 🧪 in prova |
 | **Boss Katana MkI · NUX Mighty Lite BT MkII** 🆕 | lo scegli una volta | ✅ patch in uso | ✅ una modifica alla volta | 🧪 in prova |
+| **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | lo scegli una volta · interfaccia MIDI | ✅ preset, scene, blocchi, canali, manopole di Amp/Drive/Delay/Riverbero/Compressore | ✅ blocchi, canali, scene, manopole (senza salvare sul pedale) | 🧪 in prova |
 | **Line 6 HX Stomp** 🆕 · **qualsiasi pedale MIDI, di qualsiasi marca** | – | – | cambio patch per ogni brano della scaletta, comandi MIDI | MIDI standard |
 
 Sui modelli ancora *in prova* funziona tutto come sull'MS-50G, con l'avviso **«Modello in prova»** e il pulsante **«Manda il registro…»**:
