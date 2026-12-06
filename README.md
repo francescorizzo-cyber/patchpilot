@@ -9,7 +9,7 @@
 
 **AI for guitar pedals · AI per pedali multieffetto** — a chat for your pedal / una chat per il tuo pedale. *Formerly PatchPilot · prima si chiamava PatchPilot.*
 
-**37 pedals**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 7 Boss, Valeton, NUX and Line 6** — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
+**43 pedals**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 13 Boss, Valeton, NUX, Line 6, Fractal and Sonicake** — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
 
 [![Windows](https://img.shields.io/badge/⬇_Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Linux](https://img.shields.io/badge/⬇_Download-Linux-333333?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
@@ -102,6 +102,8 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 | **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE · Valeton GP-200** 🆕 | ✅ | ✅ patch in use | ✅ one change at a time | 🧪 in test |
 | **Boss Katana MkI · NUX Mighty Lite BT MkII** 🆕 | choose it once | ✅ patch in use | ✅ one change at a time | 🧪 in test |
 | **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | choose it once · MIDI interface | ✅ preset, scenes, blocks, channels, Amp/Drive/Delay/Reverb/Comp knobs | ✅ blocks, channels, scenes, knobs (not saved to the pedal) | 🧪 in test |
+| **Sonicake Pocket Master** 🆕 | choose it once · USB or Bluetooth | ✅ preset and sound in use: 9 blocks, knobs | ✅ blocks on/off, knobs (not saved to the pedal) | 🧪 in test |
+| **Sonicake Matribox II · II Pro** 🆕 | choose it once · USB MIDI | — (MIDI commands only) | ✅ patch change, blocks, volume, tuner, looper, drums | 🧪 in test |
 | **Line 6 HX Stomp** 🆕 · **any MIDI pedal, any brand** | – | – | patch change for every song of the setlist, MIDI controls | standard MIDI |
 
 On models still *in test* everything works as on the MS-50G, with a **“Model in testing”** notice and a **“Send the log…”** button:
@@ -235,7 +237,7 @@ The 100 requests work with the unlocked full version. On computers: **[💳 buy 
 No account, no ads, no analytics. The AI functions send only your request and the patch values (numbers) to the service — **never audio**:
 songs and microphone are measured on your device. Everything else works offline. [Privacy policy](https://francescorizzo-cyber.github.io/patchpilot/privacy.html) · [License](LICENSE).
 
-PedalChat is an independent project, **not affiliated with, endorsed or sponsored by Zoom Corporation, Boss/Roland, Valeton, NUX or Line 6**.
+PedalChat is an independent project, **not affiliated with, endorsed or sponsored by Zoom Corporation, Boss/Roland, Valeton, NUX, Line 6, Fractal Audio or Sonicake**.
 Brand and model names are trademarks of their owners, mentioned only to describe compatibility.
 
 ---
@@ -248,7 +250,7 @@ Brand and model names are trademarks of their owners, mentioned only to describe
 
 ### Collega il pedale. Di' che suono vuoi. Al resto pensa PedalChat.
 
-**37 pedali**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 7 Boss, Valeton, NUX e Line 6** — più qualsiasi pedale MIDI — su **Windows, macOS e Linux**, presto su **Android**
+**43 pedali**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 13 Boss, Valeton, NUX, Line 6, Fractal e Sonicake** — più qualsiasi pedale MIDI — su **Windows, macOS e Linux**, presto su **Android**
 
 🌐 **Sito:** https://francescorizzo-cyber.github.io/patchpilot/it/
 
@@ -326,6 +328,8 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 | **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE · Valeton GP-200** 🆕 | ✅ | ✅ patch in uso | ✅ una modifica alla volta | 🧪 in prova |
 | **Boss Katana MkI · NUX Mighty Lite BT MkII** 🆕 | lo scegli una volta | ✅ patch in uso | ✅ una modifica alla volta | 🧪 in prova |
 | **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | lo scegli una volta · interfaccia MIDI | ✅ preset, scene, blocchi, canali, manopole di Amp/Drive/Delay/Riverbero/Compressore | ✅ blocchi, canali, scene, manopole (senza salvare sul pedale) | 🧪 in prova |
+| **Sonicake Pocket Master** 🆕 | lo scegli una volta · USB o Bluetooth | ✅ preset e suono in uso: 9 blocchi, manopole | ✅ blocchi accesi/spenti, manopole (senza salvare sul pedale) | 🧪 in prova |
+| **Sonicake Matribox II · II Pro** 🆕 | lo scegli una volta · USB MIDI | — (solo comandi MIDI) | ✅ cambio patch, blocchi, volume, accordatore, looper, batteria | 🧪 in prova |
 | **Line 6 HX Stomp** 🆕 · **qualsiasi pedale MIDI, di qualsiasi marca** | – | – | cambio patch per ogni brano della scaletta, comandi MIDI | MIDI standard |
 
 Sui modelli ancora *in prova* funziona tutto come sull'MS-50G, con l'avviso **«Modello in prova»** e il pulsante **«Manda il registro…»**:
@@ -457,7 +461,7 @@ Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[�
 Nessun account, nessuna pubblicità, nessuno strumento di analisi. Le funzioni AI mandano al servizio solo la tua richiesta e i valori della patch (numeri) — **mai l'audio**:
 canzoni e microfono vengono misurati sul tuo dispositivo. Tutto il resto funziona senza internet. [Informativa privacy](https://francescorizzo-cyber.github.io/patchpilot/privacy.html) · [Licenza](LICENSE).
 
-PedalChat è un progetto indipendente, **non affiliato, approvato o sponsorizzato da Zoom Corporation, Boss/Roland, Valeton, NUX o Line 6**.
+PedalChat è un progetto indipendente, **non affiliato, approvato o sponsorizzato da Zoom Corporation, Boss/Roland, Valeton, NUX, Line 6, Fractal Audio o Sonicake**.
 I nomi di marche e modelli sono marchi dei rispettivi proprietari, citati solo per indicare la compatibilità.
 
 Contatti: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** · Video: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
