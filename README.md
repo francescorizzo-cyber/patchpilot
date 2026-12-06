@@ -9,7 +9,7 @@
 
 **AI for guitar pedals · AI per pedali multieffetto** — a chat for your pedal / una chat per il tuo pedale. *Formerly PatchPilot · prima si chiamava PatchPilot.*
 
-**43 pedals**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 13 Boss, Valeton, NUX, Line 6, Fractal and Sonicake** — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
+**46 pedals**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 16 Boss, Valeton, NUX, Line 6, Fractal and Sonicake** — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
 
 [![Windows](https://img.shields.io/badge/⬇_Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Linux](https://img.shields.io/badge/⬇_Download-Linux-333333?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
@@ -104,6 +104,8 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 | **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | choose it once · MIDI interface | ✅ preset, scenes, blocks, channels, Amp/Drive/Delay/Reverb/Comp knobs | ✅ blocks, channels, scenes, knobs (not saved to the pedal) | 🧪 in test |
 | **Sonicake Pocket Master** 🆕 | choose it once · USB or Bluetooth | ✅ preset and sound in use: 9 blocks, knobs | ✅ blocks on/off, knobs (not saved to the pedal) | 🧪 in test |
 | **Sonicake Matribox II · II Pro** 🆕 | choose it once · USB MIDI | — (MIDI commands only) | ✅ patch change, blocks, volume, tuner, looper, drums | 🧪 in test |
+| **Valeton GP-5** 🆕 | choose it once · USB or Bluetooth | ✅ preset and sound in use: 9 blocks, effect and knob names | ✅ blocks on/off, knobs, preset change (not saved to the pedal) | 🧪 in test |
+| **NUX Mighty Plug Pro · Mighty Space** 🆕 | choose it once · Bluetooth | — (MIDI commands only) | ✅ channel change, patch volume, drums | 🧪 in test |
 | **Line 6 HX Stomp** 🆕 · **any MIDI pedal, any brand** | – | – | patch change for every song of the setlist, MIDI controls | standard MIDI |
 
 On models still *in test* everything works as on the MS-50G, with a **“Model in testing”** notice and a **“Send the log…”** button:
@@ -250,7 +252,7 @@ Brand and model names are trademarks of their owners, mentioned only to describe
 
 ### Collega il pedale. Di' che suono vuoi. Al resto pensa PedalChat.
 
-**43 pedali**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 13 Boss, Valeton, NUX, Line 6, Fractal e Sonicake** — più qualsiasi pedale MIDI — su **Windows, macOS e Linux**, presto su **Android**
+**46 pedali**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 16 Boss, Valeton, NUX, Line 6, Fractal e Sonicake** — più qualsiasi pedale MIDI — su **Windows, macOS e Linux**, presto su **Android**
 
 🌐 **Sito:** https://francescorizzo-cyber.github.io/patchpilot/it/
 
@@ -330,6 +332,8 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 | **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | lo scegli una volta · interfaccia MIDI | ✅ preset, scene, blocchi, canali, manopole di Amp/Drive/Delay/Riverbero/Compressore | ✅ blocchi, canali, scene, manopole (senza salvare sul pedale) | 🧪 in prova |
 | **Sonicake Pocket Master** 🆕 | lo scegli una volta · USB o Bluetooth | ✅ preset e suono in uso: 9 blocchi, manopole | ✅ blocchi accesi/spenti, manopole (senza salvare sul pedale) | 🧪 in prova |
 | **Sonicake Matribox II · II Pro** 🆕 | lo scegli una volta · USB MIDI | — (solo comandi MIDI) | ✅ cambio patch, blocchi, volume, accordatore, looper, batteria | 🧪 in prova |
+| **Valeton GP-5** 🆕 | lo scegli una volta · USB o Bluetooth | ✅ preset e suono in uso: 9 blocchi, nomi di effetti e manopole | ✅ blocchi accesi/spenti, manopole, cambio preset (senza salvare sul pedale) | 🧪 in prova |
+| **NUX Mighty Plug Pro · Mighty Space** 🆕 | lo scegli una volta · Bluetooth | — (solo comandi MIDI) | ✅ cambio canale, volume della patch, batteria | 🧪 in prova |
 | **Line 6 HX Stomp** 🆕 · **qualsiasi pedale MIDI, di qualsiasi marca** | – | – | cambio patch per ogni brano della scaletta, comandi MIDI | MIDI standard |
 
 Sui modelli ancora *in prova* funziona tutto come sull'MS-50G, con l'avviso **«Modello in prova»** e il pulsante **«Manda il registro…»**:
