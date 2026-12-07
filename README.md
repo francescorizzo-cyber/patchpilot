@@ -54,7 +54,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 
 ### 🛡️ Your saved sounds are never overwritten
 
-- PedalChat works on the **patch in use**, exactly as when you turn the pedal's own knobs: it **never saves over your patches**.
+- PedalChat works on the **patch in use**, exactly as when you turn the pedal's own knobs: it **never saves over your patches** unless you ask (“save”, only on MS-50G and MS-70CDR).
   Like the sound? Save it on the pedal, or keep it as a variant on the computer. Don't like it? Change patch and everything is back as it was.
 - Before the first change, on pedals that allow it, it saves a **backup of all your patches** with date and time (never overwritten).
 - **Factory reset and deleting files in the pedal are blocked forever** in the code. Saving to the pedal's memory and sending whole patches stay blocked until a model has been tested.
@@ -91,25 +91,21 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 
 ## 🎚️ Supported pedals: 37 + any MIDI pedal
 
-| Pedals | Recognised by itself | Reads the patches | PedalChat sets the sound | Status |
-|---|:---:|:---:|:---:|---|
-| **Zoom MS-50G** | ✅ | ✅ all 50 + backup | ✅ in one go, effects included | ✅ **tested on a real pedal** |
-| **Zoom MS-60B · MS-70CDR · G1on · G1Xon · B1on · B1Xon · G3 · G3X · B3** 🆕 | ✅ | ✅ + backup | ✅ in one go, effects included | 🧪 in test |
-| **Zoom MS-50G+ · MS-60B+ · MS-70CDR+ · MS-80IR+ · MS-200D+ · MS-90LP+** | ✅ | ✅ + tuner | ✅ 🆕 one change at a time | 🧪 in test |
-| **Zoom G2 FOUR · G2X FOUR · B2 FOUR** | ✅ | ✅ + tuner | ✅ 🆕 one change at a time | 🧪 in test |
-| **Zoom G1 FOUR · G1X FOUR · B1 FOUR · B1X FOUR · G3n · G3Xn · G5n · B3n** | ✅ | ✅ | ✅ 🆕 one change at a time | 🧪 in test |
-| **Zoom G6 · G11 · B6** | choose it once | ✅ | ✅ 🆕 one change at a time | 🧪 not yet tried on a real pedal |
-| **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE · Valeton GP-200** 🆕 | ✅ | ✅ patch in use | ✅ one change at a time | 🧪 in test |
-| **Boss Katana MkI · NUX Mighty Lite BT MkII** 🆕 | choose it once | ✅ patch in use | ✅ one change at a time | 🧪 in test |
-| **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | choose it once · MIDI interface | ✅ preset, scenes, blocks, channels, Amp/Drive/Delay/Reverb/Comp knobs | ✅ blocks, channels, scenes, knobs (not saved to the pedal) | 🧪 in test |
-| **Sonicake Pocket Master** 🆕 | choose it once · USB or Bluetooth | ✅ preset and sound in use: 9 blocks, knobs | ✅ blocks on/off, knobs (not saved to the pedal) | 🧪 in test |
-| **Sonicake Matribox II · II Pro** 🆕 | choose it once · USB MIDI | — (MIDI commands only) | ✅ patch change, blocks, volume, tuner, looper, drums | 🧪 in test |
-| **Valeton GP-5** 🆕 | choose it once · USB or Bluetooth | ✅ preset and sound in use: 9 blocks, effect and knob names | ✅ blocks on/off, knobs, preset change (not saved to the pedal) | 🧪 in test |
-| **NUX Mighty Plug Pro · Mighty Space** 🆕 | choose it once · Bluetooth | — (MIDI commands only) | ✅ channel change, patch volume, drums | 🧪 in test |
-| **Line 6 HX Stomp** 🆕 · **any MIDI pedal, any brand** | – | – | patch change for every song of the setlist, MIDI controls | standard MIDI |
+| Pedals | Status | What works | What's missing |
+|---|---|---|---|
+| **Zoom MS-50G · MS-70CDR** | ✅ tested on a real pedal | read and backup, patch change, knobs, effects on/off, add and change effects, AI chat, **save to the pedal** (type “save”) | — |
+| **Zoom MS-60B** | ✅ verified | as the MS-50G | saving to the pedal |
+| **Zoom MS-50G+ · MS-60B+ · MS-70CDR+** | ✅ verified | read, tuner, knobs, effects on/off, add and change effects, AI chat | saving to the pedal |
+| **Zoom G6** | ✅ verified (firmware 2.00) | read, patch change, knobs, effects on/off, change effects, AI chat | saving; BTA-1 Bluetooth only with iPhone/iPad (use the USB cable on a computer) |
+| **Zoom G1 FOUR** | ✅ verified | read, knobs, effects on/off, AI chat | change effects, saving |
+| **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE** | ✅ verified | patch in use, knobs, effects on/off, AI chat | change effects, saving |
+| **Valeton GP-200** | ✅ verified | read, patch change, knobs, effects on/off, AI chat | saving |
+| **Sonicake Pocket Master** | ✅ verified | sound in use, preset change, knobs, blocks on/off, AI chat | saving |
+| **Fractal FM3 · FM9 · Axe-Fx III** | ✅ verified (Fractal MIDI guide) | presets, scenes, blocks on/off, channels, AI chat | full knob editing, saving |
+| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G3 · G3X · B3 · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔒 read only | recognition, reading patches, “Explain this patch” | commands to the pedal: unlocked for everyone when 2 users complete the **guided test** (Settings › 🧪) |
+| **Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · any MIDI pedal** | 🎛 MIDI commands | patch change for each song, MIDI controls | reading patches (not available over MIDI) |
 
-On models still *in test* everything works as on the MS-50G, with a **“Model in testing”** notice and a **“Send the log…”** button:
-one click and you help us confirm your model.
+From version 0.9.17. On 🔒 models the app recognises the pedal and reads the patches, but sends it no commands until the model is unlocked: run the **guided test** (2 minutes) and, once it succeeds on 2 devices, your model is unlocked for everyone.
 
 ### 🙋 Your pedal is not in the list? Become a tester
 
@@ -282,7 +278,7 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 
 ### 🛡️ I suoni che hai salvato non vengono mai sovrascritti
 
-- PedalChat lavora sulla **patch in uso**, proprio come quando giri le manopole del pedale: **non salva mai sopra le tue patch**.
+- PedalChat lavora sulla **patch in uso**, proprio come quando giri le manopole del pedale: **non salva mai sopra le tue patch** se non glielo chiedi tu («salva», solo su MS-50G e MS-70CDR).
   Il suono ti piace? Lo salvi sul pedale, oppure lo tieni come variante sul computer. Non ti piace? Cambi patch e torna tutto com'era.
 - Prima della prima modifica, sui pedali che lo permettono, salva un **backup di tutte le patch** con data e ora (mai sovrascritto).
 - **Ripristino di fabbrica e cancellazione di file nel pedale sono vietati per sempre** nel codice. Il salvataggio nella memoria del pedale e l'invio di patch intere restano bloccati finché un modello non è stato provato.
@@ -319,25 +315,21 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 
 ## 🎚️ Pedali supportati: 37 + qualsiasi pedale MIDI
 
-| Pedali | Riconosciuto da solo | Legge le patch | PedalChat imposta il suono | Stato |
-|---|:---:|:---:|:---:|---|
-| **Zoom MS-50G** | ✅ | ✅ tutte le 50 + backup | ✅ in un colpo solo, effetti compresi | ✅ **provato su un pedale vero** |
-| **Zoom MS-60B · MS-70CDR · G1on · G1Xon · B1on · B1Xon · G3 · G3X · B3** 🆕 | ✅ | ✅ + backup | ✅ in un colpo solo, effetti compresi | 🧪 in prova |
-| **Zoom MS-50G+ · MS-60B+ · MS-70CDR+ · MS-80IR+ · MS-200D+ · MS-90LP+** | ✅ | ✅ + accordatore | ✅ 🆕 una modifica alla volta | 🧪 in prova |
-| **Zoom G2 FOUR · G2X FOUR · B2 FOUR** | ✅ | ✅ + accordatore | ✅ 🆕 una modifica alla volta | 🧪 in prova |
-| **Zoom G1 FOUR · G1X FOUR · B1 FOUR · B1X FOUR · G3n · G3Xn · G5n · B3n** | ✅ | ✅ | ✅ 🆕 una modifica alla volta | 🧪 in prova |
-| **Zoom G6 · G11 · B6** | lo scegli una volta | ✅ | ✅ 🆕 una modifica alla volta | 🧪 non ancora provati su un pedale vero |
-| **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE · Valeton GP-200** 🆕 | ✅ | ✅ patch in uso | ✅ una modifica alla volta | 🧪 in prova |
-| **Boss Katana MkI · NUX Mighty Lite BT MkII** 🆕 | lo scegli una volta | ✅ patch in uso | ✅ una modifica alla volta | 🧪 in prova |
-| **Fractal FM3 · FM9 · Axe-Fx III** 🆕 | lo scegli una volta · interfaccia MIDI | ✅ preset, scene, blocchi, canali, manopole di Amp/Drive/Delay/Riverbero/Compressore | ✅ blocchi, canali, scene, manopole (senza salvare sul pedale) | 🧪 in prova |
-| **Sonicake Pocket Master** 🆕 | lo scegli una volta · USB o Bluetooth | ✅ preset e suono in uso: 9 blocchi, manopole | ✅ blocchi accesi/spenti, manopole (senza salvare sul pedale) | 🧪 in prova |
-| **Sonicake Matribox II · II Pro** 🆕 | lo scegli una volta · USB MIDI | — (solo comandi MIDI) | ✅ cambio patch, blocchi, volume, accordatore, looper, batteria | 🧪 in prova |
-| **Valeton GP-5** 🆕 | lo scegli una volta · USB o Bluetooth | ✅ preset e suono in uso: 9 blocchi, nomi di effetti e manopole | ✅ blocchi accesi/spenti, manopole, cambio preset (senza salvare sul pedale) | 🧪 in prova |
-| **NUX Mighty Plug Pro · Mighty Space** 🆕 | lo scegli una volta · Bluetooth | — (solo comandi MIDI) | ✅ cambio canale, volume della patch, batteria | 🧪 in prova |
-| **Line 6 HX Stomp** 🆕 · **qualsiasi pedale MIDI, di qualsiasi marca** | – | – | cambio patch per ogni brano della scaletta, comandi MIDI | MIDI standard |
+| Pedali | Stato | Cosa fa | Cosa manca |
+|---|---|---|---|
+| **Zoom MS-50G · MS-70CDR** | ✅ provato su un pedale vero | lettura e backup, cambio patch, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI, **salvataggio nel pedale** (scrivi «salva») | — |
+| **Zoom MS-60B** | ✅ verificato | come l'MS-50G | salvataggio nel pedale |
+| **Zoom MS-50G+ · MS-60B+ · MS-70CDR+** | ✅ verificato | lettura, accordatore, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI | salvataggio nel pedale |
+| **Zoom G6** | ✅ verificato (firmware 2.00) | lettura, cambio patch, manopole, effetti accesi/spenti, cambio effetti, chat AI | salvataggio; Bluetooth BTA-1 solo con iPhone/iPad (sul computer serve il cavo USB) |
+| **Zoom G1 FOUR** | ✅ verificato | lettura, manopole, effetti accesi/spenti, chat AI | cambio effetti, salvataggio |
+| **Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE** | ✅ verificato | patch in uso, manopole, effetti accesi/spenti, chat AI | cambio effetti, salvataggio |
+| **Valeton GP-200** | ✅ verificato | lettura, cambio patch, manopole, effetti accesi/spenti, chat AI | salvataggio |
+| **Sonicake Pocket Master** | ✅ verificato | suono in uso, cambio preset, manopole, blocchi accesi/spenti, chat AI | salvataggio |
+| **Fractal FM3 · FM9 · Axe-Fx III** | ✅ verificato (guida MIDI Fractal) | preset, scene, blocchi accesi/spenti, canali, chat AI | editor completo delle manopole, salvataggio |
+| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G3 · G3X · B3 · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔒 solo lettura | riconoscimento, lettura delle patch, «Spiegami questa patch» | comandi al pedale: si sbloccano per tutti quando 2 utenti fanno la **prova guidata** (Impostazioni › 🧪) |
+| **Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · qualsiasi pedale MIDI** | 🎛 comandi MIDI | cambio patch per ogni brano, comandi MIDI | lettura delle patch (il pedale non la permette via MIDI) |
 
-Sui modelli ancora *in prova* funziona tutto come sull'MS-50G, con l'avviso **«Modello in prova»** e il pulsante **«Manda il registro…»**:
-un clic e ci aiuti a confermare il tuo modello.
+Dalla versione 0.9.17. Sui modelli 🔒 l'app riconosce il pedale e legge le patch, ma non gli manda comandi finché il modello non è sbloccato: fai la **prova guidata** (2 minuti) e, quando riesce su 2 dispositivi, il tuo modello si sblocca per tutti.
 
 ### 🙋 Il tuo pedale non è in elenco? Diventa tester
 
