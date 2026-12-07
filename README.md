@@ -165,6 +165,8 @@ Contact: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalcha
 
 A big thank you to **Leonardo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), who brought his experience as a musician and his pedals to designing and testing PedalChat.
 
+Thanks also to **Stefano Napo D'Orazi**, who tested PedalChat with his Zoom G6 on PC and Android, also over Bluetooth with the BTA-1 adapter, and sent the logs that made it work.
+
 Thanks also to **TJ Mac**, the first tester from the Facebook groups: his logs from a Zoom G3X and an MS-50G loaded with NAM profiles made G3/G3X patch reading and custom effects possible.
 
 Thanks also to **Ermanno**, who tested PedalChat on an MS-70CDR with custom firmware: his reports made the self-test safer on modified pedals.
@@ -386,6 +388,8 @@ Vuoi solo dire grazie? **[☕ Offri un caffè allo sviluppatore](https://buy.str
 ### 🙏 Ringraziamenti
 
 Un grande grazie a **Leonardo Locaputo** ([After Work Trio](https://www.facebook.com/share/19rLJ8WwcM/)), che ha messo a disposizione la sua esperienza da musicista e i suoi pedali per progettare e provare PedalChat.
+
+Grazie anche a **Stefano Napo D'Orazi**, che ha provato PedalChat con il suo Zoom G6 su PC e Android, anche via Bluetooth con l'adattatore BTA-1, e ha mandato i registri che hanno permesso di farlo funzionare.
 
 Grazie anche a **TJ Mac**, il primo tester arrivato dai gruppi Facebook: i suoi registri da una Zoom G3X e da un MS-50G con profili NAM hanno permesso la lettura delle patch G3/G3X e il riconoscimento degli effetti personalizzati.
 
