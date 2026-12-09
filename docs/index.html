@@ -53,7 +53,7 @@
   "@type": "Person",
   "name": "Francesco Rizzo"
  },
- "softwareVersion": "0.9.22",
+ "softwareVersion": "0.9.36",
  "url": "https://francescorizzo-cyber.github.io/patchpilot/",
  "inLanguage": [
   "en",
@@ -270,7 +270,7 @@ small,footer{color:var(--muted)}a{color:var(--blue)}footer{margin-top:3em;font-s
 <p>Thanks to <strong>TJ Mac</strong>, the first tester from the Facebook groups: his logs from a Zoom G3X and an MS-50G loaded with NAM profiles made G3/G3X patch reading and custom effects possible.</p>
 <p>Thanks to <strong>Ermanno</strong>, who tested PedalChat on an MS-70CDR with custom firmware: his reports made the self-test safer on modified pedals.</p>
 </div>
-<p class="note">📦 <strong>Today's download is 0.9.22</strong> for Windows and Linux, Android on <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 and Axe-Fx III, MIDI controllers detected automatically, custom NAM effects). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, a version signed by Apple is coming.</p>
+<p class="note">📦 <strong>Today's download is 0.9.36</strong> for Windows and Linux, Android on <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 and Axe-Fx III, MIDI controllers detected automatically, custom NAM effects). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, a version signed by Apple is coming.</p>
 <p class="note" style="border-left-color:var(--green)">🧪 <strong>Beta.</strong> Tested on a real <strong>Zoom MS-50G</strong> and, on Android, <strong>MS-70CDR</strong>; on the other models everything works the same way, with a <em>“Model in testing”</em> notice and a <strong>“Send the log…”</strong> button. Got one? <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"><strong>Become a tester: 5 minutes, full version for free</strong></a>.</p>
 <h2 id="how">How it works: three steps</h2>
 <p class="lead">You don't need to know what a compressor is, which knob is which, or how your model's menus work.</p>
@@ -334,16 +334,17 @@ small,footer{color:var(--muted)}a{color:var(--blue)}footer{margin-top:3em;font-s
 <tr><td><strong>Zoom MS-50G · MS-70CDR</strong></td><td>✅ tested on a real pedal</td><td>read and backup, patch change, knobs, effects on/off, add and change effects, AI chat, <strong>save to the pedal</strong> (type “save”)</td><td>—</td></tr>
 <tr><td><strong>Zoom MS-60B</strong></td><td>✅ verified</td><td>as the MS-50G</td><td>saving to the pedal</td></tr>
 <tr><td><strong>Zoom MS-50G+ · MS-60B+ · MS-70CDR+</strong></td><td>✅ verified</td><td>read, tuner, knobs, effects on/off, add and change effects, AI chat</td><td>saving to the pedal</td></tr>
-<tr><td><strong>Zoom G6</strong></td><td>✅ verified (firmware 2.00)</td><td>read, patch change, knobs, effects on/off, change effects, AI chat</td><td>saving; BTA-1 Bluetooth only with iPhone/iPad (use the USB cable on a computer)</td></tr>
+<tr><td><strong>Zoom G6</strong></td><td>✅ verified (firmware 2.00)</td><td>read, patch change, knobs, effects on/off, change effects (rewrites the saved patch after you confirm), AI chat</td><td>saving from the chat; BTA-1 Bluetooth only with iPhone/iPad (use the USB cable on a computer)</td></tr>
 <tr><td><strong>Zoom G1 FOUR</strong></td><td>✅ verified</td><td>read, knobs, effects on/off, AI chat</td><td>change effects, saving</td></tr>
-<tr><td><strong>Boss Katana MkII · GT-100 · GT-1000 / GT-1000CORE</strong></td><td>✅ verified</td><td>patch in use, knobs, effects on/off, AI chat</td><td>change effects, saving</td></tr>
+<tr><td><strong>Boss Katana MkII · GT-1000 / GT-1000CORE</strong></td><td>✅ verified</td><td>patch in use, knobs, effects on/off, change effect type (in test), AI chat</td><td>saving</td></tr>
+<tr><td><strong>Boss GT-100</strong></td><td>✅ verified</td><td>patch in use, knobs, effects on/off, AI chat</td><td>change effects, saving</td></tr>
 <tr><td><strong>Valeton GP-200</strong></td><td>✅ verified</td><td>read, patch change, knobs, effects on/off, AI chat</td><td>saving</td></tr>
 <tr><td><strong>Sonicake Pocket Master</strong></td><td>✅ verified</td><td>sound in use, preset change, knobs, blocks on/off, AI chat</td><td>saving</td></tr>
-<tr><td><strong>Fractal FM3 · FM9 · Axe-Fx III</strong></td><td>✅ verified (Fractal MIDI guide)</td><td>presets, scenes, blocks on/off, channels, AI chat</td><td>full knob editing, saving</td></tr>
+<tr><td><strong>Fractal FM3 · FM9 · Axe-Fx III</strong></td><td>✅ verified (Fractal MIDI guide)</td><td>presets, scenes, blocks on/off, channels, knobs of Amp, Drive, Delay, Reverb and Compressor (in test), AI chat</td><td>other knobs, saving</td></tr>
 <tr><td><strong>Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G3 · G3X · B3 · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5</strong></td><td>🔒 read only</td><td>recognition, reading patches, “Explain this patch”</td><td>commands to the pedal: unlocked for everyone when 2 users complete the <strong>guided test</strong> (Settings › 🧪)</td></tr>
 <tr><td><strong>Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · any MIDI pedal</strong></td><td>🎛 MIDI commands</td><td>patch change for each song, MIDI controls</td><td>reading patches (not available over MIDI)</td></tr>
 </table></div>
-<p class="note">From version 0.9.17. On 🔒 models the app recognises the pedal and reads the patches, but sends it no commands until the model is unlocked: run the <strong>guided test</strong> (2 minutes) and, once it succeeds on 2 devices, your model is unlocked for everyone.</p>
+<p class="note">From version 0.9.36. On 🔒 models the app recognises the pedal and reads the patches, but sends it no commands until the model is unlocked: run the <strong>guided test</strong> (2 minutes) and, once it succeeds on 2 devices, your model is unlocked for everyone.</p>
 <p class="note">🙋 <strong>Your pedal is not in the list? Become a tester.</strong> The computer program has a <strong>Tester</strong> page: a guided recording that only listens. It sends nothing but the standard MIDI identity request, then records what the pedal sends while you change patch and turn a knob. Email the file to <a href="mailto:autofonic.mixer+pedalchat@gmail.com">autofonic.mixer+pedalchat@gmail.com</a> · <a href="https://www.youtube.com/@AutoFonicMixer">YouTube</a> with brand and model.</p>
 <h2 id="screens">What it looks like</h2>
 <p class="lead">Screens from the computer program (version 0.9.0).</p>
