@@ -124,7 +124,7 @@ Got a pedal you would like in PedalChat? Lend it to me for a few days: I will ad
 
 The computer program has a **Tester** page: a guided recording that only **listens**. It sends your pedal nothing but
 the standard MIDI identity request, then records what the pedal sends while you change patch and turn a knob.
-Save the file and send it to **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** with brand and model.
+Save the file and send it to **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** with brand and model.
 
 ## ⬇️ Install
 
@@ -172,7 +172,7 @@ Then **plug the pedal in with its USB cable**: that's it. *(Close Guitar Lab or 
 One code per computer. On Android the full version is bought inside the app, with Google Play.
 Just want to say thanks? **[☕ Buy the developer a coffee](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (card, any amount) or **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. In the Android app: Settings › Support ♥ › ☕ (€1.99, through Google Play).
 
-Contact: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** · Videos: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
+Contact: **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** · Videos: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
 
 ### 🙏 Thanks
 
@@ -363,7 +363,7 @@ Hai un pedale che vorresti in PedalChat? Prestamelo per qualche giorno: lo integ
 
 Il programma per computer ha la pagina **Tester**: una registrazione guidata che **ascolta soltanto**. Al pedale manda
 solo la richiesta di identità MIDI standard, poi registra quello che il pedale invia mentre cambi patch e giri una manopola.
-Salva il file e mandalo ad **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** con marca e modello.
+Salva il file e mandalo ad **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** con marca e modello.
 
 ## ⬇️ Installazione
 
@@ -490,4 +490,4 @@ canzoni e microfono vengono misurati sul tuo dispositivo. Tutto il resto funzion
 PedalChat è un progetto indipendente, **non affiliato, approvato o sponsorizzato da Zoom Corporation, Boss/Roland, Valeton, NUX, Line 6, Fractal Audio o Sonicake**.
 I nomi di marche e modelli sono marchi dei rispettivi proprietari, citati solo per indicare la compatibilità.
 
-Contatti: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** · Video: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
+Contatti: **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** · Video: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
