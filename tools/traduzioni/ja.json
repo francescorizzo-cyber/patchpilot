@@ -1,6 +1,6 @@
 {
-"_title": "PedalChat（旧PatchPilot）– ギターペダルのためのAI：Zoom・Boss・NUXのマルチエフェクターとチャット · Android, Windows, Mac, Linux",
-"_desc": "PedalChatはマルチエフェクターのためのAI：ペダルとのチャットです。欲しい音を書くと、AIがペダルを設定します：Zoom MS-50G、G1 FOUR、G3、G5n、G6、Boss Katana、GT-1000、Valeton GP-200、NUX。Google PlayのAndroidアプリのほか、Windows・Mac・Linuxにも対応。旧名PatchPilot。",
+"_title": "PedalChat（旧PatchPilot）– ギターペダルのためのAI：Zoomのマルチエフェクターとチャット · Android, Windows, Mac, Linux",
+"_desc": "PedalChatはマルチエフェクターのためのAI：ペダルとのチャットです。欲しい音を書くと、AIがペダルを設定します：Zoom MS-50G、MS-50G+、MS-70CDR、B3、G6（ほかの機種も準備中）。Google PlayのAndroidアプリのほか、Windows・Mac・Linuxにも対応。旧名PatchPilot。",
 "1": "使い方",
 "2": "機能",
 "3": "ペダル",
@@ -430,7 +430,7 @@
 "496": "バージョン0.9.41から。🔒の機種では、アプリはペダルを認識してパッチを読みますが、機種が解放されるまでコマンドは送りません：",
 "497": "はい：PedalChatはマルチエフェクターのためのAIです。ペダルをUSBでAndroidスマホかパソコンにつなぎ、欲しい音をチャットに書くと（「もっと歪ませて」「80年代のディレイ」）、AIがペダルのエフェクトとツマミを設定します。Zoom MS-50G、MS-50G+、MS-70CDR、B3、G6で実機テスト済み。Zoom・Boss・Valeton・NUXの30機種以上を準備中で、パッチ切り替えはすべてのMIDIペダルで使えます。旧名PatchPilot。",
 "498": "実機テスト済み 💎：Zoom MS-50G、MS-50G+、MS-70CDR、B3、G6。準備中（すでに接続でき、テスト中として動作）：Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 、 GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master。Matribox II、NUX Mighty Plug Pro / Space、Line 6 HX Stomp、すべてのMIDIペダル：曲ごとのパッチ切り替え。",
-"478": "=",
+"478": "Zoom MS-50G、MS-50G+、MS-70CDR、B3、G6",
 "492": "=",
 "499": "PedalChatに対応させたいペダルはありますか？数日間貸してください。",
 "500": "プログラムに対応させて、",
@@ -442,5 +442,8 @@
 "506": "、そして謝辞にお名前を掲載します。できる限り対応しますが、プロトコルが非公開のペダルもあります。",
 "507": "個別にご連絡ください",
 "508": "。送り先をお知らせします。",
-"509": "="
+"509": "=",
+"510": "現在のダウンロードは0.9.41",
+"511": "。Mac：",
+"512": "はい。さらにLinuxでも動き、アプリのないMS-50G、MS-70CDRなどの旧機種にも対応します。Zoomのエフェクトファイルはインストールしません：それには引き続きZoomのソフトが必要です。"
 }

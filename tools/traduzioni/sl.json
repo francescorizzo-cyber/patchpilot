@@ -1,6 +1,6 @@
 {
-"_title": "PedalChat (prej PatchPilot) – AI za kitarske pedale: klepetaj s svojim multiefektom Zoom, Boss, NUX · Android, Windows, Mac, Linux",
-"_desc": "PedalChat je AI za multiefekt pedale: klepet s tvojim pedalom. Napiši zvok, ki ga želiš, in AI nastavi pedal: Zoom MS-50G, G1 FOUR, G3, G5n, G6, Boss Katana, GT-1000, Valeton GP-200, NUX. Aplikacija za Android na Google Play ter Windows, Mac in Linux. Prej PatchPilot.",
+"_title": "PedalChat (prej PatchPilot) – AI za kitarske pedale: klepetaj s svojim multiefektom Zoom · Android, Windows, Mac, Linux",
+"_desc": "PedalChat je AI za multiefekt pedale: klepet s tvojim pedalom. Napiši zvok, ki ga želiš, in AI nastavi pedal: Zoom MS-50G, MS-50G+, MS-70CDR, B3 in G6 (več pedalov na poti). Aplikacija za Android na Google Play ter Windows, Mac in Linux. Prej PatchPilot.",
 "1": "Kako deluje",
 "2": "Funkcije",
 "3": "Pedali",
@@ -428,7 +428,7 @@
 "496": "Od različice 0.9.41. Pri modelih 🔒 aplikacija prepozna pedal in bere patche, a mu ne pošilja ukazov, dokler model ni odklenjen: opravi",
 "497": "Da: PedalChat je AI za multiefekt pedale. Priklopi pedal prek USB na telefon Android ali računalnik, v klepet napiši zvok, ki ga želiš (»več popačenja«, »delay iz 80. let«), in AI nastavi efekte in gumbe na pedalu. Preizkušen je na Zoom MS-50G, MS-50G+, MS-70CDR, B3 in G6; več kot 30 pedalov Zoom, Boss, Valeton in NUX je na poti, za menjavo patcha pa deluje z vsakim MIDI pedalom. Prej PatchPilot.",
 "498": "Preizkušeni na pravih pedalih 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 in G6. Na poti (se že povežejo in delujejo v testiranju): Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 in GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master. Z Matribox II, NUX Mighty Plug Pro / Space, Line 6 HX Stomp in vsakim MIDI pedalom: menjava patcha za vsako pesem.",
-"478": "=",
+"478": "Zoom MS-50G, MS-50G+, MS-70CDR, B3 in G6",
 "492": "=",
 "499": "Imaš pedal, ki bi ga rad videl v PedalChatu? Posodi mi ga za nekaj dni.",
 "500": "Vključim ga v program in",
@@ -440,5 +440,8 @@
 "506": "in tvoje ime med zahvalami. Potrudil se bom, a nekateri pedali uporabljajo zaprt protokol.",
 "507": "Piši mi zasebno",
 "508": "in povem ti, kam ga pošlješ.",
-"509": "="
+"509": "=",
+"510": "Današnji prenos je 0.9.41",
+"511": ". Mac:",
+"512": "Da, poleg tega teče na Linuxu in deluje s starejšimi modeli, kot so MS-50G in MS-70CDR, ki nimajo aplikacije. Ne namešča Zoomovih datotek efektov: za to še vedno potrebuješ Zoomovo programsko opremo."
 }

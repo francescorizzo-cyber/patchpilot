@@ -1,6 +1,6 @@
 {
-"_title": "PedalChat (ex-PatchPilot) – IA pour pédales de guitare : discutez avec votre multi-effets Zoom, Boss, NUX · Android, Windows, Mac, Linux",
-"_desc": "PedalChat est une IA pour pédales multi-effets : un chat avec votre pédale. Écrivez le son que vous voulez et l'IA règle votre pédale : Zoom MS-50G, G1 FOUR, G3, G5n, G6, Boss Katana, GT-1000, Valeton GP-200, NUX. App Android sur Google Play, plus Windows, Mac et Linux. Anciennement PatchPilot.",
+"_title": "PedalChat (ex-PatchPilot) – IA pour pédales de guitare : discutez avec votre multi-effets Zoom · Android, Windows, Mac, Linux",
+"_desc": "PedalChat est une IA pour pédales multi-effets : un chat avec votre pédale. Écrivez le son que vous voulez et l'IA règle votre pédale : Zoom MS-50G, MS-50G+, MS-70CDR, B3 et G6 (d'autres pédales à venir). App Android sur Google Play, plus Windows, Mac et Linux. Anciennement PatchPilot.",
 "1": "Comment ça marche",
 "2": "Fonctions",
 "3": "Pédales",
@@ -430,7 +430,7 @@
 "496": "Depuis la version 0.9.41. Sur les modèles 🔒 l'app reconnaît la pédale et lit les patchs, mais ne lui envoie aucune commande tant que le modèle n'est pas débloqué : faites le",
 "497": "Oui : PedalChat est une IA pour pédales multi-effets. Branchez la pédale en USB à un téléphone Android ou à un ordinateur, écrivez dans le chat le son voulu (« plus de distorsion », « delay années 80 ») et l'IA règle effets et boutons sur la pédale. Testé sur Zoom MS-50G, MS-50G+, MS-70CDR, B3 et G6 ; plus de 30 pédales Zoom, Boss, Valeton et NUX sont à venir, et il fonctionne avec toute pédale MIDI pour changer de patch. Anciennement PatchPilot.",
 "498": "Testées sur de vraies pédales 💎 : Zoom MS-50G, MS-50G+, MS-70CDR, B3 et G6. À venir (elles se connectent déjà et fonctionnent en test) : Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 et GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master. Avec Matribox II, NUX Mighty Plug Pro / Space, Line 6 HX Stomp et toute pédale MIDI : changement de patch pour chaque morceau.",
-"478": "=",
+"478": "Zoom MS-50G, MS-50G+, MS-70CDR, B3 et G6",
 "492": "=",
 "499": "Vous avez une pédale que vous aimeriez voir dans PedalChat ? Prêtez-la-moi quelques jours.",
 "500": "Je l'intègre au programme et",
@@ -442,5 +442,8 @@
 "506": "et votre nom dans les remerciements. Je ferai de mon mieux pour l'intégrer, mais certaines pédales utilisent un protocole fermé.",
 "507": "Écrivez-moi en privé",
 "508": "et je vous dirai où l'envoyer.",
-"509": "="
+"509": "=",
+"510": "Le téléchargement du jour est la 0.9.41",
+"511": ". Mac :",
+"512": "Oui, et il tourne aussi sous Linux et fonctionne avec des modèles anciens comme MS-50G et MS-70CDR qui n'ont pas d'app. Il n'installe pas les fichiers d'effets Zoom : pour cela il faut toujours le logiciel Zoom."
 }

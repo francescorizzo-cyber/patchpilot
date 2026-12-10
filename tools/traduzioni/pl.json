@@ -1,6 +1,6 @@
 {
-"_title": "PedalChat (dawniej PatchPilot) – AI do efektów gitarowych: rozmawiaj ze swoim multiefektem Zoom, Boss, NUX · Android, Windows, Mac, Linux",
-"_desc": "PedalChat to AI do multiefektów: czat z twoim efektem. Napisz, jakiego brzmienia chcesz, a AI ustawi efekt: Zoom MS-50G, G1 FOUR, G3, G5n, G6, Boss Katana, GT-1000, Valeton GP-200, NUX. Aplikacja na Androida w Google Play oraz Windows, Mac i Linux. Dawniej PatchPilot.",
+"_title": "PedalChat (dawniej PatchPilot) – AI do efektów gitarowych: rozmawiaj ze swoim multiefektem Zoom · Android, Windows, Mac, Linux",
+"_desc": "PedalChat to AI do multiefektów: czat z twoim efektem. Napisz, jakiego brzmienia chcesz, a AI ustawi efekt: Zoom MS-50G, MS-50G+, MS-70CDR, B3 i G6 (kolejne efekty w drodze). Aplikacja na Androida w Google Play oraz Windows, Mac i Linux. Dawniej PatchPilot.",
 "1": "Jak to działa",
 "2": "Funkcje",
 "3": "Efekty",
@@ -428,7 +428,7 @@
 "496": "Od wersji 0.9.41. Przy modelach 🔒 aplikacja rozpoznaje efekt i czyta patche, ale nie wysyła poleceń, dopóki model nie zostanie odblokowany: zrób",
 "497": "Tak: PedalChat to AI do multiefektów. Podłącz efekt przez USB do telefonu z Androidem lub komputera, napisz na czacie, jakiego brzmienia chcesz („więcej przesteru”, „delay z lat 80”), a AI ustawi efekty i gałki w urządzeniu. Przetestowano na Zoom MS-50G, MS-50G+, MS-70CDR, B3 i G6; ponad 30 kolejnych efektów Zoom, Boss, Valeton i NUX jest w drodze, a do zmiany patchy działa każdy efekt MIDI. Dawniej PatchPilot.",
 "498": "Przetestowane na prawdziwych efektach 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 i G6. W drodze (już się łączą i działają w testach): Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 i GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master. Z Matribox II, NUX Mighty Plug Pro / Space, Line 6 HX Stomp i każdym efektem MIDI: zmiana patcha dla każdego utworu.",
-"478": "=",
+"478": "Zoom MS-50G, MS-50G+, MS-70CDR, B3 i G6",
 "492": "=",
 "499": "Masz efekt, który chcesz zobaczyć w PedalChat? Pożycz mi go na kilka dni.",
 "500": "Dodam go do programu i",
@@ -440,5 +440,8 @@
 "506": "i twoje imię wśród podziękowań. Zrobię, co w mojej mocy, ale niektóre efekty mają zamknięty protokół.",
 "507": "Napisz do mnie prywatnie",
 "508": ", a powiem ci, dokąd go wysłać.",
-"509": "="
+"509": "=",
+"510": "Dzisiejsza wersja do pobrania to 0.9.41",
+"511": ". Mac:",
+"512": "Tak, a do tego działa na Linuksie i ze starszymi modelami, jak MS-50G i MS-70CDR, które nie mają aplikacji. Nie instaluje plików efektów Zoom: do tego nadal potrzebujesz oprogramowania Zoom."
 }

@@ -1,6 +1,6 @@
 {
-"_title": "PedalChat (antes PatchPilot) – IA para pedales de guitarra: chatea con tu pedal multiefectos Zoom, Boss, NUX · Android, Windows, Mac, Linux",
-"_desc": "PedalChat es IA para pedales multiefectos: un chat con tu pedal. Escribe el sonido que quieres y la IA ajusta tu pedal: Zoom MS-50G, G1 FOUR, G3, G5n, G6, Boss Katana, GT-1000, Valeton GP-200, NUX. App Android en Google Play, además de Windows, Mac y Linux. Antes se llamaba PatchPilot.",
+"_title": "PedalChat (antes PatchPilot) – IA para pedales de guitarra: chatea con tu pedal multiefectos Zoom · Android, Windows, Mac, Linux",
+"_desc": "PedalChat es IA para pedales multiefectos: un chat con tu pedal. Escribe el sonido que quieres y la IA ajusta tu pedal: Zoom MS-50G, MS-50G+, MS-70CDR, B3 y G6 (más pedales en camino). App Android en Google Play, además de Windows, Mac y Linux. Antes se llamaba PatchPilot.",
 "0": "=",
 "1": "Cómo funciona",
 "2": "Funciones",
@@ -498,7 +498,7 @@
 "496": "Desde la versión 0.9.41. En los modelos 🔒 la app reconoce el pedal y lee los patches, pero no le envía comandos hasta que el modelo se desbloquea: haz la",
 "497": "Sí: PedalChat es IA para pedales multiefectos. Conecta el pedal por USB a un móvil Android o a un ordenador, escribe en el chat el sonido que quieres («más distorsión», «delay de los 80») y la IA ajusta efectos y perillas en el pedal. Está probado en Zoom MS-50G, MS-50G+, MS-70CDR, B3 y G6; hay más de 30 pedales Zoom, Boss, Valeton y NUX en camino, y funciona con cualquier pedal MIDI para cambiar de patch. Antes se llamaba PatchPilot.",
 "498": "Probados en pedales reales 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 y G6. En camino (ya se conectan y funcionan en prueba): Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 y GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master. Con Matribox II, NUX Mighty Plug Pro / Space, Line 6 HX Stomp y cualquier pedal MIDI: cambio de patch para cada canción.",
-"478": "=",
+"478": "Zoom MS-50G, MS-50G+, MS-70CDR, B3 y G6",
 "492": "=",
 "499": "¿Tienes un pedal que te gustaría ver en PedalChat? Préstamelo unos días.",
 "500": "Lo integro en el programa y",
@@ -510,5 +510,8 @@
 "506": "y tu nombre en los agradecimientos. Haré lo posible por integrarlo, pero algunos pedales usan un protocolo cerrado.",
 "507": "Escríbeme en privado",
 "508": "y te digo dónde enviarlo.",
-"509": "="
+"509": "=",
+"510": "La descarga de hoy es la 0.9.41",
+"511": ". Mac:",
+"512": "Sí, y además funciona en Linux y con modelos antiguos como MS-50G y MS-70CDR que no tienen app. No instala los archivos de efectos de Zoom: para eso sigues necesitando el software de Zoom."
 }

@@ -1,6 +1,6 @@
 {
-"_title": "PedalChat (tidligere PatchPilot) – AI til guitarpedaler: chat med din Zoom-, Boss-, NUX-multieffekt · Android, Windows, Mac, Linux",
-"_desc": "PedalChat er AI til multieffektpedaler: en chat med din pedal. Skriv den lyd, du vil have, og AI'en indstiller pedalen: Zoom MS-50G, G1 FOUR, G3, G5n, G6, Boss Katana, GT-1000, Valeton GP-200, NUX. Android-app på Google Play, plus Windows, Mac og Linux. Tidligere PatchPilot.",
+"_title": "PedalChat (tidligere PatchPilot) – AI til guitarpedaler: chat med din Zoom-multieffekt · Android, Windows, Mac, Linux",
+"_desc": "PedalChat er AI til multieffektpedaler: en chat med din pedal. Skriv den lyd, du vil have, og AI'en indstiller pedalen: Zoom MS-50G, MS-50G+, MS-70CDR, B3 og G6 (flere pedaler på vej). Android-app på Google Play, plus Windows, Mac og Linux. Tidligere PatchPilot.",
 "1": "Sådan virker det",
 "2": "Funktioner",
 "3": "Pedaler",
@@ -427,7 +427,7 @@
 "496": "Fra version 0.9.41. På 🔒-modeller genkender appen pedalen og læser patches, men sender ingen kommandoer, før modellen er låst op: gennemfør",
 "497": "Ja: PedalChat er AI til multieffektpedaler. Tilslut pedalen via USB til en Android-telefon eller en computer, skriv den lyd, du vil have, i chatten (”mere forvrængning”, ”80'er-delay”), og AI'en indstiller effekter og knapper på pedalen. Den er testet på Zoom MS-50G, MS-50G+, MS-70CDR, B3 og G6; over 30 pedaler fra Zoom, Boss, Valeton og NUX er på vej, og den virker med enhver MIDI-pedal til patchskift. Tidligere PatchPilot.",
 "498": "Testet på rigtige pedaler 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 og G6. På vej (forbinder allerede og virker i test): Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 og GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master. Med Matribox II, NUX Mighty Plug Pro / Space, Line 6 HX Stomp og enhver MIDI-pedal: patchskift til hver sang.",
-"478": "=",
+"478": "Zoom MS-50G, MS-50G+, MS-70CDR, B3 og G6",
 "492": "=",
 "499": "Har du en pedal, du gerne vil se i PedalChat? Lån mig den et par dage.",
 "500": "Jeg lægger den ind i programmet og",
@@ -439,5 +439,8 @@
 "506": "og dit navn blandt takkene. Jeg gør mit bedste, men nogle pedaler bruger en lukket protokol.",
 "507": "Skriv til mig privat",
 "508": ", så fortæller jeg, hvor du skal sende den.",
-"509": "="
+"509": "=",
+"510": "Dagens download er 0.9.41",
+"511": ". Mac:",
+"512": "Ja, og den kører også på Linux og virker med ældre modeller som MS-50G og MS-70CDR, der ikke har en app. Den installerer ikke Zooms effektfiler: til det skal du stadig bruge Zooms software."
 }
