@@ -116,6 +116,10 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 
 From version 0.9.41. On 🔒 models the app recognises the pedal and reads the patches, but sends it no commands until the model is unlocked: run the **guided test** (2 minutes) and, once it succeeds on 2 devices, your model is unlocked for everyone.
 
+### 📦 Lend me your pedal
+
+Got a pedal you would like in PedalChat? Lend it to me for a few days: I will add it to the program and **send it back within 7 days**, with tracked and insured return shipping **paid by me** (from Europe). No factory reset, a backup when it arrives. In return: **the full version free forever** and your name among the thanks. Some pedals use a closed protocol, but I will do my best. [Write to me privately](mailto:autofonic.mixer+pedalchat@gmail.com?subject=Lending%20my%20pedal) and I will tell you where to send it.
+
 ### 🙋 Your pedal is not in the list? Become a tester
 
 The computer program has a **Tester** page: a guided recording that only **listens**. It sends your pedal nothing but
@@ -350,6 +354,10 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 | **Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · qualsiasi pedale MIDI** | 🎛 comandi MIDI | cambio patch per ogni brano, comandi MIDI | lettura delle patch (il pedale non la permette via MIDI) |
 
 Dalla versione 0.9.41. Sui modelli 🔒 l'app riconosce il pedale e legge le patch, ma non gli manda comandi finché il modello non è sbloccato: fai la **prova guidata** (2 minuti) e, quando riesce su 2 dispositivi, il tuo modello si sblocca per tutti.
+
+### 📦 Prestami il tuo pedale
+
+Hai un pedale che vorresti in PedalChat? Prestamelo per qualche giorno: lo integro nel programma e **te lo rispedisco entro 7 giorni**, con la spedizione di ritorno tracciata e assicurata **a mio carico** (dall'Europa). Niente ripristino di fabbrica, backup all'arrivo. In cambio: **versione completa gratis per sempre** e il tuo nome tra i ringraziamenti. Alcuni pedali hanno un protocollo chiuso, ma faccio il possibile. [Scrivimi in privato](mailto:autofonic.mixer+pedalchat@gmail.com?subject=Presto%20il%20mio%20pedale) e ti dico dove spedirlo.
 
 ### 🙋 Il tuo pedale non è in elenco? Diventa tester
 

@@ -497,5 +497,16 @@
 "🎛 Patch changes with MIDI commands only",
 "From version 0.9.41. On 🔒 models the app recognises the pedal and reads the patches, but sends it no commands until the model is unlocked: run the",
 "Yes: PedalChat is AI for multi-effects pedals. Connect the pedal by USB to an Android phone or a computer, type the sound you want in the chat (“more distortion”, “80s delay”) and the AI sets the effects and knobs on the pedal. It is tested on Zoom MS-50G, MS-50G+, MS-70CDR, B3 and G6; 30+ more Zoom, Boss, Valeton and NUX pedals are coming, and it works with any MIDI pedal for patch changes. Formerly called PatchPilot.",
-"Tested on real pedals 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 and G6. Coming (they already connect and work in testing): Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 and GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master. With Matribox II, NUX Mighty Plug Pro / Space, Line 6 HX Stomp and any MIDI pedal: patch changes for every song."
+"Tested on real pedals 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 and G6. Coming (they already connect and work in testing): Zoom MS-60B, MS-60B+, MS-70CDR+, MS-80IR+, MS-200D+, MS-90LP+, G1on/B1on, G3/G3X, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, B3n, G11, B6, Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200 and GP-5, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master. With Matribox II, NUX Mighty Plug Pro / Space, Line 6 HX Stomp and any MIDI pedal: patch changes for every song.",
+"Got a pedal you would like in PedalChat? Lend it to me for a few days.",
+"I will add it to the program and",
+"send it back within 7 days",
+", with tracked and insured return shipping",
+"paid by me",
+"(from Europe). Your patches stay as they were: no factory reset, a backup when it arrives. In return:",
+"the full version free forever",
+"and your name among the thanks. I will do my best to add it, but some pedals use a closed protocol.",
+"Write to me privately",
+"and I will tell you where to send it.",
+"Zoom MS-50G+"
 ]
