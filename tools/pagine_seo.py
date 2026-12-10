@@ -17,15 +17,15 @@ STYLE = re.search(r"<style>.*?</style>", open(os.path.join(ROOT, "index.html"), 
 # nome, tipo, basso
 PEDALS = [
     ("Zoom MS-50G", "classic_t", False),
-    ("Zoom MS-60B", "classic", True), ("Zoom MS-70CDR", "classic", False),
+    ("Zoom MS-60B", "classic", True), ("Zoom MS-70CDR", "classic_t", False),
     ("Zoom G1on", "classic", False), ("Zoom G1Xon", "classic", False), ("Zoom B1on", "classic", True), ("Zoom B1Xon", "classic", True),
-    ("Zoom G3", "classic", False), ("Zoom G3X", "classic", False), ("Zoom B3", "classic", True),
+    ("Zoom G3", "classic", False), ("Zoom G3X", "classic", False), ("Zoom B3", "b3", True),
     ("Zoom MS-50G+", "plus", False), ("Zoom MS-60B+", "plus", True), ("Zoom MS-70CDR+", "plus", False),
     ("Zoom MS-80IR+", "plus", False), ("Zoom MS-200D+", "plus", False), ("Zoom MS-90LP+", "plus", False),
     ("Zoom G2 FOUR", "four", False), ("Zoom G2X FOUR", "four", False), ("Zoom B2 FOUR", "four", True),
     ("Zoom G1 FOUR", "fourc", False), ("Zoom G1X FOUR", "fourc", False), ("Zoom B1 FOUR", "fourc", True), ("Zoom B1X FOUR", "fourc", True),
     ("Zoom G3n", "fourc", False), ("Zoom G3Xn", "fourc", False), ("Zoom G5n", "fourc", False), ("Zoom B3n", "fourc", True),
-    ("Zoom G6", "g", False), ("Zoom G11", "g", False), ("Zoom B6", "g", True),
+    ("Zoom G6", "g6", False), ("Zoom G11", "g", False), ("Zoom B6", "g", True),
     ("Boss Katana MkII", "brand", False), ("Boss GT-100", "brand", False), ("Boss GT-1000 / GT-1000CORE", "brand", False),
     ("Valeton GP-200", "brand", False), ("Boss Katana MkI", "brand_m", False), ("NUX Mighty Lite BT MkII", "brand_m", False),
     ("Line 6 HX Stomp", "midi", False),
@@ -44,7 +44,9 @@ def short(name):
 
 CAP = {
     "en": {
-        "classic_t": dict(rec="✅", read="✅ all 50 patches", backup="✅ all patches, at every connection", sets="✅ effects, switches and knobs in one go — it can also add or swap effects", tuner="—", status="✅ tested on a real pedal (firmware 3.10)"),
+        "classic_t": dict(rec="✅", read="✅ all 50 patches", backup="✅ all patches, at every connection", sets="✅ effects, switches and knobs in one go — it can also add or swap effects", tuner="—", status="💎 tried by the developer on a real pedal: it all works, saving included"),
+        "b3": dict(rec="✅", read="✅ all patches, with the 3 effects and their names", backup="✅ all patches, at every connection", sets="✅ knobs, switches and effects live — it can also add or swap effects", tuner="—", status="💎 tried by the developer on a real pedal"),
+        "g6": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects; it adds, changes and removes effects, also by hand (rewrites the saved patch after you confirm)", tuner="—", status="✅ tried by a tester on a real pedal (USB cable); Bluetooth BTA-1 on a computer still in test"),
         "classic": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at every connection", sets="✅ effects, switches and knobs in one go — it can also add or swap effects", tuner="—", status="🧪 in test: works like the MS-50G, with a “send the log” button"),
         "plus": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects, one change at a time", tuner="✅", status="🧪 in test"),
         "four": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects, one change at a time", tuner="✅", status="🧪 in test"),
@@ -55,7 +57,9 @@ CAP = {
         "midi": dict(rec="—", read="—", backup="—", sets="patch change for each song of the setlist (standard MIDI)", tuner="—", status="standard MIDI"),
     },
     "it": {
-        "classic_t": dict(rec="✅", read="✅ tutte le 50 patch", backup="✅ tutte le patch, a ogni collegamento", sets="✅ effetti, interruttori e manopole in un colpo — può anche aggiungere o sostituire effetti", tuner="—", status="✅ provato su un pedale vero (firmware 3.10)"),
+        "classic_t": dict(rec="✅", read="✅ tutte le 50 patch", backup="✅ tutte le patch, a ogni collegamento", sets="✅ effetti, interruttori e manopole in un colpo — può anche aggiungere o sostituire effetti", tuner="—", status="💎 provato dallo sviluppatore su un pedale vero: funziona tutto, salvataggio compreso"),
+        "b3": dict(rec="✅", read="✅ tutte le patch, con i 3 effetti e i loro nomi", backup="✅ tutte le patch, a ogni collegamento", sets="✅ manopole, interruttori ed effetti dal vivo — può anche aggiungere o sostituire effetti", tuner="—", status="💎 provato dallo sviluppatore su un pedale vero"),
+        "g6": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti; aggiunge, cambia e toglie effetti, anche a mano (riscrive la patch salvata dopo la tua conferma)", tuner="—", status="✅ provato da un tester su un pedale vero (cavo USB); Bluetooth BTA-1 sul computer ancora in prova"),
         "classic": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, a ogni collegamento", sets="✅ effetti, interruttori e manopole in un colpo — può anche aggiungere o sostituire effetti", tuner="—", status="🧪 in prova: funziona come l'MS-50G, con il pulsante «invia il registro»"),
         "plus": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti, un cambio alla volta", tuner="✅", status="🧪 in prova"),
         "four": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti, un cambio alla volta", tuner="✅", status="🧪 in prova"),
@@ -117,11 +121,11 @@ T = {
 }
 
 BACKUP_SENTENCE = {
-    "en": {"classic_t": "PedalChat reads all 50 patches and saves a backup at every connection", "classic": "PedalChat reads all the patches and saves a backup at every connection",
+    "en": {"b3": "PedalChat reads all the patches and saves a backup at every connection", "g6": "PedalChat reads all the patches and saves a backup at the first connection", "classic_t": "PedalChat reads all 50 patches and saves a backup at every connection", "classic": "PedalChat reads all the patches and saves a backup at every connection",
            "plus": "At the first connection PedalChat reads all the patches and saves a backup", "four": "At the first connection PedalChat reads all the patches and saves a backup",
            "fourc": "At the first connection PedalChat reads all the patches and saves a backup", "g": "At the first connection PedalChat reads all the patches and saves a backup",
            "brand": "PedalChat saves the patch in use before changing it", "brand_m": "PedalChat saves the patch in use before changing it", "midi": "This pedal only receives patch changes, so there is nothing to back up"},
-    "it": {"classic_t": "PedalChat legge tutte le 50 patch e salva il backup a ogni collegamento", "classic": "PedalChat legge tutte le patch e salva il backup a ogni collegamento",
+    "it": {"b3": "PedalChat legge tutte le patch e salva il backup a ogni collegamento", "g6": "PedalChat legge tutte le patch e salva il backup al primo collegamento", "classic_t": "PedalChat legge tutte le 50 patch e salva il backup a ogni collegamento", "classic": "PedalChat legge tutte le patch e salva il backup a ogni collegamento",
            "plus": "Al primo collegamento PedalChat legge tutte le patch e salva il backup", "four": "Al primo collegamento PedalChat legge tutte le patch e salva il backup",
            "fourc": "Al primo collegamento PedalChat legge tutte le patch e salva il backup", "g": "Al primo collegamento PedalChat legge tutte le patch e salva il backup",
            "brand": "PedalChat salva la patch in uso prima di cambiarla", "brand_m": "PedalChat salva la patch in uso prima di cambiarla", "midi": "Questo pedale riceve solo i cambi patch, quindi non c'è niente da salvare"},
@@ -342,6 +346,12 @@ def md_to_html(text):
 
 
 def lang_page(code):
+    # (10/12/2026) La pagina di ogni lingua è la pagina inglese tradotta: tools/pagina_tradotta.py + tools/traduzioni/
+    import pagina_tradotta
+    return pagina_tradotta.build(code)[0]
+
+
+def lang_page_vecchia(code):
     d = LANG_PAGES[code]
     short_d, full = store_text(code)
     url = SITE + code + "/"

@@ -14,6 +14,26 @@ def _cap(all50, allp, every, first, inuse, one, sets_classic, sets_change, sets_
     }
 
 
+# (10/12/2026) diamanti (provati dallo sviluppatore), B3 e G6 provato da un tester
+_EXTRA = {
+    "es": dict(dia="probado por el desarrollador en un pedal real: funciona todo, guardado incluido", dia_b3="probado por el desarrollador en un pedal real",
+               b3_read="todos los patches, con los 3 efectos y sus nombres", b3_sets="potenciómetros, interruptores y efectos en directo — también puede añadir o cambiar efectos",
+               g6_sets="potenciómetros, interruptores y efectos; añade, cambia y quita efectos, también a mano (reescribe el patch guardado tras tu confirmación)",
+               g6_status="probado por un tester en un pedal real (cable USB); Bluetooth BTA-1 en el ordenador aún en prueba"),
+    "fr": dict(dia="testé par le développeur sur une vraie pédale : tout fonctionne, sauvegarde comprise", dia_b3="testé par le développeur sur une vraie pédale",
+               b3_read="tous les patchs, avec les 3 effets et leurs noms", b3_sets="potards, interrupteurs et effets en direct — il peut aussi ajouter ou remplacer des effets",
+               g6_sets="potards, interrupteurs et effets ; ajoute, change et retire des effets, aussi à la main (réécrit le patch enregistré après ta confirmation)",
+               g6_status="testé par un testeur sur une vraie pédale (câble USB) ; Bluetooth BTA-1 sur ordinateur encore en test"),
+    "de": dict(dia="vom Entwickler am echten Pedal getestet: alles funktioniert, Speichern inklusive", dia_b3="vom Entwickler am echten Pedal getestet",
+               b3_read="alle Patches, mit den 3 Effekten und ihren Namen", b3_sets="Regler, Schalter und Effekte live — kann auch Effekte hinzufügen oder tauschen",
+               g6_sets="Regler, Schalter und Effekte; fügt Effekte hinzu, tauscht und entfernt sie, auch von Hand (schreibt den gespeicherten Patch nach deiner Bestätigung neu)",
+               g6_status="von einem Tester am echten Pedal getestet (USB-Kabel); Bluetooth BTA-1 am Computer noch im Test"),
+    "pt": dict(dia="testado pelo desenvolvedor em uma pedaleira real: tudo funciona, salvamento incluído", dia_b3="testado pelo desenvolvedor em uma pedaleira real",
+               b3_read="todos os patches, com os 3 efeitos e seus nomes", b3_sets="knobs, chaves e efeitos ao vivo — também pode adicionar ou trocar efeitos",
+               g6_sets="knobs, chaves e efeitos; adiciona, troca e remove efeitos, também à mão (reescreve o patch salvo após a sua confirmação)",
+               g6_status="testado por um tester em uma pedaleira real (cabo USB); Bluetooth BTA-1 no computador ainda em teste"),
+}
+
 CAP = {
     "es": _cap("los 50 patches", "todos los patches", "en cada conexión", "en la primera conexión", "el patch en uso", None,
                "efectos, interruptores y potenciómetros de una vez — también puede añadir o cambiar efectos",
@@ -38,8 +58,15 @@ CAP = {
 }
 
 
+for _l, _x in _EXTRA.items():
+    _c = CAP[_l]
+    _c["classic_t"] = dict(_c["classic_t"], status=f"💎 {_x['dia']}")
+    _c["b3"] = dict(_c["classic"], read=f"✅ {_x['b3_read']}", sets=f"✅ {_x['b3_sets']}", status=f"💎 {_x['dia_b3']}")
+    _c["g6"] = dict(_c["plus"], tuner="—", sets=f"✅ {_x['g6_sets']}", status=f"✅ {_x['g6_status']}")
+
+
 def _bk(all50, allp_every, first, inuse, midi):
-    return {"classic_t": all50, "classic": allp_every, "plus": first, "four": first, "fourc": first, "g": first,
+    return {"classic_t": all50, "classic": allp_every, "b3": allp_every, "g6": first, "plus": first, "four": first, "fourc": first, "g": first,
             "brand": inuse, "brand_m": inuse, "midi": midi}
 
 
