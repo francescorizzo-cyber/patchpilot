@@ -174,7 +174,7 @@
 "187": "čitanje i kopija, promjena patcha, gumbi, efekti uklj./isklj., dodavanje i zamjena efekata, AI chat,",
 "188": "spremanje u pedal",
 "189": "(napiši „spremi”)",
-"191": "čita patcheve s njihova 3 efekta i imenima, gumbi, efekti uklj./isklj., dodavanje i zamjena efekata uživo, AI chat (B3 sam sprema svaku promjenu)",
+"191": "čita patcheve s njihova 3 efekta i nazivima, vrijednosti potenciometara kao na zaslonu, potenciometri, efekti uklj./isklj., dodavanje i promjena efekata, naziv i razina patcha, AI chat, spremanje u pedalu (napiši „spremi”)",
 "192": "Ostali podržani pedali",
 "194": "(USB kabel)",
 "195": "✅ testirao tester na stvarnom pedalu (firmware 2.00)",
@@ -379,9 +379,9 @@
 "435": "Moram li znati kako radi moj pedal?",
 "436": "Ne. Utakneš ga i opišeš zvuk svojim riječima: PedalChat bira efekte i podešava gumbe na pedalu, a zatim u jednom retku kaže što je napravio. Ako želiš učiti, „Objasni ovaj patch” objašnjava svaki efekt i gumb.",
 "437": "Može li PedalChat pokvariti moje patcheve?",
-"438": "PedalChat radi na trenutnom patchu, kao okretanje gumba na pedalu, i nikad ne sprema preko tvojih patcheva osim ako zatražiš („spremi”, samo na MS-50G i MS-70CDR). Prije prve promjene sprema kopiju svih patcheva s datumom (na pedalima koji to dopuštaju). Tvornički reset i brisanje datoteka zauvijek su blokirani.",
+"438": "PedalChat radi na trenutnom patchu, kao okretanje gumba na pedalu, i nikad ne sprema preko tvojih patcheva osim ako zatražiš („spremi”, samo na MS-50G, MS-70CDR i B3). Prije prve promjene sprema kopiju svih patcheva s datumom (na pedalima koji to dopuštaju). Tvornički reset i brisanje datoteka zauvijek su blokirani.",
 "439": "Koje pedale podržava?",
-"440": "30 Zoom pedala — MS-50G, MS-60B, MS-70CDR, serija MultiStomp+, G1on/B1on, G3/B3, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, G6, G11, B6 — plus Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master, Matribox II / II Pro, Valeton GP-5, NUX Mighty Plug Pro / Space, Line 6 HX Stomp i svaki MIDI pedal za promjenu patcha. Testirano na stvarnom MS-50G i MS-70CDR; ostali su u testiranju.",
+"440": "30 Zoom pedala — MS-50G, MS-60B, MS-70CDR, serija MultiStomp+, G1on/B1on, G3/B3, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, G6, G11, B6 — plus Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master, Matribox II / II Pro, Valeton GP-5, NUX Mighty Plug Pro / Space, Line 6 HX Stomp i svaki MIDI pedal za promjenu patcha. Testirano na stvarnom MS-50G, MS-70CDR i B3; ostali su u testiranju.",
 "441": "Može li kopirati zvuk pjesme?",
 "442": "Od 0.9.1: učitaj 20–30 sekundi pjesme ili je odsviraj u mikrofon. PedalChat mjeri distorziju, boju, delay, reverb i modulaciju na tvom računalu, a AI gradi sličan patch s efektima tvog pedala. Najbolje radi samo s gitarom. Zvuk nikad ne napušta tvoje računalo.",
 "443": "Postoji li Android aplikacija za Zoom MultiStomp pedale?",
@@ -403,5 +403,9 @@
 "459": "· Kontakt:",
 "470": "Podržani pedali",
 "471": "PedalChat je neovisan projekt, nepovezan sa ZOOM Corporation, Boss/Roland, Valeton, NUX ili Line 6. Imena marki i modela zaštitni su znakovi njihovih vlasnika.",
-"472": "Izradio Francesco Rizzo."
+"472": "Izradio Francesco Rizzo.",
+"473": "=",
+"474": "🔓 otključano, u testiranju (isti firmware kao B3)",
+"475": "čitanje, potenciometri s vrijednostima kao na zaslonu, efekti uklj./isklj., dodavanje i promjena efekata, AI chat (6 efekata)",
+"476": "spremanje u pedalu; nazive efekata treba potvrditi tester (vođeni test)"
 }

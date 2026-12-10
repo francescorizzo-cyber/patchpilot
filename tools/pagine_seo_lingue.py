@@ -61,7 +61,7 @@ CAP = {
 for _l, _x in _EXTRA.items():
     _c = CAP[_l]
     _c["classic_t"] = dict(_c["classic_t"], status=f"💎 {_x['dia']}")
-    _c["b3"] = dict(_c["classic"], read=f"✅ {_x['b3_read']}", sets=f"✅ {_x['b3_sets']}", status=f"💎 {_x['dia_b3']}")
+    _c["b3"] = dict(_c["classic"], read=f"✅ {_x['b3_read']}", sets=f"✅ {_x['b3_sets']}", status=f"💎 {_x['dia']}")
     _c["g6"] = dict(_c["plus"], tuner="—", sets=f"✅ {_x['g6_sets']}", status=f"✅ {_x['g6_status']}")
 
 

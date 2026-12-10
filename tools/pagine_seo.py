@@ -45,7 +45,7 @@ def short(name):
 CAP = {
     "en": {
         "classic_t": dict(rec="✅", read="✅ all 50 patches", backup="✅ all patches, at every connection", sets="✅ effects, switches and knobs in one go — it can also add or swap effects", tuner="—", status="💎 tried by the developer on a real pedal: it all works, saving included"),
-        "b3": dict(rec="✅", read="✅ all patches, with the 3 effects and their names", backup="✅ all patches, at every connection", sets="✅ knobs, switches and effects live — it can also add or swap effects", tuner="—", status="💎 tried by the developer on a real pedal"),
+        "b3": dict(rec="✅", read="✅ all patches, with the 3 effects and their names", backup="✅ all patches, at every connection", sets="✅ knobs, switches and effects live — it can also add or swap effects", tuner="—", status="💎 tried by the developer on a real pedal: it all works, saving included"),
         "g6": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects; it adds, changes and removes effects, also by hand (rewrites the saved patch after you confirm)", tuner="—", status="✅ tried by a tester on a real pedal (USB cable); Bluetooth BTA-1 on a computer still in test"),
         "classic": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at every connection", sets="✅ effects, switches and knobs in one go — it can also add or swap effects", tuner="—", status="🧪 in test: works like the MS-50G, with a “send the log” button"),
         "plus": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects, one change at a time", tuner="✅", status="🧪 in test"),
@@ -58,7 +58,7 @@ CAP = {
     },
     "it": {
         "classic_t": dict(rec="✅", read="✅ tutte le 50 patch", backup="✅ tutte le patch, a ogni collegamento", sets="✅ effetti, interruttori e manopole in un colpo — può anche aggiungere o sostituire effetti", tuner="—", status="💎 provato dallo sviluppatore su un pedale vero: funziona tutto, salvataggio compreso"),
-        "b3": dict(rec="✅", read="✅ tutte le patch, con i 3 effetti e i loro nomi", backup="✅ tutte le patch, a ogni collegamento", sets="✅ manopole, interruttori ed effetti dal vivo — può anche aggiungere o sostituire effetti", tuner="—", status="💎 provato dallo sviluppatore su un pedale vero"),
+        "b3": dict(rec="✅", read="✅ tutte le patch, con i 3 effetti e i loro nomi", backup="✅ tutte le patch, a ogni collegamento", sets="✅ manopole, interruttori ed effetti dal vivo — può anche aggiungere o sostituire effetti", tuner="—", status="💎 provato dallo sviluppatore su un pedale vero: funziona tutto, salvataggio compreso"),
         "g6": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti; aggiunge, cambia e toglie effetti, anche a mano (riscrive la patch salvata dopo la tua conferma)", tuner="—", status="✅ provato da un tester su un pedale vero (cavo USB); Bluetooth BTA-1 sul computer ancora in prova"),
         "classic": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, a ogni collegamento", sets="✅ effetti, interruttori e manopole in un colpo — può anche aggiungere o sostituire effetti", tuner="—", status="🧪 in prova: funziona come l'MS-50G, con il pulsante «invia il registro»"),
         "plus": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti, un cambio alla volta", tuner="✅", status="🧪 in prova"),

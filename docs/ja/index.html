@@ -129,7 +129,7 @@
    "name": "Can PedalChat ruin my patches?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "PedalChat works on the patch in use, like turning the pedal's own knobs, and never saves over your patches unless you ask (“save”, only on MS-50G and MS-70CDR). Before the first change it saves a dated backup of all patches (on pedals that allow it). Factory reset and file deletion are blocked forever."
+    "text": "PedalChat works on the patch in use, like turning the pedal's own knobs, and never saves over your patches unless you ask (“save”, only on MS-50G, MS-70CDR and B3). Before the first change it saves a dated backup of all patches (on pedals that allow it). Factory reset and file deletion are blocked forever."
    }
   },
   {
@@ -137,7 +137,7 @@
    "name": "Which pedals does it support?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "30 Zoom pedals — MS-50G, MS-60B, MS-70CDR, the MultiStomp+ series, G1on/B1on, G3/B3, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, G6, G11, B6 — plus Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master, Matribox II / II Pro, Valeton GP-5, NUX Mighty Plug Pro / Space, Line 6 HX Stomp and any MIDI pedal for patch changes. Tested on a real MS-50G and MS-70CDR; the others are in test."
+    "text": "30 Zoom pedals — MS-50G, MS-60B, MS-70CDR, the MultiStomp+ series, G1on/B1on, G3/B3, G1/B1 FOUR, G2/B2 FOUR, G3n, G5n, G6, G11, B6 — plus Boss Katana MkI/MkII, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite BT MkII, Fractal FM3/FM9/Axe-Fx III, Sonicake Pocket Master, Matribox II / II Pro, Valeton GP-5, NUX Mighty Plug Pro / Space, Line 6 HX Stomp and any MIDI pedal for patch changes. Tested on a real MS-50G, MS-70CDR and B3; the others are in test."
    }
   },
   {
@@ -335,18 +335,19 @@ small,footer{color:var(--muted)}a{color:var(--blue)}footer{margin-top:3em;font-s
 <tr><th>ペダル</th><th>状態</th><th>できること</th><th>未対応</th></tr>
 <tr><th colspan="4" style="background:var(--bg2);color:var(--blue);font-size:15px">💎 ダイヤモンドペダル：開発者が実機でテスト済み</th></tr>
 <tr><td><strong>Zoom MS-50G · MS-70CDR</strong></td><td>💎 実機でテスト済み</td><td>読み取りとバックアップ、パッチ切り替え、ツマミ、エフェクトのオン/オフ、エフェクトの追加と変更、AIチャット、 <strong>ペダルへの保存</strong> （「保存」と書く）</td><td>—</td></tr>
-<tr><td><strong>Zoom B3</strong></td><td>💎 実機でテスト済み</td><td>3つのエフェクトと名前付きでパッチを読み取り、ツマミ、エフェクトのオン/オフ、ライブでのエフェクト追加と変更、AIチャット（B3は変更を自動保存）</td><td>—</td></tr>
+<tr><td><strong>Zoom B3</strong></td><td>💎 実機でテスト済み</td><td>3つのエフェクトと名前付きでパッチを読み取り、ディスプレイと同じツマミの値、ツマミ、エフェクトのオン/オフ、エフェクトの追加と変更、パッチ名とレベル、AIチャット、ペダルへの保存（「保存」と入力）</td><td>—</td></tr>
 <tr><th colspan="4" style="text-align:left">その他の対応ペダル</th></tr>
 <tr><td><strong>Zoom G6</strong> （USBケーブル）</td><td>✅ テスターが実機でテスト済み（ファームウェア2.00）</td><td>読み取り、パッチ切り替え、ツマミ、エフェクトのオン/オフ、 <strong>追加</strong>・変更・ <strong>削除</strong> （手動でも可。新しいエフェクトはまず空のBYPASSブロックへ。確認後に保存済みパッチを書き換え、最大9ブロック・負荷100%）、G6のフットスイッチからのパッチ切り替え、AIチャット</td><td>チャットからのツマミ変更の保存。パソコンでのBluetooth BTA-1はテスト中</td></tr>
 <tr><td><strong>Zoom MS-60B</strong></td><td>✅ 確認済み</td><td>MS-50Gと同じ</td><td>ペダルへの保存</td></tr>
 <tr><td><strong>Zoom MS-50G+ · MS-60B+ · MS-70CDR+</strong></td><td>✅ 確認済み</td><td>読み取り、チューナー、ツマミ、エフェクトのオン/オフ、エフェクトの追加と変更、AIチャット</td><td>ペダルへの保存</td></tr>
 <tr><td><strong>Zoom G1 FOUR</strong></td><td>✅ 確認済み</td><td>読み取り、ツマミ、エフェクトのオン/オフ、AIチャット</td><td>エフェクトの変更、保存</td></tr>
+<tr><td><strong>Zoom G3 · G3X</strong></td><td>🔓 解放済み・テスト中（B3と同じファームウェア）</td><td>読み取り、ディスプレイと同じ値のツマミ、エフェクトのオン/オフ、エフェクトの追加と変更、AIチャット（6エフェクト）</td><td>ペダルへの保存。エフェクト名はテスターによる確認待ち（ガイド付きテスト）</td></tr>
 <tr><td><strong>Boss Katana MkII · GT-1000 / GT-1000CORE</strong></td><td>✅ 確認済み</td><td>使用中のパッチ、ツマミ、エフェクトのオン/オフ、エフェクトタイプの変更（テスト中）、AIチャット</td><td>保存</td></tr>
 <tr><td><strong>Boss GT-100</strong></td><td>✅ 確認済み</td><td>使用中のパッチ、ツマミ、エフェクトのオン/オフ、AIチャット</td><td>エフェクトの変更、保存</td></tr>
 <tr><td><strong>Valeton GP-200</strong></td><td>✅ 確認済み</td><td>読み取り、パッチ切り替え、ツマミ、エフェクトのオン/オフ、AIチャット</td><td>保存</td></tr>
 <tr><td><strong>Sonicake Pocket Master</strong></td><td>✅ 確認済み</td><td>使用中の音、プリセット切り替え、ツマミ、ブロックのオン/オフ、AIチャット</td><td>保存</td></tr>
 <tr><td><strong>Fractal FM3 · FM9 · Axe-Fx III</strong></td><td>✅ 確認済み（Fractal MIDIガイド）</td><td>プリセット、シーン、ブロックのオン/オフ、チャンネル、Amp・Drive・Delay・Reverb・Compressorのツマミ（テスト中）、AIチャット</td><td>その他のツマミ、保存</td></tr>
-<tr><td><strong>Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G3 · G3X · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5</strong></td><td>🔒 読み取り専用</td><td>認識、パッチの読み取り、「このパッチを説明して」</td><td>ペダルへのコマンド：2人のユーザーが <strong>ガイド付きテスト</strong> （設定 › 🧪）を完了すると全員に解放</td></tr>
+<tr><td><strong>Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5</strong></td><td>🔒 読み取り専用</td><td>認識、パッチの読み取り、「このパッチを説明して」</td><td>ペダルへのコマンド：2人のユーザーが <strong>ガイド付きテスト</strong> （設定 › 🧪）を完了すると全員に解放</td></tr>
 <tr><td><strong>Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · すべてのMIDIペダル</strong></td><td>🎛 MIDIコマンド</td><td>曲ごとのパッチ切り替え、MIDIコントロール</td><td>パッチの読み取り（MIDIでは不可）</td></tr>
 </table></div>
 <p class="note">バージョン0.9.39から。🔒の機種では、アプリはペダルを認識してパッチを読みますが、機種が解放されるまでコマンドは送りません： <strong>ガイド付きテスト</strong> （2分）を行い、2台の端末で動作すれば、その機種は全員に解放されます。</p>
@@ -456,8 +457,8 @@ small,footer{color:var(--muted)}a{color:var(--blue)}footer{margin-top:3em;font-s
 <h2 id="faq">よくある質問</h2>
 <details open><summary>ギターペダル用のAI、ペダルと話せるチャットはありますか？</summary><p>はい：PedalChatはマルチエフェクターのためのAIです。ペダルをUSBでAndroidスマホかパソコンにつなぎ、欲しい音をチャットに書くと（「もっと歪ませて」「80年代のディレイ」）、AIがペダルのエフェクトとツマミを設定します。Zoom 30機種、Boss Katana、GT-100、GT-1000、Valeton GP-200、NUX、すべてのMIDIペダルに対応。旧名PatchPilot。</p></details>
 <details><summary>ペダルの仕組みを知っている必要はありますか？</summary><p>いいえ。つないで自分の言葉で音を説明するだけ：PedalChatがエフェクトを選び、ペダルのツマミを設定し、何をしたかを1行で伝えます。学びたい人には「このパッチを説明して」が各エフェクトとツマミを解説します。</p></details>
-<details><summary>PedalChatでパッチが壊れることはありますか？</summary><p>PedalChatはペダルのツマミを回すのと同じく使用中のパッチだけを操作し、頼まない限りパッチに上書き保存しません（「保存」、MS-50GとMS-70CDRのみ）。最初の変更前に全パッチの日付付きバックアップを保存します（対応ペダルのみ）。工場出荷時リセットとファイル削除は永久にブロックされています。</p></details>
-<details><summary>どのペダルに対応していますか？</summary><p>Zoom 30機種 — MS-50G、MS-60B、MS-70CDR、MultiStomp+シリーズ、G1on/B1on、G3/B3、G1/B1 FOUR、G2/B2 FOUR、G3n、G5n、G6、G11、B6 — に加え、Boss Katana MkI/MkII、GT-100、GT-1000、Valeton GP-200、NUX Mighty Lite BT MkII、Fractal FM3/FM9/Axe-Fx III、Sonicake Pocket Master、Matribox II / II Pro、Valeton GP-5、NUX Mighty Plug Pro / Space、Line 6 HX Stomp、そしてパッチ切り替え用のすべてのMIDIペダル。実機のMS-50GとMS-70CDRでテスト済み、その他はテスト中です。</p></details>
+<details><summary>PedalChatでパッチが壊れることはありますか？</summary><p>PedalChatはペダルのツマミを回すのと同じく使用中のパッチだけを操作し、頼まない限りパッチに上書き保存しません（「保存」、MS-50G、MS-70CDRとB3のみ）。最初の変更前に全パッチの日付付きバックアップを保存します（対応ペダルのみ）。工場出荷時リセットとファイル削除は永久にブロックされています。</p></details>
+<details><summary>どのペダルに対応していますか？</summary><p>Zoom 30機種 — MS-50G、MS-60B、MS-70CDR、MultiStomp+シリーズ、G1on/B1on、G3/B3、G1/B1 FOUR、G2/B2 FOUR、G3n、G5n、G6、G11、B6 — に加え、Boss Katana MkI/MkII、GT-100、GT-1000、Valeton GP-200、NUX Mighty Lite BT MkII、Fractal FM3/FM9/Axe-Fx III、Sonicake Pocket Master、Matribox II / II Pro、Valeton GP-5、NUX Mighty Plug Pro / Space、Line 6 HX Stomp、そしてパッチ切り替え用のすべてのMIDIペダル。実機のMS-50G、MS-70CDRとB3でテスト済み、その他はテスト中です。</p></details>
 <details><summary>曲の音をコピーできますか？</summary><p>0.9.1から：曲の20〜30秒を読み込むか、マイクに向けて演奏してください。PedalChatがパソコン上で歪み、音色、ディレイ、リバーブ、モジュレーションを測り、AIがあなたのペダルのエフェクトで近いパッチを作ります。ギター単体の音源が最適です。音声がパソコンから出ることはありません。</p></details>
 <details><summary>Zoom MultiStomp用のAndroidアプリはありますか？</summary><p>これらのペダル向けのZoomのGuitar Labアプリは主にiPhone用です。PedalChatのAndroidアプリはGoogle Playにあり、ペダルの自動認識、音を設定するAI、曲から音づくりを備えています。PedalChatはWindows、macOS、Linuxでも動作します。</p></details>
 <details><summary>PedalChatはGuitar Labの代わりになりますか？</summary><p>はい。さらにLinuxでも動き、アプリのないMS-50G、G1on、G3などの旧機種にも対応します。Zoomのエフェクトファイルはインストールしません：それには引き続きZoomのソフトが必要です。</p></details>
