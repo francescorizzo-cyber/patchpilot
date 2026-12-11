@@ -7,7 +7,7 @@
 ### 💬 Chat with your pedal. Tell it the sound you want: it sets itself up.
 #### 🇮🇹 Chatta con il tuo pedale. Digli che suono vuoi: si imposta da solo.
 
-**AI for guitar pedals · AI per pedali multieffetto** — a chat for your pedal / una chat per il tuo pedale. *Formerly PatchPilot · prima si chiamava PatchPilot.*
+**AI for guitar pedals · AI per pedali multieffetto** — a chat for your pedal / una chat per il tuo pedale.
 
 **Tested on real pedals 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 and G6**, with 30+ more Zoom, Boss, Valeton and NUX pedals coming — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
 
