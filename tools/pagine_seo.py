@@ -310,7 +310,7 @@ def list_page(lang):
             else: cls, ic = "cV", "🧪"
             chips.append(f'<a class="{cls}" href="{url}{slug(n)}/">{ic} {E(short(n).replace("Zoom ", "").replace("Boss ", "").replace("Valeton ", "").replace("NUX ", ""))}</a>')
         what = CAP[lang][peds[0][1]]["sets"]
-        cnt = (f'{tried} {F["tried"]} · ' if tried else "") + (f'{len(peds) - tried} {F["intest"]}' if key != "midi" and len(peds) > tried else "")
+        cnt = (f'{tried} 💎 · ' if tried else "") + (f'{len(peds) - tried} {F["intest"]}' if key != "midi" and len(peds) > tried else "")
         full = " full" if tried else ""
         out.append(f'<div class="fcard{full}"><div class="ft"><b>{F[key]}</b><span class="cnt">{cnt}</span></div>'
                    f'<p class="what">{what}</p><div class="chips">{"".join(chips)}</div></div>')
