@@ -418,7 +418,7 @@
 "484": "Setlista och scenläge",
 "485": "Rätt patch för varje låt",
 "486": "Dina ljud är säkra",
-"487": "Säkerhetskopia först, skrivs aldrig över",
+"487": "Säkerhetskopia först, aldrig överskrivna",
 "488": "Fungerar även offline",
 "489": "Enkla kommandon utan internet",
 "490": "37 pedaler + MIDI",
@@ -523,5 +523,8 @@
 "590": "En USB-kabel som för över data, inte en som bara laddar. Android-telefon: en USB-C-kabel eller en OTG-adapter. Dator: en vanlig USB-kabel. iPhone och iPad med Lightning-port ger inte Zoom-pedaler tillräckligt med ström (iOS säger att tillbehöret kräver för mycket ström): använd Apples Lightning till USB 3-kameraadapter med laddaren ansluten, eller en USB-hubb med egen strömförsörjning.",
 "591": "💎 MS-50G+ testad av utvecklaren på en riktig pedal",
 "592": "💎 G6 testad av utvecklaren och en testare",
-"593": "5 testade 💎 + 30 på väg"
+"593": "5 testade 💎 + 30 på väg",
+"594": "Skriv ljudet: effekter och rattar ställer den in åt dig",
+"595": "Dina ljud är säkra",
+"596": "Testad på 5 pedaler 💎"
 }

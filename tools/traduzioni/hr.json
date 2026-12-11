@@ -418,7 +418,7 @@
 "484": "Setlista i scenski način",
 "485": "Pravi patch za svaku pjesmu",
 "486": "Tvoji zvukovi su sigurni",
-"487": "Prvo sigurnosna kopija, nikad prepisano",
+"487": "Prvo sigurnosna kopija, nikad prebrisani",
 "488": "Radi i bez interneta",
 "489": "Jednostavne naredbe bez interneta",
 "490": "37 pedala + MIDI",
@@ -523,5 +523,8 @@
 "590": "USB kabel koji prenosi podatke, ne samo za punjenje. Android mobitel: USB-C kabel ili OTG adapter. Računalo: obični USB kabel. iPhone i iPad s Lightning priključkom ne daju Zoom pedalima dovoljno struje (iOS javlja da dodatak traži previše energije): koristi Appleov Lightning na USB 3 adapter za kamere s priključenim punjačem ili USB hub s vlastitim napajanjem.",
 "591": "💎 MS-50G+ isprobao programer na pravom pedalu",
 "592": "💎 G6 isprobali programer i tester",
-"593": "5 isprobanih 💎 + 30 uskoro"
+"593": "5 isprobanih 💎 + 30 uskoro",
+"594": "Napiši zvuk: efekte i gumbe postavlja sam",
+"595": "Tvoji zvukovi su sigurni",
+"596": "Isprobano na 5 pedala 💎"
 }

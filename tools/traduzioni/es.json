@@ -488,7 +488,7 @@
 "484": "Setlist y modo escenario",
 "485": "El patch adecuado para cada canción",
 "486": "Tus sonidos están a salvo",
-"487": "Primero la copia, nunca se sobrescribe",
+"487": "Primero la copia, nunca se sobrescriben",
 "488": "También funciona sin conexión",
 "489": "Órdenes sencillas sin internet",
 "490": "37 pedales + MIDI",
@@ -594,5 +594,8 @@
 "590": "Un cable USB que transmita datos, no uno solo de carga. Móvil Android: un cable USB-C o un adaptador OTG. Ordenador: un cable USB normal. Los iPhone y iPad con conector Lightning no dan suficiente corriente a los pedales Zoom (iOS dice que el accesorio necesita demasiada energía): usa el adaptador de Apple de Lightning a USB 3 para cámaras con el cargador conectado, o un hub USB con su propio alimentador.",
 "591": "💎 MS-50G+ probado por el desarrollador en un pedal real",
 "592": "💎 G6 probado por el desarrollador y un tester",
-"593": "5 probados 💎 + 30 en camino"
+"593": "5 probados 💎 + 30 en camino",
+"594": "Escribe el sonido: efectos y perillas los ajusta él",
+"595": "Tus sonidos, a salvo",
+"596": "Probado en 5 pedales 💎"
 }

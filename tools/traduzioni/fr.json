@@ -420,7 +420,7 @@
 "484": "Setlist et mode scène",
 "485": "Le bon patch pour chaque morceau",
 "486": "Vos sons sont en sécurité",
-"487": "Sauvegarde d'abord, jamais écrasés",
+"487": "D'abord la sauvegarde, jamais écrasés",
 "488": "Fonctionne aussi hors ligne",
 "489": "Commandes simples sans internet",
 "490": "37 pédales + MIDI",
@@ -525,5 +525,8 @@
 "590": "Un câble USB qui transmet les données, pas un câble de recharge seulement. Téléphone Android : un câble USB-C ou un adaptateur OTG. Ordinateur : un câble USB normal. Les iPhone et iPad avec port Lightning ne fournissent pas assez de courant aux pédales Zoom (iOS dit que l'accessoire demande trop d'énergie) : utilise l'adaptateur Apple Lightning vers USB 3 pour appareil photo avec le chargeur branché dessus, ou un hub USB alimenté.",
 "591": "💎 MS-50G+ testé par le développeur sur une vraie pédale",
 "592": "💎 G6 testé par le développeur et un testeur",
-"593": "5 testées 💎 + 30 à venir"
+"593": "5 testées 💎 + 30 à venir",
+"594": "Écris le son : effets et boutons, il les règle pour toi",
+"595": "Tes sons restent en sécurité",
+"596": "Testé sur 5 pédales 💎"
 }

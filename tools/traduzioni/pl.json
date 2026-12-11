@@ -418,7 +418,7 @@
 "484": "Setlista i tryb sceniczny",
 "485": "Właściwy patch do każdego utworu",
 "486": "Twoje brzmienia są bezpieczne",
-"487": "Najpierw kopia, nigdy nie nadpisuje",
+"487": "Najpierw kopia, nigdy nadpisane",
 "488": "Działa też offline",
 "489": "Proste polecenia bez internetu",
 "490": "37 efektów + MIDI",
@@ -523,5 +523,8 @@
 "590": "Kabel USB, który przesyła dane, a nie tylko do ładowania. Telefon z Androidem: kabel USB-C albo przejściówka OTG. Komputer: zwykły kabel USB. iPhone i iPad ze złączem Lightning nie dają efektom Zoom dość prądu (iOS pisze, że akcesorium wymaga za dużo energii): użyj przejściówki Apple Lightning na USB 3 do aparatu z podłączoną ładowarką albo huba USB z własnym zasilaczem.",
 "591": "💎 MS-50G+ sprawdzony przez twórcę na prawdziwym efekcie",
 "592": "💎 G6 sprawdzony przez twórcę i testera",
-"593": "5 sprawdzonych 💎 + 30 w drodze"
+"593": "5 sprawdzonych 💎 + 30 w drodze",
+"594": "Napisz brzmienie: efekty i gałki ustawi sam",
+"595": "Twoje brzmienia są bezpieczne",
+"596": "Sprawdzony na 5 efektach 💎"
 }
