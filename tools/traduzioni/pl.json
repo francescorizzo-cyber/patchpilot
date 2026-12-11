@@ -443,5 +443,7 @@
 "509": "=",
 "510": "Dzisiejsza wersja do pobrania to 0.9.41",
 "511": ". Mac:",
-"512": "Tak, a do tego działa na Linuksie i ze starszymi modelami, jak MS-50G i MS-70CDR, które nie mają aplikacji. Nie instaluje plików efektów Zoom: do tego nadal potrzebujesz oprogramowania Zoom."
+"512": "Tak, a do tego działa na Linuksie i ze starszymi modelami, jak MS-50G i MS-70CDR, które nie mają aplikacji. Nie instaluje plików efektów Zoom: do tego nadal potrzebujesz oprogramowania Zoom.",
+"513": "Jaki kabel jest potrzebny do podłączenia efektu?",
+"514": "Kabel USB, który przesyła dane, a nie tylko do ładowania. Telefon z Androidem: kabel USB-C albo przejściówka OTG. Komputer: zwykły kabel USB. iPhone i iPad ze złączem Lightning nie dają efektom Zoom dość prądu (iOS pisze, że akcesorium wymaga za dużo energii): użyj przejściówki Apple Lightning na USB 3 do aparatu z podłączoną ładowarką albo huba USB z własnym zasilaczem."
 }

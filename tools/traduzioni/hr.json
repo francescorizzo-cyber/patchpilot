@@ -443,5 +443,7 @@
 "509": "=",
 "510": "Današnje preuzimanje je 0.9.41",
 "511": ". Mac:",
-"512": "Da, a radi i na Linuxu i sa starijim modelima poput MS-50G i MS-70CDR koji nemaju aplikaciju. Ne instalira Zoomove datoteke efekata: za to ti i dalje treba Zoomov softver."
+"512": "Da, a radi i na Linuxu i sa starijim modelima poput MS-50G i MS-70CDR koji nemaju aplikaciju. Ne instalira Zoomove datoteke efekata: za to ti i dalje treba Zoomov softver.",
+"513": "Koji kabel treba za spajanje pedala?",
+"514": "USB kabel koji prenosi podatke, ne samo za punjenje. Android mobitel: USB-C kabel ili OTG adapter. Računalo: obični USB kabel. iPhone i iPad s Lightning priključkom ne daju Zoom pedalima dovoljno struje (iOS javlja da dodatak traži previše energije): koristi Appleov Lightning na USB 3 adapter za kamere s priključenim punjačem ili USB hub s vlastitim napajanjem."
 }

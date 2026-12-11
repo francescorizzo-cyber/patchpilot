@@ -438,5 +438,7 @@
 "509": "=",
 "510": "De download van vandaag is 0.9.41",
 "511": ". Mac:",
-"512": "Ja, en het draait ook op Linux en werkt met oudere modellen zoals MS-50G en MS-70CDR die geen app hebben. Het installeert geen effectbestanden van Zoom: daarvoor heb je nog steeds de software van Zoom nodig."
+"512": "Ja, en het draait ook op Linux en werkt met oudere modellen zoals MS-50G en MS-70CDR die geen app hebben. Het installeert geen effectbestanden van Zoom: daarvoor heb je nog steeds de software van Zoom nodig.",
+"513": "Welke kabel heb ik nodig om het pedaal aan te sluiten?",
+"514": "Een USB-kabel die data doorgeeft, geen kabel alleen om op te laden. Android-telefoon: een USB-C-kabel of een OTG-adapter. Computer: een gewone USB-kabel. iPhones en iPads met een Lightning-poort geven Zoom-pedalen niet genoeg stroom (iOS zegt dat het accessoire te veel stroom vraagt): gebruik Apples Lightning-naar-USB 3-camera-adapter met de lader erop aangesloten, of een USB-hub met eigen voeding."
 }

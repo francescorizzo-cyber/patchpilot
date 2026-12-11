@@ -445,5 +445,7 @@
 "509": "=",
 "510": "Le téléchargement du jour est la 0.9.41",
 "511": ". Mac :",
-"512": "Oui, et il tourne aussi sous Linux et fonctionne avec des modèles anciens comme MS-50G et MS-70CDR qui n'ont pas d'app. Il n'installe pas les fichiers d'effets Zoom : pour cela il faut toujours le logiciel Zoom."
+"512": "Oui, et il tourne aussi sous Linux et fonctionne avec des modèles anciens comme MS-50G et MS-70CDR qui n'ont pas d'app. Il n'installe pas les fichiers d'effets Zoom : pour cela il faut toujours le logiciel Zoom.",
+"513": "Quel câble faut-il pour brancher la pédale ?",
+"514": "Un câble USB qui transmet les données, pas un câble de recharge seulement. Téléphone Android : un câble USB-C ou un adaptateur OTG. Ordinateur : un câble USB normal. Les iPhone et iPad avec port Lightning ne fournissent pas assez de courant aux pédales Zoom (iOS dit que l'accessoire demande trop d'énergie) : utilise l'adaptateur Apple Lightning vers USB 3 pour appareil photo avec le chargeur branché dessus, ou un hub USB alimenté."
 }

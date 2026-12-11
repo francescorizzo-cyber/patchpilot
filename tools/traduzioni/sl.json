@@ -443,5 +443,7 @@
 "509": "=",
 "510": "Današnji prenos je 0.9.41",
 "511": ". Mac:",
-"512": "Da, poleg tega teče na Linuxu in deluje s starejšimi modeli, kot so MS-50G in MS-70CDR, ki nimajo aplikacije. Ne namešča Zoomovih datotek efektov: za to še vedno potrebuješ Zoomovo programsko opremo."
+"512": "Da, poleg tega teče na Linuxu in deluje s starejšimi modeli, kot so MS-50G in MS-70CDR, ki nimajo aplikacije. Ne namešča Zoomovih datotek efektov: za to še vedno potrebuješ Zoomovo programsko opremo.",
+"513": "Kateri kabel potrebujem za priklop pedala?",
+"514": "Kabel USB, ki prenaša podatke, ne samo za polnjenje. Telefon Android: kabel USB-C ali adapter OTG. Računalnik: navaden kabel USB. iPhone in iPad s priključkom Lightning ne dajo pedalom Zoom dovolj toka (iOS pravi, da dodatek zahteva preveč energije): uporabi Applov adapter Lightning na USB 3 za kamere s priključenim polnilnikom ali USB-razdelilnik z lastnim napajanjem."
 }

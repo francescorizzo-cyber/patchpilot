@@ -513,5 +513,7 @@
 "509": "=",
 "510": "La descarga de hoy es la 0.9.41",
 "511": ". Mac:",
-"512": "Sí, y además funciona en Linux y con modelos antiguos como MS-50G y MS-70CDR que no tienen app. No instala los archivos de efectos de Zoom: para eso sigues necesitando el software de Zoom."
+"512": "Sí, y además funciona en Linux y con modelos antiguos como MS-50G y MS-70CDR que no tienen app. No instala los archivos de efectos de Zoom: para eso sigues necesitando el software de Zoom.",
+"513": "¿Qué cable necesito para conectar el pedal?",
+"514": "Un cable USB que transmita datos, no uno solo de carga. Móvil Android: un cable USB-C o un adaptador OTG. Ordenador: un cable USB normal. Los iPhone y iPad con conector Lightning no dan suficiente corriente a los pedales Zoom (iOS dice que el accesorio necesita demasiada energía): usa el adaptador de Apple de Lightning a USB 3 para cámaras con el cargador conectado, o un hub USB con su propio alimentador."
 }
