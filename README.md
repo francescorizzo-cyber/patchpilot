@@ -241,9 +241,9 @@ Every message to the assistant is one request: "Ask for a sound", every coach st
 | **Trial** (no code) | up to 50 a day for 7 days | free |
 | **Full version** | 300 in 12 months from first use (up to 10 a day) | included in €4.99 |
 | **AI renewal** after 12 months | 300 more in 12 months (up to 10 a day) | [€2.99](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
-| **100 extra requests** | never expire; used automatically when the day's requests or the included months run out | €1.99, as often as you like |
+| **100 extra requests** | never expire; used automatically when the day's requests or the included months run out | €2.99, as often as you like |
 
-The 100 requests work with the unlocked full version. On computers: **[💳 buy 100 requests by card (€1.99)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** typing your device code, or use the button on the **Support ♥** page; they show up by themselves at your next request. Paid with PayPal? Write to us with your device code: you get an **AI code** to type on the **Support ♥** page. On Android they are bought inside the app with Google Play. When the AI is no longer active, the rest of PedalChat stays yours forever.
+The 100 requests work with the unlocked full version. On computers: **[💳 buy 100 requests by card (€2.99)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** typing your device code, or use the button on the **Support ♥** page; they show up by themselves at your next request. Paid with PayPal? Write to us with your device code: you get an **AI code** to type on the **Support ♥** page. On Android they are bought inside the app with Google Play. When the AI is no longer active, the rest of PedalChat stays yours forever.
 
 ## 📄 Privacy & license
 
@@ -478,9 +478,9 @@ Ogni messaggio all'assistente è una richiesta: «Chiedi un suono», ogni passo 
 | **Prova** (senza codice) | fino a 50 al giorno per 7 giorni | gratis |
 | **Versione completa** | 300 in 12 mesi dal primo uso (massimo 10 al giorno) | inclusa nei 4,99 € |
 | **Rinnovo AI** dopo i 12 mesi | altre 300 in 12 mesi (massimo 10 al giorno) | [2,99 €](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
-| **100 richieste in più** | non scadono mai; si usano da sole quando finiscono quelle del giorno o i mesi inclusi | 1,99 €, quante volte vuoi |
+| **100 richieste in più** | non scadono mai; si usano da sole quando finiscono quelle del giorno o i mesi inclusi | 2,99 €, quante volte vuoi |
 
-Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[💳 compra 100 richieste con la carta (1,99 €)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** scrivendo il codice dispositivo, oppure dal pulsante nella pagina **Sostieni ♥**; compaiono da sole alla richiesta successiva. Paghi con PayPal? Scrivici con il codice dispositivo: ricevi un **codice AI** da scrivere nella pagina **Sostieni ♥**. Su Android si comprano dentro l'app con Google Play. Quando l'AI non è più attiva, il resto di PedalChat resta tuo per sempre.
+Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[💳 compra 100 richieste con la carta (2,99 €)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** scrivendo il codice dispositivo, oppure dal pulsante nella pagina **Sostieni ♥**; compaiono da sole alla richiesta successiva. Paghi con PayPal? Scrivici con il codice dispositivo: ricevi un **codice AI** da scrivere nella pagina **Sostieni ♥**. Su Android si comprano dentro l'app con Google Play. Quando l'AI non è più attiva, il resto di PedalChat resta tuo per sempre.
 
 ## 📄 Privacy e licenza
 
