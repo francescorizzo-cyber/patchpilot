@@ -257,20 +257,64 @@ def pedal_page(lang, name, kind, bass):
     return url
 
 
+# (11/12/2026, Francesco: «questa tabella falla carina») Pagina dei pedali a schede per famiglia, come la home:
+# per ogni famiglia cosa fa PedalChat e i pedali come pastiglie (💎 provato su un pedale vero, 🧪 in prova, 🎛 MIDI).
+FAMILIES = [
+    ("classic", ["classic_t", "classic", "b3"]), ("plus", ["plus_t", "plus"]), ("g", ["g6", "g"]),
+    ("fourc", ["fourc"]), ("four", ["four"]), ("boss", None), ("other", None), ("midi", ["midi"]),
+]
+FAM_NAME = {
+    "en": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Any MIDI pedal",
+               legend="<strong>💎</strong> tried by the developer on a real pedal · <strong>🧪</strong> in test: it already connects and works · <strong>🎛</strong> patch change via MIDI", tried="tried", intest="in test", pick="Tap your pedal to see everything it does."),
+    "it": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Qualsiasi pedale MIDI",
+               legend="<strong>💎</strong> provato dallo sviluppatore su un pedale vero · <strong>🧪</strong> in prova: si collega già e funziona · <strong>🎛</strong> cambio patch via MIDI", tried="provati", intest="in prova", pick="Tocca il tuo pedale per vedere tutto quello che fa."),
+    "es": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Cualquier pedal MIDI",
+               legend="<strong>💎</strong> probado por el desarrollador en un pedal real · <strong>🧪</strong> en prueba: ya se conecta y funciona · <strong>🎛</strong> cambio de patch por MIDI", tried="probados", intest="en prueba", pick="Toca tu pedal para ver todo lo que hace."),
+    "fr": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Toute pédale MIDI",
+               legend="<strong>💎</strong> testé par le développeur sur une vraie pédale · <strong>🧪</strong> en test : se connecte déjà et fonctionne · <strong>🎛</strong> changement de patch en MIDI", tried="testées", intest="en test", pick="Touche ta pédale pour voir tout ce qu'il fait."),
+    "de": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Jedes MIDI-Pedal",
+               legend="<strong>💎</strong> vom Entwickler an einem echten Pedal getestet · <strong>🧪</strong> im Test: verbindet sich schon und funktioniert · <strong>🎛</strong> Patchwechsel per MIDI", tried="getestet", intest="im Test", pick="Tippe auf dein Pedal, um alles zu sehen, was es kann."),
+    "pt": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Qualquer pedal MIDI",
+               legend="<strong>💎</strong> testado pelo desenvolvedor num pedal real · <strong>🧪</strong> em teste: já liga e funciona · <strong>🎛</strong> troca de patch por MIDI", tried="testados", intest="em teste", pick="Toque no seu pedal para ver tudo o que ele faz."),
+}
+LIST_CSS = ("<style>.chips a{font-size:14px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);color:var(--text);text-decoration:none;white-space:nowrap}"
+            ".chips a.cD{border-color:#2fd3c0;background:#2fd3c024;font-weight:700}.chips a.cV{border-color:#45b86e88}.chips a.cU{border-color:#ffb54788}"
+            ".chips a:hover{background:#ffffff14}.fcard .what{color:var(--muted);font-size:14px;margin:6px 0 10px}.fcard .cnt{font-size:13px;color:var(--muted);white-space:nowrap}"
+            ".legend{background:linear-gradient(120deg,#2fd3c01f,#ffb5471a);border:1px solid #2fd3c055;border-radius:14px;padding:12px 16px}</style>")
+
+
 def list_page(lang):
     t = T[lang]
+    F = FAM_NAME.get(lang, FAM_NAME["en"])
     url = t["list_url"]
     other = SITE + ("it/pedali/" if lang == "en" else "pedals/")
     ld = {"@context": "https://schema.org", "@graph": [app_ld(t, url, "Zoom, Boss, Valeton, NUX"),
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "url": url + slug(n) + "/"} for i, (n, _, _) in enumerate(PEDALS)]}]}
     alts = [(l, SITE + pdir(l) + "/") for l in PEDAL_LANGS] + [("x-default", SITE + "pedals/")]
-    out = [head(lang, t["list_title"], t["list_desc"], url, alts, ld), nav(t, other, "Italiano" if lang == "en" else "English"),
-           f'<div class="hero"><div class="in"><h1>{t["list_h1"]}</h1><p class="lead">{t["list_lead"]}</p></div></div>\n<main>',
-           '<div class="tw"><table>', f'<tr><th>{t["list_h1"]}</th><th>{t["rows"][3]}</th><th>{t["rows"][5]}</th></tr>']
-    for n, kind, _ in PEDALS:
-        c = CAP[lang][kind]
-        out.append(f'<tr><td><a href="{url}{slug(n)}/"><strong>{E(n)}</strong></a></td><td>{c["sets"]}</td><td>{c["status"]}</td></tr>')
-    out += ['</table></div>', foot(t)]
+    out = [head(lang, t["list_title"], t["list_desc"], url, alts, ld).replace("</head>", LIST_CSS + "\n</head>"), nav(t, other, "Italiano" if lang == "en" else "English"),
+           f'<div class="hero"><div class="in"><h1>{t["list_h1"]}</h1><p class="lead">{F["pick"]}</p></div></div>\n<main>',
+           f'<p class="legend">{F["legend"]}</p>', '<div class="fam">']
+    for key, kinds in FAMILIES:
+        if kinds is None:
+            boss = key == "boss"
+            peds = [p for p in PEDALS if p[1] in ("brand", "brand_m") and p[0].startswith("Boss") == boss]
+        else:
+            peds = [p for p in PEDALS if p[1] in kinds]
+        if not peds:
+            continue
+        chips, tried = [], 0
+        for n, kind, _ in peds:
+            st = CAP[lang][kind]["status"]
+            if kind == "midi": cls, ic = "cU", "🎛"
+            elif st.startswith("💎"): cls, ic = "cD", "💎"; tried += 1
+            else: cls, ic = "cV", "🧪"
+            chips.append(f'<a class="{cls}" href="{url}{slug(n)}/">{ic} {E(short(n).replace("Zoom ", "").replace("Boss ", "").replace("Valeton ", "").replace("NUX ", ""))}</a>')
+        what = CAP[lang][peds[0][1]]["sets"]
+        cnt = (f'{tried} {F["tried"]} · ' if tried else "") + (f'{len(peds) - tried} {F["intest"]}' if key != "midi" and len(peds) > tried else "")
+        full = " full" if tried else ""
+        out.append(f'<div class="fcard{full}"><div class="ft"><b>{F[key]}</b><span class="cnt">{cnt}</span></div>'
+                   f'<p class="what">{what}</p><div class="chips">{"".join(chips)}</div></div>')
+    out += ['</div>', foot(t)]
     write(t["list_dir"], "\n".join(out))
     return url
 
