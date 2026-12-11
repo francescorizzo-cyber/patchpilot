@@ -19,19 +19,19 @@ _EXTRA = {
     "es": dict(dia="probado por el desarrollador en un pedal real: funciona todo, guardado incluido", dia_b3="probado por el desarrollador en un pedal real",
                b3_read="todos los patches, con los 3 efectos y sus nombres", b3_sets="potenciómetros, interruptores y efectos en directo — también puede añadir o cambiar efectos",
                g6_sets="potenciómetros, interruptores y efectos; añade, cambia y quita efectos, también a mano (reescribe el patch guardado tras tu confirmación)",
-               g6_status="probado por un tester en un pedal real (cable USB); Bluetooth BTA-1 en el ordenador aún en prueba"),
+               g6_status="probado por el desarrollador en un pedal real (cable USB); Bluetooth BTA-1 en el ordenador aún en prueba"),
     "fr": dict(dia="testé par le développeur sur une vraie pédale : tout fonctionne, sauvegarde comprise", dia_b3="testé par le développeur sur une vraie pédale",
                b3_read="tous les patchs, avec les 3 effets et leurs noms", b3_sets="potards, interrupteurs et effets en direct — il peut aussi ajouter ou remplacer des effets",
                g6_sets="potards, interrupteurs et effets ; ajoute, change et retire des effets, aussi à la main (réécrit le patch enregistré après ta confirmation)",
-               g6_status="testé par un testeur sur une vraie pédale (câble USB) ; Bluetooth BTA-1 sur ordinateur encore en test"),
+               g6_status="testé par le développeur sur une vraie pédale (câble USB) ; Bluetooth BTA-1 sur ordinateur encore en test"),
     "de": dict(dia="vom Entwickler am echten Pedal getestet: alles funktioniert, Speichern inklusive", dia_b3="vom Entwickler am echten Pedal getestet",
                b3_read="alle Patches, mit den 3 Effekten und ihren Namen", b3_sets="Regler, Schalter und Effekte live — kann auch Effekte hinzufügen oder tauschen",
                g6_sets="Regler, Schalter und Effekte; fügt Effekte hinzu, tauscht und entfernt sie, auch von Hand (schreibt den gespeicherten Patch nach deiner Bestätigung neu)",
-               g6_status="von einem Tester am echten Pedal getestet (USB-Kabel); Bluetooth BTA-1 am Computer noch im Test"),
+               g6_status="vom Entwickler am echten Pedal getestet (USB-Kabel); Bluetooth BTA-1 am Computer noch im Test"),
     "pt": dict(dia="testado pelo desenvolvedor em uma pedaleira real: tudo funciona, salvamento incluído", dia_b3="testado pelo desenvolvedor em uma pedaleira real",
                b3_read="todos os patches, com os 3 efeitos e seus nomes", b3_sets="knobs, chaves e efeitos ao vivo — também pode adicionar ou trocar efeitos",
                g6_sets="knobs, chaves e efeitos; adiciona, troca e remove efeitos, também à mão (reescreve o patch salvo após a sua confirmação)",
-               g6_status="testado por um tester em uma pedaleira real (cabo USB); Bluetooth BTA-1 no computador ainda em teste"),
+               g6_status="testado pelo desenvolvedor em uma pedaleira real (cabo USB); Bluetooth BTA-1 no computador ainda em teste"),
 }
 
 CAP = {
@@ -62,11 +62,12 @@ for _l, _x in _EXTRA.items():
     _c = CAP[_l]
     _c["classic_t"] = dict(_c["classic_t"], status=f"💎 {_x['dia']}")
     _c["b3"] = dict(_c["classic"], read=f"✅ {_x['b3_read']}", sets=f"✅ {_x['b3_sets']}", status=f"💎 {_x['dia']}")
-    _c["g6"] = dict(_c["plus"], tuner="—", sets=f"✅ {_x['g6_sets']}", status=f"✅ {_x['g6_status']}")
+    _c["g6"] = dict(_c["plus"], tuner="—", sets=f"✅ {_x['g6_sets']}", status=f"💎 {_x['g6_status']}")
+    _c["plus_t"] = dict(_c["plus"], status=f"💎 {_x['dia_b3']}")      # (10/12/2026) MS-50G+ in mano a Francesco
 
 
 def _bk(all50, allp_every, first, inuse, midi):
-    return {"classic_t": all50, "classic": allp_every, "b3": allp_every, "g6": first, "plus": first, "four": first, "fourc": first, "g": first,
+    return {"classic_t": all50, "classic": allp_every, "b3": allp_every, "g6": first, "plus": first, "plus_t": first, "four": first, "fourc": first, "g": first,
             "brand": inuse, "brand_m": inuse, "midi": midi}
 
 
@@ -104,12 +105,12 @@ def T(SITE):
             talk_p="Escribe a la IA como le hablarías a un amigo guitarrista: " + SAY("crunch de los 70", "limpio brillante para arpegios", "demasiado empastado", "como antes pero más limpio") + ". Lo simple lo hace la <strong>IA offline</strong> en el móvil, sin internet y gratis; lo complejo, la <strong>IA online</strong>. En 13 idiomas: " + SAY("más distorsión", "delay a 120 bpm con corcheas con puntillo", "apaga el chorus", "mezcla del delay al 30%") + ".",
             safe="Tus sonidos guardados nunca se sobrescriben: PedalChat cambia el patch en uso, como girar los potenciómetros del pedal. El reseteo de fábrica y el borrado de archivos están bloqueados para siempre.",
             dl="Descargar para Windows · Mac · Linux", android="Android: Google Play", more="Todo lo que hace PedalChat",
-            others="Otros pedales compatibles",
+            others="🔜 En camino: ya se conectan y funcionan en prueba",
             faq=[("¿Hay una app Android para el {m}?", "Sí: PedalChat para Android reconoce el {m} en cuanto conectas el cable USB-C / OTG, con la IA que ajusta el sonido (offline para lo simple, online para lo complejo) y el sonido de una canción. Se descarga solo desde Google Play; PedalChat también funciona en Windows, macOS y Linux."),
                  ("¿Puedo hacer copia de los patches del {m}?", "Sí. {backup}. La copia es un archivo con fecha y hora que puedes exportar y compartir."),
                  ("¿PedalChat es del fabricante del pedal?", "No. PedalChat es un proyecto independiente, sin relación con Zoom, Boss/Roland, Valeton, NUX o Line 6.")],
             list_title="Pedales compatibles: Zoom, Boss, Valeton, NUX, Line 6 – editor y asistente de sonido con IA | PedalChat",
-            list_desc="Los 37 pedales compatibles con PedalChat: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, copia de patches y asistente de sonido con IA.",
+            list_desc="Los pedales de PedalChat — probados en Zoom MS-50G, MS-50G+, MS-70CDR, B3 y G6 reales, más en camino: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, copia de patches y asistente de sonido con IA.",
             list_h1="Pedales compatibles", list_lead="Elige tu pedal para ver qué hace PedalChat con él.",
             indep="PedalChat es un proyecto independiente, sin relación con ZOOM Corporation, Boss/Roland, Valeton, NUX o Line 6. Los nombres de marcas y modelos pertenecen a sus propietarios.",
         ),
@@ -127,12 +128,12 @@ def T(SITE):
             talk_p="Écris à l'IA comme tu parlerais à un ami guitariste : " + SAY("crunch années 70", "clean brillant pour arpèges", "trop brouillon", "comme avant mais plus clair") + ". Le simple, c'est l'<strong>IA hors ligne</strong> sur le téléphone, sans internet et gratuite ; le complexe, l'<strong>IA en ligne</strong>. En 13 langues : " + SAY("plus de distorsion", "delay à 120 bpm en croches pointées", "coupe le chorus", "mix du delay à 30 %") + ".",
             safe="Tes sons enregistrés ne sont jamais écrasés : PedalChat modifie le patch en cours, comme tourner les potards de la pédale. Réinitialisation d'usine et suppression de fichiers sont bloquées pour toujours.",
             dl="Télécharger pour Windows · Mac · Linux", android="Android : Google Play", more="Tout ce que fait PedalChat",
-            others="Autres pédales compatibles",
+            others="🔜 À venir : elles se connectent déjà et fonctionnent en test",
             faq=[("Existe-t-il une app Android pour la {m} ?", "Oui : PedalChat pour Android reconnaît la {m} dès que tu branches le câble USB-C / OTG, avec l'IA qui règle le son (hors ligne pour le simple, en ligne pour le complexe) et le son d'un morceau. Elle se télécharge uniquement sur Google Play ; PedalChat fonctionne aussi sur Windows, macOS et Linux."),
                  ("Puis-je sauvegarder les patchs de la {m} ?", "Oui. {backup}. La sauvegarde est un fichier daté que tu peux exporter et partager."),
                  ("PedalChat est-il fait par le fabricant de la pédale ?", "Non. PedalChat est un projet indépendant, sans lien avec Zoom, Boss/Roland, Valeton, NUX ou Line 6.")],
             list_title="Pédales compatibles : Zoom, Boss, Valeton, NUX, Line 6 – éditeur et assistant de son IA | PedalChat",
-            list_desc="Les 37 pédales compatibles avec PedalChat : Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Éditeur, sauvegarde et assistant de son IA.",
+            list_desc="Les pédales de PedalChat — testées sur de vraies Zoom MS-50G, MS-50G+, MS-70CDR, B3 et G6, d'autres à venir : Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Éditeur, sauvegarde et assistant de son IA.",
             list_h1="Pédales compatibles", list_lead="Choisis ta pédale pour voir ce que PedalChat fait avec elle.",
             indep="PedalChat est un projet indépendant, sans lien avec ZOOM Corporation, Boss/Roland, Valeton, NUX ou Line 6. Les noms de marques et de modèles appartiennent à leurs propriétaires.",
         ),
@@ -150,12 +151,12 @@ def T(SITE):
             talk_p="Schreib der KI so, wie du mit einem Gitarristen-Freund reden würdest: " + SAY("70er-Crunch", "brillanter Clean-Sound für Arpeggios", "zu matschig", "wie vorher, aber klarer") + ". Einfaches erledigt die <strong>Offline-KI</strong> auf dem Handy, ohne Internet und kostenlos; Komplexes die <strong>Online-KI</strong>. In 13 Sprachen: " + SAY("mehr Verzerrung", "Delay 120 bpm, punktierte Achtel", "Chorus aus", "Delay-Mix auf 30 %") + ".",
             safe="Deine gespeicherten Sounds werden nie überschrieben: PedalChat ändert den aktiven Patch, wie wenn du an den Reglern des Pedals drehst. Werksreset und Löschen von Dateien sind für immer gesperrt.",
             dl="Download für Windows · Mac · Linux", android="Android: Google Play", more="Alles, was PedalChat kann",
-            others="Weitere unterstützte Pedale",
+            others="🔜 In Arbeit: verbinden sich schon und laufen im Test",
             faq=[("Gibt es eine Android-App für das {m}?", "Ja: PedalChat für Android erkennt das {m}, sobald du das USB-C- / OTG-Kabel einsteckst, mit der KI, die den Sound einstellt (offline für Einfaches, online für Komplexes), und dem Sound aus einem Song. Es gibt die App nur bei Google Play; PedalChat läuft auch unter Windows, macOS und Linux."),
                  ("Kann ich die Patches des {m} sichern?", "Ja. {backup}. Das Backup ist eine Datei mit Datum und Uhrzeit, die du exportieren und teilen kannst."),
                  ("Ist PedalChat vom Hersteller des Pedals?", "Nein. PedalChat ist ein unabhängiges Projekt, ohne Verbindung zu Zoom, Boss/Roland, Valeton, NUX oder Line 6.")],
             list_title="Unterstützte Pedale: Zoom, Boss, Valeton, NUX, Line 6 – Editor und KI-Sound-Assistent | PedalChat",
-            list_desc="Alle 37 von PedalChat unterstützten Pedale: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, Backup und KI-Sound-Assistent.",
+            list_desc="Die Pedale von PedalChat — an echten Zoom MS-50G, MS-50G+, MS-70CDR, B3 und G6 getestet, weitere in Arbeit: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, Backup und KI-Sound-Assistent.",
             list_h1="Unterstützte Pedale", list_lead="Wähle dein Pedal und sieh, was PedalChat damit macht.",
             indep="PedalChat ist ein unabhängiges Projekt, ohne Verbindung zu ZOOM Corporation, Boss/Roland, Valeton, NUX oder Line 6. Marken- und Modellnamen gehören ihren Inhabern.",
         ),
@@ -173,12 +174,12 @@ def T(SITE):
             talk_p="Escreva para a IA como você falaria com um amigo guitarrista: " + SAY("crunch anos 70", "limpo brilhante para arpejos", "embolado demais", "como antes, mas mais limpo") + ". O simples é feito pela <strong>IA offline</strong> no celular, sem internet e de graça; o complexo, pela <strong>IA online</strong>. Em 13 idiomas: " + SAY("mais distorção", "delay a 120 bpm em colcheias pontuadas", "desliga o chorus", "mix do delay em 30%") + ".",
             safe="Seus timbres salvos nunca são sobrescritos: o PedalChat altera o patch em uso, como girar os knobs da pedaleira. Reset de fábrica e exclusão de arquivos estão bloqueados para sempre.",
             dl="Baixar para Windows · Mac · Linux", android="Android: Google Play", more="Tudo o que o PedalChat faz",
-            others="Outras pedaleiras compatíveis",
+            others="🔜 A caminho: já se conectam e funcionam em teste",
             faq=[("Existe um app Android para a {m}?", "Sim: o PedalChat para Android reconhece a {m} assim que você conecta o cabo USB-C / OTG, com a IA que ajusta o timbre (offline para o simples, online para o complexo) e o timbre de uma música. Ele está só no Google Play; o PedalChat também funciona no Windows, macOS e Linux."),
                  ("Posso fazer backup dos patches da {m}?", "Sim. {backup}. O backup é um arquivo com data e hora que você pode exportar e compartilhar."),
                  ("O PedalChat é do fabricante da pedaleira?", "Não. O PedalChat é um projeto independente, sem ligação com Zoom, Boss/Roland, Valeton, NUX ou Line 6.")],
             list_title="Pedaleiras compatíveis: Zoom, Boss, Valeton, NUX, Line 6 – editor e assistente de timbre com IA | PedalChat",
-            list_desc="As 37 pedaleiras compatíveis com o PedalChat: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup e assistente de timbre com IA.",
+            list_desc="As pedaleiras do PedalChat — testadas em Zoom MS-50G, MS-50G+, MS-70CDR, B3 e G6 reais, mais a caminho: Zoom MultiStomp, MultiStomp+, G1on, G3, G1/B1 FOUR, G2 FOUR, G3n, G5n, G6, G11, B6, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX Mighty Lite, Line 6 HX Stomp. Editor, backup e assistente de timbre com IA.",
             list_h1="Pedaleiras compatíveis", list_lead="Escolha sua pedaleira para ver o que o PedalChat faz com ela.",
             indep="O PedalChat é um projeto independente, sem ligação com ZOOM Corporation, Boss/Roland, Valeton, NUX ou Line 6. Os nomes de marcas e modelos pertencem aos seus donos.",
         ),

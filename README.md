@@ -9,7 +9,7 @@
 
 **AI for guitar pedals · AI per pedali multieffetto** — a chat for your pedal / una chat per il tuo pedale. *Formerly PatchPilot · prima si chiamava PatchPilot.*
 
-**46 pedals**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 16 Boss, Valeton, NUX, Line 6, Fractal and Sonicake** — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
+**Tested on real pedals 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 and G6**, with 30+ more Zoom, Boss, Valeton and NUX pedals coming — plus any MIDI pedal — on **Android (Google Play)**, **Windows, macOS & Linux**
 
 [![Windows](https://img.shields.io/badge/⬇_Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Linux](https://img.shields.io/badge/⬇_Download-Linux-333333?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
@@ -89,36 +89,42 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 - 🙋 **Tester page**: your pedal is not listed? A guided, listen-only recording helps us add it
 - 🌍 **13 languages** 🆕: English, Italiano, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語
 
-## 🎚️ Supported pedals: 37 + any MIDI pedal
+## 🎚️ Supported pedals: 5 tested on a real pedal 💎, 30+ more coming
 
-**💎 Diamond** = tried by the developer on a real pedal: it all works, PedalChat does everything for you. **✅ verified** = works with the official or public protocol, waiting for more tests on real pedals. **🔒 read only** = recognised and read; commands unlock after the guided test. **🎛 MIDI** = patch change and MIDI controls.
+**💎 Tested on a real pedal** by the developer: everything works, PedalChat does it all for you. **🔜 Coming** = the pedal already connects and works in testing, with a “Model in testing” notice: it still needs confirming on a real pedal. Read-only ones unlock after the guided test. **🎛 MIDI** = patch changes and MIDI controls only.
 
 | Pedals | Status | What works | What's missing |
 |---|---|---|---|
-| **💎 Diamond pedals: tried by the developer on a real pedal** | | | |
+| **💎 Tested on a real pedal** | | | |
 | **Zoom MS-50G · MS-70CDR** | 💎 tried on a real pedal | read and backup, patch change, knobs, effects on/off, add and change effects, AI chat, **save to the pedal** (type “save”) | — |
-| **Zoom B3** | 💎 tried on a real pedal | reads patches with their 3 effects and names, knob values as on the display, knobs, effects on/off, add and change effects, patch name and level, AI chat, **save to the pedal** (type “save”) | — |
-| **Other supported pedals** | | | |
-| **Zoom G6** (USB cable) | ✅ tried by a tester on a real pedal (firmware 2.00) | read, patch change, knobs, effects on/off, **add**, change and **remove** effects, also by hand (new effects go into empty BYPASS blocks first; rewrites the saved patch after you confirm, max 9 blocks and 100% load), patch change also from the G6 footswitches, AI chat | saving knob changes from the chat; Bluetooth BTA-1 on a computer still in test |
-| **Zoom MS-60B** | ✅ verified | as the MS-50G | saving to the pedal |
-| **Zoom MS-50G+ · MS-60B+ · MS-70CDR+** | ✅ verified | read, tuner, knobs, effects on/off, add and change effects, AI chat | saving to the pedal |
-| **Zoom G1 FOUR** | ✅ verified | read, knobs, effects on/off, AI chat | change effects, saving |
-| **Zoom G3 · G3X** | 🔓 unlocked, in test (same firmware as the B3) | read, knobs with the values shown on the display, effects on/off, add and change effects, AI chat (6 effects) | saving to the pedal; effect names to be confirmed by a tester (guided test) |
-| **Boss Katana MkII · GT-1000 / GT-1000CORE** | ✅ verified | patch in use, knobs, effects on/off, change effect type (in test), AI chat | saving |
-| **Boss GT-100** | ✅ verified | patch in use, knobs, effects on/off, AI chat | change effects, saving |
-| **Valeton GP-200** | ✅ verified | read, patch change, knobs, effects on/off, AI chat | saving |
-| **Sonicake Pocket Master** | ✅ verified | sound in use, preset change, knobs, blocks on/off, AI chat | saving |
-| **Fractal FM3 · FM9 · Axe-Fx III** | ✅ verified (Fractal MIDI guide) | presets, scenes, blocks on/off, channels, knobs of Amp, Drive, Delay, Reverb and Compressor (in test), AI chat | other knobs, saving |
-| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔒 read only | recognition, reading patches, “Explain this patch” | commands to the pedal: unlocked for everyone when 2 users complete the **guided test** (Settings › 🧪) |
+| **Zoom B3** | 💎 tried on a real pedal | reads patches with their 3 effects and names, knob values as on the display, knobs, effects on/off, add and change effects, patch name and level, AI chat, save to the pedal (type “save”) | — |
+| **Zoom G6** (USB cable) | 💎 tested on a real pedal | read, patch change, knobs, effects on/off, **add**, change and **remove** effects, also by hand (new effects go into empty BYPASS blocks first; rewrites the saved patch after you confirm, max 9 blocks and 100% load), patch change also from the G6 footswitches, AI chat | saving knob changes from the chat; Bluetooth BTA-1 on a computer still in test |
+| **Zoom MS-50G+** | 💎 tested on a real pedal | read, tuner, knobs, effects on/off, add and change effects, AI chat | saving to the pedal |
+| **🔜 Coming: they already connect and work in testing — help us confirm them** | | | |
+| **Zoom MS-60B** | 🔜 in testing, controls on | as the MS-50G | saving to the pedal |
+| **Zoom MS-60B+ · MS-70CDR+** | 🔜 in testing, controls on | read, tuner, knobs, effects on/off, add and change effects, AI chat | saving to the pedal |
+| **Zoom G1 FOUR** | 🔜 in testing, controls on | read, knobs, effects on/off, AI chat | change effects, saving |
+| **Zoom G3 · G3X** | 🔜 in testing, controls on (same firmware as the B3) | read, knobs with the values shown on the display, effects on/off, add and change effects, AI chat (6 effects) | saving to the pedal; effect names to be confirmed by a tester (guided test) |
+| **Boss Katana MkII · GT-1000 / GT-1000CORE** | 🔜 in testing, controls on | patch in use, knobs, effects on/off, change effect type (in test), AI chat | saving |
+| **Boss GT-100** | 🔜 in testing, controls on | patch in use, knobs, effects on/off, AI chat | change effects, saving |
+| **Valeton GP-200** | 🔜 in testing, controls on | read, patch change, knobs, effects on/off, AI chat | saving |
+| **Sonicake Pocket Master** | 🔜 in testing, controls on | sound in use, preset change, knobs, blocks on/off, AI chat | saving |
+| **Fractal FM3 · FM9 · Axe-Fx III** | 🔜 in testing, controls on | presets, scenes, blocks on/off, channels, knobs of Amp, Drive, Delay, Reverb and Compressor (in test), AI chat | other knobs, saving |
+| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔜 coming, read-only for now | recognition, reading patches, “Explain this patch” | commands to the pedal: unlocked for everyone when 2 users complete the **guided test** (Settings › 🧪) |
+| **🎛 Patch changes with MIDI commands only** | | | |
 | **Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · any MIDI pedal** | 🎛 MIDI commands | patch change for each song, MIDI controls | reading patches (not available over MIDI) |
 
-From version 0.9.36. On 🔒 models the app recognises the pedal and reads the patches, but sends it no commands until the model is unlocked: run the **guided test** (2 minutes) and, once it succeeds on 2 devices, your model is unlocked for everyone.
+From version 0.9.41. On 🔒 models the app recognises the pedal and reads the patches, but sends it no commands until the model is unlocked: run the **guided test** (2 minutes) and, once it succeeds on 2 devices, your model is unlocked for everyone.
+
+### 📦 Lend me your pedal
+
+Got a pedal you would like in PedalChat? Lend it to me for a few days: I will add it to the program and **send it back within 7 days**, with tracked and insured return shipping **paid by me** (from Europe). No factory reset, a backup when it arrives. In return: **the full version free forever** and your name among the thanks. Some pedals use a closed protocol, but I will do my best. [Write to me privately](mailto:autofonic.mixer@gmail.com?subject=Lending%20my%20pedal) and I will tell you where to send it.
 
 ### 🙋 Your pedal is not in the list? Become a tester
 
 The computer program has a **Tester** page: a guided recording that only **listens**. It sends your pedal nothing but
 the standard MIDI identity request, then records what the pedal sends while you change patch and turn a knob.
-Save the file and send it to **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** with brand and model.
+Save the file and send it to **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** with brand and model.
 
 ## ⬇️ Install
 
@@ -166,7 +172,7 @@ Then **plug the pedal in with its USB cable**: that's it. *(Close Guitar Lab or 
 One code per computer. On Android the full version is bought inside the app, with Google Play.
 Just want to say thanks? **[☕ Buy the developer a coffee](https://buy.stripe.com/cNi9ASciv0DqdFK2rL63K05)** (card, any amount) or **[paypal.me/AutoFonicMixer](https://paypal.me/AutoFonicMixer)**. In the Android app: Settings › Support ♥ › ☕ (€1.99, through Google Play).
 
-Contact: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** · Videos: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
+Contact: **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** · Videos: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
 
 ### 🙏 Thanks
 
@@ -235,9 +241,9 @@ Every message to the assistant is one request: "Ask for a sound", every coach st
 | **Trial** (no code) | up to 50 a day for 7 days | free |
 | **Full version** | 300 in 12 months from first use (up to 10 a day) | included in €4.99 |
 | **AI renewal** after 12 months | 300 more in 12 months (up to 10 a day) | [€2.99](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
-| **100 extra requests** | never expire; used automatically when the day's requests or the included months run out | €1.99, as often as you like |
+| **100 extra requests** | never expire; used automatically when the day's requests or the included months run out | €2.99, as often as you like |
 
-The 100 requests work with the unlocked full version. On computers: **[💳 buy 100 requests by card (€1.99)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** typing your device code, or use the button on the **Support ♥** page; they show up by themselves at your next request. Paid with PayPal? Write to us with your device code: you get an **AI code** to type on the **Support ♥** page. On Android they are bought inside the app with Google Play. When the AI is no longer active, the rest of PedalChat stays yours forever.
+The 100 requests work with the unlocked full version. On computers: **[💳 buy 100 requests by card (€2.99)](https://buy.stripe.com/aFadR8eqD0Dq7hm5DX63K06)** typing your device code, or use the button on the **Support ♥** page; they show up by themselves at your next request. Paid with PayPal? Write to us with your device code: you get an **AI code** to type on the **Support ♥** page. On Android they are bought inside the app with Google Play. When the AI is no longer active, the rest of PedalChat stays yours forever.
 
 ## 📄 Privacy & license
 
@@ -257,7 +263,7 @@ Brand and model names are trademarks of their owners, mentioned only to describe
 
 ### Collega il pedale. Di' che suono vuoi. Al resto pensa PedalChat.
 
-**46 pedali**: **30 Zoom** (MultiStomp, MultiStomp+, G/B FOUR, G1on, G3, G6, G11, B6…) **+ 16 Boss, Valeton, NUX, Line 6, Fractal e Sonicake** — più qualsiasi pedale MIDI — su **Windows, macOS e Linux**, presto su **Android**
+**Provato su pedali veri 💎: Zoom MS-50G, MS-50G+, MS-70CDR, B3 e G6**, con oltre 30 pedali Zoom, Boss, Valeton e NUX in arrivo — più qualsiasi pedale MIDI — su **Android (Google Play)**, **Windows, macOS e Linux**
 
 🌐 **Sito:** https://francescorizzo-cyber.github.io/patchpilot/it/
 
@@ -322,36 +328,42 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 - 🙋 **Pagina Tester**: il tuo pedale non c'è? Una registrazione guidata che ascolta soltanto ci aiuta ad aggiungerlo
 - 🌍 **13 lingue** 🆕: italiano, English, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語
 
-## 🎚️ Pedali supportati: 37 + qualsiasi pedale MIDI
+## 🎚️ Pedali supportati: 5 provati su un pedale vero 💎, oltre 30 in arrivo
 
-**💎 Diamante** = provato dallo sviluppatore su un pedale vero: funziona tutto, PedalChat fa tutto al posto tuo. **✅ verificato** = funziona con il protocollo ufficiale o pubblico, in attesa di altre prove su pedali veri. **🔒 solo lettura** = riconosciuto e letto; i comandi si sbloccano dopo la prova guidata. **🎛 MIDI** = cambio patch e comandi MIDI.
+**💎 Provato su un pedale vero** dallo sviluppatore: funziona tutto, PedalChat fa tutto al posto tuo. **🔜 In arrivo** = il pedale si collega già e funziona in prova, con l'avviso «Modello in prova»: manca la conferma su un pedale vero. Quelli in sola lettura si sbloccano dopo la prova guidata. **🎛 MIDI** = solo cambio patch e comandi MIDI.
 
 | Pedali | Stato | Cosa fa | Cosa manca |
 |---|---|---|---|
-| **💎 Pedali diamante: provati dallo sviluppatore su un pedale vero** | | | |
+| **💎 Provati su un pedale vero** | | | |
 | **Zoom MS-50G · MS-70CDR** | 💎 provato su un pedale vero | lettura e backup, cambio patch, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI, **salvataggio nel pedale** (scrivi «salva») | — |
-| **Zoom B3** | 💎 provato su un pedale vero | lettura delle patch con i 3 effetti e i loro nomi, valori delle manopole come sul display, manopole, effetti accesi/spenti, aggiunta e cambio effetti, nome e livello della patch, chat AI, **salvataggio nel pedale** (scrivi «salva») | — |
-| **Altri pedali supportati** | | | |
-| **Zoom G6** (cavo USB) | ✅ provato da un tester su un pedale vero (firmware 2.00) | lettura, cambio patch, manopole, effetti accesi/spenti, **aggiunta**, cambio e **rimozione** di effetti, anche a mano (gli effetti nuovi vanno prima nei blocchi vuoti BYPASS; riscrive la patch salvata dopo la tua conferma, massimo 9 blocchi e 100% di carico), cambio patch anche dai pedali del G6, chat AI | salvare le manopole girate dalla chat; Bluetooth BTA-1 sul computer ancora in prova |
-| **Zoom MS-60B** | ✅ verificato | come l'MS-50G | salvataggio nel pedale |
-| **Zoom MS-50G+ · MS-60B+ · MS-70CDR+** | ✅ verificato | lettura, accordatore, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI | salvataggio nel pedale |
-| **Zoom G1 FOUR** | ✅ verificato | lettura, manopole, effetti accesi/spenti, chat AI | cambio effetti, salvataggio |
-| **Zoom G3 · G3X** | 🔓 sbloccato, in prova (stesso firmware del B3) | lettura, manopole con i valori come sul display, effetti accesi/spenti, aggiunta e cambio effetti, chat AI (6 effetti) | salvataggio nel pedale; nomi degli effetti da confermare con la prova guidata di un tester |
-| **Boss Katana MkII · GT-1000 / GT-1000CORE** | ✅ verificato | patch in uso, manopole, effetti accesi/spenti, cambio tipo di effetto (in prova), chat AI | salvataggio |
-| **Boss GT-100** | ✅ verificato | patch in uso, manopole, effetti accesi/spenti, chat AI | cambio effetti, salvataggio |
-| **Valeton GP-200** | ✅ verificato | lettura, cambio patch, manopole, effetti accesi/spenti, chat AI | salvataggio |
-| **Sonicake Pocket Master** | ✅ verificato | suono in uso, cambio preset, manopole, blocchi accesi/spenti, chat AI | salvataggio |
-| **Fractal FM3 · FM9 · Axe-Fx III** | ✅ verificato (guida MIDI Fractal) | preset, scene, blocchi accesi/spenti, canali, manopole di Amp, Drive, Delay, Riverbero e Compressore (in prova), chat AI | altre manopole, salvataggio |
-| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔒 solo lettura | riconoscimento, lettura delle patch, «Spiegami questa patch» | comandi al pedale: si sbloccano per tutti quando 2 utenti fanno la **prova guidata** (Impostazioni › 🧪) |
+| **Zoom B3** | 💎 provato su un pedale vero | lettura delle patch con i 3 effetti e i loro nomi, valori delle manopole come sul display, manopole, effetti accesi/spenti, aggiunta e cambio effetti, nome e livello della patch, chat AI, salvataggio nel pedale (scrivi «salva») | — |
+| **Zoom G6** (cavo USB) | 💎 provato su un pedale vero | lettura, cambio patch, manopole, effetti accesi/spenti, **aggiunta**, cambio e **rimozione** di effetti, anche a mano (gli effetti nuovi vanno prima nei blocchi vuoti BYPASS; riscrive la patch salvata dopo la tua conferma, massimo 9 blocchi e 100% di carico), cambio patch anche dai pedali del G6, chat AI | salvare le manopole girate dalla chat; Bluetooth BTA-1 sul computer ancora in prova |
+| **Zoom MS-50G+** | 💎 provato su un pedale vero | lettura, accordatore, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI | salvataggio nel pedale |
+| **🔜 In arrivo: si collegano già e funzionano in prova, aiutaci a confermarli** | | | |
+| **Zoom MS-60B** | 🔜 in prova, comandi attivi | come l'MS-50G | salvataggio nel pedale |
+| **Zoom MS-60B+ · MS-70CDR+** | 🔜 in prova, comandi attivi | lettura, accordatore, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI | salvataggio nel pedale |
+| **Zoom G1 FOUR** | 🔜 in prova, comandi attivi | lettura, manopole, effetti accesi/spenti, chat AI | cambio effetti, salvataggio |
+| **Zoom G3 · G3X** | 🔜 in prova, comandi attivi (stesso firmware del B3) | lettura, manopole con i valori come sul display, effetti accesi/spenti, aggiunta e cambio effetti, chat AI (6 effetti) | salvataggio nel pedale; nomi degli effetti da confermare con la prova guidata di un tester |
+| **Boss Katana MkII · GT-1000 / GT-1000CORE** | 🔜 in prova, comandi attivi | patch in uso, manopole, effetti accesi/spenti, cambio tipo di effetto (in prova), chat AI | salvataggio |
+| **Boss GT-100** | 🔜 in prova, comandi attivi | patch in uso, manopole, effetti accesi/spenti, chat AI | cambio effetti, salvataggio |
+| **Valeton GP-200** | 🔜 in prova, comandi attivi | lettura, cambio patch, manopole, effetti accesi/spenti, chat AI | salvataggio |
+| **Sonicake Pocket Master** | 🔜 in prova, comandi attivi | suono in uso, cambio preset, manopole, blocchi accesi/spenti, chat AI | salvataggio |
+| **Fractal FM3 · FM9 · Axe-Fx III** | 🔜 in prova, comandi attivi | preset, scene, blocchi accesi/spenti, canali, manopole di Amp, Drive, Delay, Riverbero e Compressore (in prova), chat AI | altre manopole, salvataggio |
+| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔜 in arrivo, per ora solo lettura | riconoscimento, lettura delle patch, «Spiegami questa patch» | comandi al pedale: si sbloccano per tutti quando 2 utenti fanno la **prova guidata** (Impostazioni › 🧪) |
+| **🎛 Solo cambio patch con i comandi MIDI** | | | |
 | **Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · qualsiasi pedale MIDI** | 🎛 comandi MIDI | cambio patch per ogni brano, comandi MIDI | lettura delle patch (il pedale non la permette via MIDI) |
 
-Dalla versione 0.9.36. Sui modelli 🔒 l'app riconosce il pedale e legge le patch, ma non gli manda comandi finché il modello non è sbloccato: fai la **prova guidata** (2 minuti) e, quando riesce su 2 dispositivi, il tuo modello si sblocca per tutti.
+Dalla versione 0.9.41. Sui modelli 🔒 l'app riconosce il pedale e legge le patch, ma non gli manda comandi finché il modello non è sbloccato: fai la **prova guidata** (2 minuti) e, quando riesce su 2 dispositivi, il tuo modello si sblocca per tutti.
+
+### 📦 Prestami il tuo pedale
+
+Hai un pedale che vorresti in PedalChat? Prestamelo per qualche giorno: lo integro nel programma e **te lo rispedisco entro 7 giorni**, con la spedizione di ritorno tracciata e assicurata **a mio carico** (dall'Europa). Niente ripristino di fabbrica, backup all'arrivo. In cambio: **versione completa gratis per sempre** e il tuo nome tra i ringraziamenti. Alcuni pedali hanno un protocollo chiuso, ma faccio il possibile. [Scrivimi in privato](mailto:autofonic.mixer@gmail.com?subject=Presto%20il%20mio%20pedale) e ti dico dove spedirlo.
 
 ### 🙋 Il tuo pedale non è in elenco? Diventa tester
 
 Il programma per computer ha la pagina **Tester**: una registrazione guidata che **ascolta soltanto**. Al pedale manda
 solo la richiesta di identità MIDI standard, poi registra quello che il pedale invia mentre cambi patch e giri una manopola.
-Salva il file e mandalo ad **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** con marca e modello.
+Salva il file e mandalo ad **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** con marca e modello.
 
 ## ⬇️ Installazione
 
@@ -466,9 +478,9 @@ Ogni messaggio all'assistente è una richiesta: «Chiedi un suono», ogni passo 
 | **Prova** (senza codice) | fino a 50 al giorno per 7 giorni | gratis |
 | **Versione completa** | 300 in 12 mesi dal primo uso (massimo 10 al giorno) | inclusa nei 4,99 € |
 | **Rinnovo AI** dopo i 12 mesi | altre 300 in 12 mesi (massimo 10 al giorno) | [2,99 €](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
-| **100 richieste in più** | non scadono mai; si usano da sole quando finiscono quelle del giorno o i mesi inclusi | 1,99 €, quante volte vuoi |
+| **100 richieste in più** | non scadono mai; si usano da sole quando finiscono quelle del giorno o i mesi inclusi | 2,99 €, quante volte vuoi |
 
-Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[💳 compra 100 richieste con la carta (1,99 €)](https://buy.stripe.com/00w9AS1DRdqc6di5DX63K02)** scrivendo il codice dispositivo, oppure dal pulsante nella pagina **Sostieni ♥**; compaiono da sole alla richiesta successiva. Paghi con PayPal? Scrivici con il codice dispositivo: ricevi un **codice AI** da scrivere nella pagina **Sostieni ♥**. Su Android si comprano dentro l'app con Google Play. Quando l'AI non è più attiva, il resto di PedalChat resta tuo per sempre.
+Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[💳 compra 100 richieste con la carta (2,99 €)](https://buy.stripe.com/aFadR8eqD0Dq7hm5DX63K06)** scrivendo il codice dispositivo, oppure dal pulsante nella pagina **Sostieni ♥**; compaiono da sole alla richiesta successiva. Paghi con PayPal? Scrivici con il codice dispositivo: ricevi un **codice AI** da scrivere nella pagina **Sostieni ♥**. Su Android si comprano dentro l'app con Google Play. Quando l'AI non è più attiva, il resto di PedalChat resta tuo per sempre.
 
 ## 📄 Privacy e licenza
 
@@ -478,4 +490,4 @@ canzoni e microfono vengono misurati sul tuo dispositivo. Tutto il resto funzion
 PedalChat è un progetto indipendente, **non affiliato, approvato o sponsorizzato da Zoom Corporation, Boss/Roland, Valeton, NUX, Line 6, Fractal Audio o Sonicake**.
 I nomi di marche e modelli sono marchi dei rispettivi proprietari, citati solo per indicare la compatibilità.
 
-Contatti: **[autofonic.mixer+pedalchat@gmail.com](mailto:autofonic.mixer+pedalchat@gmail.com)** · Video: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
+Contatti: **[autofonic.mixer@gmail.com](mailto:autofonic.mixer@gmail.com)** · Video: **[YouTube @AutoFonicMixer](https://www.youtube.com/@AutoFonicMixer)**
