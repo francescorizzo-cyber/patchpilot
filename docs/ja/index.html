@@ -266,6 +266,7 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 .safe div{background:linear-gradient(var(--panel2),var(--panel2)) padding-box,linear-gradient(140deg,#45b86e66,#2fd3c033 60%,transparent) border-box;border:1px solid transparent;border-radius:14px;padding:12px 14px}
 .video{position:relative;aspect-ratio:16/9;max-width:900px;margin:12px auto 18px;border-radius:16px;overflow:hidden;background:#000;box-shadow:var(--shadow),0 30px 80px -30px #2fd3c055}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:6px 0 10px}.tile{background:var(--cardbg) padding-box,linear-gradient(150deg,#ffb54766,#ffffff0a 45%,#2fd3c055) border-box;border:1px solid transparent;border-radius:20px;padding:20px 18px;text-align:center;box-shadow:0 10px 28px #0003;transition:transform .18s,box-shadow .18s}.tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0005,0 0 0 1px #ffb54755}.tile .ti{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border-radius:18px;font-size:28px;background:radial-gradient(circle at 30% 25%,#ffd79a55,transparent 60%),linear-gradient(140deg,#ffb5473d,#ff7a3d26);border:1px solid #ffb54766}.tile b{display:block;font-size:19px;line-height:1.25;margin-bottom:4px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.tile span:last-child{color:var(--muted);font-size:15px}.grid:has(.card.f){grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card.f{align-items:center;padding:14px 16px}.card.f .ico{width:40px;height:40px;font-size:20px}.card.f strong{font-size:17px}.safe strong{font-size:17px}.card .ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -281,73 +282,66 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <a class="btn p" href="#full">完全版 · 4.99ユーロ</a>
 <a class="btn o" href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english">5分間テストガイド</a>
 </div>
-<p class="note">パソコン版では0.9.39から、上部の <strong>「⟳ アップデート」</strong> ボタンが新バージョンを知らせ、ダウンロードしてくれます。</p>
 <img class="shot" src="../img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg" width="1100" height="800" alt="PedalChat: the pedal-shaped main screen for MS-50G+, G2 FOUR and G11" fetchpriority="high">
 <div class="stats"><div><b>37</b><span>機種：Zoom 30 + Boss、Valeton、NUX、Line 6 で7</span></div><div><b>+</b><span>セットリスト用にすべてのMIDIペダル</span></div><div><b>€4.99</b><span>買い切り</span></div></div>
 </div></div>
 <main>
-<div class="note" style="border-left-color:var(--green)"><strong>🙏 協力してくれた皆さんに感謝</strong>
-<p>感謝： <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>）。ミュージシャンとしての経験とペダルを提供し、PedalChatの設計とテストに協力してくれました。</p>
-<p>また感謝： <strong>Stefano Napo D'Orazi</strong>。Zoom G6でPedalChatをPCとAndroid、BTA-1アダプターによるBluetoothでもテストし、動作に必要なログを送ってくれました。</p>
-<p>感謝： <strong>TJ Mac</strong>。Facebookグループ最初のテスター：Zoom G3XとNAMプロファイル入りMS-50Gのログで、G3/G3Xのパッチとカスタムエフェクトの読み取りが可能になりました。</p>
-<p>感謝： <strong>Ermanno</strong>。改造ファームウェアのMS-70CDRでPedalChatをテストし、そのレポートで改造ペダルでのセルフテストがより安全になりました。</p>
-</div>
-<p class="note">📦 <strong>現在のダウンロードは0.9.39</strong> Windows・Linux版、Androidは <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> （Fractal Audio FM3、FM9、Axe-Fx III、MIDIコントローラーの自動検出、カスタムNAMエフェクト）。Mac： <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>、Apple署名版を準備中です。</p>
-<p class="note" style="border-left-color:var(--green)">🧪 <strong>ベータ版。</strong> 実機テスト： <strong>Zoom MS-50G</strong> 、Androidでは <strong>MS-70CDR</strong>。その他の機種でもすべて同じように動作し、 <em>「テスト中の機種」</em> の表示と <strong>「ログを送信…」</strong> ボタンが出ます。お持ちですか？ <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"><strong>テスターになる：5分で完全版を無料に</strong></a>.</p>
+<h2 id="in-breve">PedalChatでできること</h2>
+<div class="hl"><div class="tile"><span class="ti" aria-hidden="true">💬</span><b>ペダルとチャット</b><span>音を書くだけで自動設定</span></div><div class="tile"><span class="ti" aria-hidden="true">🎛️</span><b>自分で回すツマミ</b><span>メニューもマニュアルも不要</span></div><div class="tile"><span class="ti" aria-hidden="true">🎵</span><b>曲からサウンドを</b><span>20〜30秒で十分</span></div><div class="tile"><span class="ti" aria-hidden="true">🎤</span><b>セットリストとステージモード</b><span>曲ごとに最適なパッチ</span></div><div class="tile"><span class="ti" aria-hidden="true">🛡️</span><b>保存した音は安全</b><span>先にバックアップ、上書きしない</span></div><div class="tile"><span class="ti" aria-hidden="true">📴</span><b>オフラインでも動作</b><span>ネットなしで簡単な操作</span></div><div class="tile"><span class="ti" aria-hidden="true">🎸</span><b>37機種＋MIDI</b><span>Zoom, Boss, Valeton, NUX, Line 6</span></div><div class="tile"><span class="ti" aria-hidden="true">💻</span><b>スマホとパソコン</b><span>Android, Windows, Mac, Linux</span></div></div>
 <h2 id="how">使い方：3ステップ</h2>
 <p class="lead">コンプレッサーとは何か、どのツマミが何をするか、機種のメニュー構成を知る必要はありません。</p>
 <div class="steps">
-<div class="step"><span class="n">1</span><h3>🔌 つなぐ</h3><p>PedalChat <strong>がペダルを認識</strong> し、ケーブルを挿すとすぐ接続します。 <strong>すべてのパッチ</strong> を読み込み、何かを変更する前に <strong>日付付きバックアップ</strong> を保存します。ポートの選択もチェックボックスも不要です。 <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">2</span><h3>💬 音をリクエスト</h3><p>タップ： <strong>音をリクエスト</strong> そして自分の言葉で書くだけ： <span class=say>温かいブルースのクランチ</span> <span class=say>コーラス付きの80年代クリーン</span>。AIがペダルの実際のエフェクトで音を組み立て、 <strong>PedalChatがペダルに反映します</strong> — エフェクト、オン/オフ、ツマミ。または <strong>曲の20〜30秒</strong>. <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">3</span><h3>🎯 話しながら微調整</h3><p><span class=say>こもりすぎ</span> <span class=say>前みたいに、でも歪みを少なく</span> <span class=say>おまかせ</span>。 <strong>AI</strong> は必要な部分だけを変え、1行で説明します。各ステップは <strong>バリエーション</strong>：ワンクリックで戻れます。 <span class="new">0.9.1</span></p></div>
+<div class="step"><span class="n">1</span><h3>🔌 つなぐ</h3><p>ペダルを自動で認識して接続。まずバックアップ。</p></div>
+<div class="step"><span class="n">2</span><h3>💬 音をリクエスト</h3><p>自分の言葉で: <span class=say>温かいブルースのクランチ</span> AIがペダルに設定します。</p></div>
+<div class="step"><span class="n">3</span><h3>🎯 話しながら微調整</h3><p><span class=say>こもりすぎ</span> 必要な所だけ変更。ワンクリックで元に戻せます。</p></div>
 </div>
 <p>あとは演奏するだけ： <strong>セットリスト、ステージモード、テンポに合わせて進む曲</strong> が次の音を教えてくれます。</p>
 <h3>🛡️ 保存した音は決して上書きされません</h3>
-<div class="safe"><div><strong>🎚️ 使用中のパッチだけ</strong><br><small>PedalChatはペダルのツマミを回すのと同じように音を変えます。あなたのパッチに上書き保存することはありません：気に入ったら保存、そうでなければパッチを切り替えれば元通りです。</small></div><div><strong>💾 まずバックアップ</strong><br><small>対応するペダルでは、最初の変更前にすべてのパッチを日時付きのファイルに保存します — 上書きはしません。</small></div><div><strong>⛔ 永久にブロック</strong><br><small>工場出荷時リセットとペダル上のファイル削除はコードでブロックされています。メモリへの保存とパッチ全体の送信は、機種のテストが済むまでオフのままです。</small></div></div>
+<div class="safe"><div><strong>🎚️ 使用中のパッチだけ</strong></div><div><strong>💾 まずバックアップ</strong></div><div><strong>⛔ 永久にブロック</strong></div></div>
 <h2 id="features">できること</h2>
 <h3>説明書なしで、音づくり</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>音をリクエスト。</strong> 音を説明すれば、PedalChatがペダル上で組み立てます。旧MultiStompシリーズでは、パッチにないエフェクトを追加することもできます。 <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>ペダルとチャット。</strong> 話し続けてください：一度に1〜3か所を変え、何を変えたかを伝え、どのステップも元に戻せます。 <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>このパッチを説明して。</strong> オフラインで無料：各エフェクトの役割と主なツマミの働き。 <span class="new">新機能</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>パッチの並べ替え。</strong> パッチを長押しして新しい場所を選ぶと、2つのパッチがペダル上で入れ替わります。バックアップと確認付き（旧MultiStomp）。 <span class="new">新機能</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>全パッチを同じ音量に。</strong> スマホが各パッチを聴き、PATCH LEVELをどれだけ変えるか教えてくれます。 <span class="new">新機能</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>「いいね」付きライブラリ。</strong> コミュニティのパッチに「いいね」して、人気順に並べられます。 <span class="new">新機能</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>曲から音づくり。</strong> ファイルかマイクから20〜30秒：歪み、音色、ディレイの反復、リバーブの余韻、モジュレーションをパソコン上で測定 — 音声が外に出ることはありません。 <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>先生。</strong> <em>このパッチを説明して</em>：各エフェクトとツマミの役割、組み合わせ方、そして試せる小さな実験。 <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>自分で回すツマミ。</strong> エディターでツマミを動かすと、ペダルでも動きます。 <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>バリエーション。</strong> <em>クリーンのヴァース</em>, <em>ゲインを上げたソロ</em>：同じパッチの複数バージョンをパソコンに保存。 <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>音をリクエスト</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>ペダルとチャット</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>このパッチを説明して</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>パッチの並べ替え</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>全パッチを同じ音量に</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>「いいね」付きライブラリ</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>曲から音づくり</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>先生</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>自分で回すツマミ</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>バリエーション</strong></p></div>
 </div>
 <h3>ペダルの中を見る</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>自動で接続。</strong> 挿せば接続、抜けば解放。 <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>パッチを名前で。</strong> 一覧をひと目で、現在のパッチを強調表示。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>実際の名前。</strong> エフェクトとツマミを実際の名前と範囲で、ツマミ表示またはフェーダー表示で。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>針式チューナー。</strong> 画面いっぱいに大きく、部屋の反対側からでも読めます。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>画面にあなたのペダル。</strong> ホームページがあなたの機種を、ディスプレイ、ツマミ、フットスイッチ付きで描きます。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13言語。</strong> English, Italiano, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語. <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>自動で接続</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>パッチを名前で</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>実際の名前</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>針式チューナー</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>画面にあなたのペダル</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13言語</strong></p></div>
 </div>
 <h3>あなたの音を守る</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>自動バックアップ。</strong> 各パッチを日付付きファイルに保存、ペダルなしでも開けます。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>サウンドシート。</strong> 各パッチの見やすいシート、印刷や共有に。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>エフェクトで検索。</strong> 「あのディレイ、どこで使ったっけ？」</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>比較。</strong> 2つのパッチを並べて、違いだけを表示。</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>自動バックアップ</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>サウンドシート</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>エフェクトで検索</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>比較</strong></p></div>
 </div>
 <h3>ステージで</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>セットリスト。</strong> 曲ごとにパッチを、複数のペダルを使うならペダルごとに1つ。カポとメモも。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>曲バー。</strong> マウスホイール、矢印キー、スペースキー、USB/Bluetoothのページめくりペダル。名前で検索。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>ステージモード。</strong> 暗い画面に大きな文字：今弾く曲と次の曲。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>テンポに合わせて進む曲。</strong> 小節付きのセクション、カウントダウン、切り替え前の「準備」警告。テンポに合わせたディレイタイム。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>なめらかな切り替え。</strong> 仮想エクスプレッションペダルのように、音が少しずつ変わります。</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>セットリスト</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>曲バー</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>ステージモード</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>テンポに合わせて進む曲</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>なめらかな切り替え</strong></p></div>
 </div>
 <h3>音量とコミュニティ</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>全パッチを同じ音量に。</strong> 各パッチで同じリフを弾くと、PedalChatが耳の聞こえ方で音量（LUFS）を測り、設定すべきレベルを教えます。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>レベルメーターとMIDIフェーダー。</strong> 信号レベルを確認し、MIDIペダルにボリュームとエクスプレッションを送信。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>パッチライブラリ。</strong> ユーザーが共有したパッチ、無料（CC0）、曲・アーティスト・ジャンル・ペダル別。ワンクリックで自分のパッチも共有。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>テスターページ。</strong> あなたのペダルがない？ 聴くだけのガイド付き録音で、追加のお手伝いができます。</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>全パッチを同じ音量に</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>レベルメーターとMIDIフェーダー</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>パッチライブラリ</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>テスターページ</strong></p></div>
 </div>
 <h2 id="pedals">対応ペダル：37機種 + すべてのMIDIペダル</h2>
 <p>各ペダルに専用ページがあります： <a href="https://francescorizzo-cyber.github.io/patchpilot/pedals/">あなたのペダルでPedalChatができること</a>.</p>
@@ -387,12 +381,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <h3>0.9.2の新機能：ペダルとチャット — 接続できるすべてのペダルで同じように <span class="new">0.9.2</span></h3>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ArSkYng9zXE" title="PedalChat" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>ペダルが答えます。</strong> 一人称で話し、何を変えたかを自身のディスプレイにも表示します。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>ペダルで確認済み。</strong> 変更のたびにアプリがペダルを読み直し、「✓ ペダルで確認済み」と表示、変わらなかった点ははっきり伝えます。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>実在のエフェクトだけ。</strong> あなたの機種とファームウェアに実際にあるエフェクトだけを、実機で確認して提案します。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>画面上の＋FX。</strong> 画面がペダルに：＋FXをタップしてエフェクトを追加。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>答えが違う？</strong> 👎をタップ：そのやり取りが開発者に届き、AIの改善に役立ちます。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>ペダル用のクイックコマンド。</strong> 歪みのないペダルに「Distortion」は出しません。共有されたフレーズで、同じ機種のユーザー全員のオフラインAIが賢くなります。</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>ペダルが答えます</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>ペダルで確認済み</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>実在のエフェクトだけ</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>画面上の＋FX</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>答えが違う？</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>ペダル用のクイックコマンド</strong></p></div>
 </div>
 <div class="gal">
 <figure><img src="../img/android-092-chat-en.jpg" width="540" height="960" loading="lazy" alt="PedalChat Android: chat with your pedal"></figure>
@@ -402,15 +396,18 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 </div>
 
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>指1本で。</strong> ペダルをスワイプ：左右で機種、上下で曲を切り替え。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>挿すだけ。</strong> ケーブルをつなぐとすぐペダルを認識：ボタンもMIDI設定も不要です。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>ペダルとチャット。</strong> 「もっと歪ませて」「80年代のディレイ」と書くと、AIがツマミを回し、エフェクトをオンにし、足りないものを追加して、何をしたかを伝えます。どのステップも元に戻せます。使うのは <a href="#senza-ai">簡単なことはオフラインAI、複雑なことはオンラインAI、13言語対応</a>。スマホ上で動く部分は <strong>無料・無制限</strong>で、オンラインで解決したフレーズを学習します。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>曲から音づくり。</strong> 20〜30秒弾くと、スマホが歪み、ディレイ、リバーブ、モジュレーションを測り、AIがパッチを作ります。音声がスマホから出ることはありません。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>チューナー、エディター、バックアップ。</strong> エフェクト名・パラメーター名付きのパッチ読み取り、スマホに保存するバリエーション、初心者向けのパッチ解説。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>セットリストとステージモード。</strong> テンポ別セクション、「準備」警告、Bluetoothページめくりペダル。</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>パソコン版と同じ価格。</strong> 完全版は4.99ユーロの買い切り、AIは12か月込み。追加の100リクエストと同様、アプリ内でGoogle Playから購入します。</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>指1本で</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>挿すだけ</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>ペダルとチャット</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>曲から音づくり</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>チューナー、エディター、バックアップ</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>セットリストとステージモード</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>パソコン版と同じ価格</strong></p></div>
 </div>
 <figure style="max-width:520px;margin:16px auto 0"><img src="../img/patchpilot-app-android-pedali-zoom.jpg" width="900" height="1149" loading="lazy" alt="PedalChat for Android: drawings of the Zoom MS-50G+, G1X FOUR, G2 FOUR, G6, G11 and B6 pedals"><figcaption>Androidアプリが描くペダル</figcaption></figure>
+<p class="note">📦 <strong>現在のダウンロードは0.9.39</strong> Windows・Linux版、Androidは <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> （Fractal Audio FM3、FM9、Axe-Fx III、MIDIコントローラーの自動検出、カスタムNAMエフェクト）。Mac： <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>、Apple署名版を準備中です。</p>
+<p class="note" style="border-left-color:var(--green)">🧪 <strong>ベータ版。</strong> 実機テスト： <strong>Zoom MS-50G</strong> 、Androidでは <strong>MS-70CDR</strong>。その他の機種でもすべて同じように動作し、 <em>「テスト中の機種」</em> の表示と <strong>「ログを送信…」</strong> ボタンが出ます。お持ちですか？ <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"><strong>テスターになる：5分で完全版を無料に</strong></a>.</p>
+<p class="note">パソコン版では0.9.39から、上部の <strong>「⟳ アップデート」</strong> ボタンが新バージョンを知らせ、ダウンロードしてくれます。</p>
 <h2 id="install">1分でインストール</h2>
 <div class="tw"><table><tr><td><strong>Windows 10/11</strong></td><td><code>…-windows-x64-setup.exe</code> またはポータブル版 <code>.zip</code>。SmartScreen： <em>詳細情報 → 実行</em>.</td></tr><tr><td><strong>macOS</strong></td><td><code>…-macos-arm64.dmg</code> （M1〜M4）または <code>…-macos-x64.dmg</code> （Intel）。初回： <em>システム設定 → プライバシーとセキュリティ → このまま開く</em>.</td></tr><tr><td><strong>Linux</strong></td><td><code>…-linux-x64.deb</code> (<code>sudo apt install ./PedalChat-….deb</code>）または <code>.tar.gz</code>.</td></tr><tr><td><strong>そのあと</strong></td><td>ペダルをUSBケーブルでつなぐだけ。先にGuitar Labを閉じてください：ペダルは一度に1つのプログラムとしか通信しません。</td></tr></table></div>
 <h2>無料版と完全版</h2>
@@ -436,14 +433,14 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <p class="lead">AIが自分で判断します： <strong>オフラインAI</strong> をスマホ上で簡単な操作に使い（60種類以上のコマンド、インターネット不要、リクエスト消費なし）、 <strong>オンラインAI</strong> をより複雑なものに使います — 7日間の試用と完全版に含まれます。自分の言語で書いてください：アプリの言語で答えます。</p>
 <p class="langs">🇮🇹 Italiano · 🇬🇧 English · 🇪🇸 Español · 🇫🇷 Français · 🇩🇪 Deutsch · 🇵🇹 Português · 🇸🇪 Svenska · 🇩🇰 Dansk · 🇸🇮 Slovenščina · 🇭🇷 Hrvatski · 🇵🇱 Polski · 🇳🇱 Nederlands · 🇯🇵 日本語</p>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>音色とゲイン。</strong> 温かく、明るく、低音や中音を増やす/減らす、歪ませる、クリーンに、大きく</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>テンポに合わせたディレイ。</strong> <span class=say>120 bpmで付点8分のディレイ</span>、ミリ秒指定、反復を増やす、スラップバック</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>リバーブ、モジュレーション、ダイナミクス。</strong> 余韻を長く、コーラスを速く、コンプを強く、ノイズを減らす、ワウを強く</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>エフェクトを名前で。</strong> オン/オフ、 <span class=say>フェイザーを追加</span>, <span class=say>コーラスをフランジャーに替えて</span>、工場出荷時の設定</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>ツマミを名前で。</strong> <span class=say>ディレイのミックスを30%に</span> <span class=say>Timeを450 msに</span> <span class=say>ゲインを最大に</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19のスタイル。</strong> メタル、ロック、ブルース、ジャズ、ファンク、カントリー、パンク、ポップ、レゲエ、ダブ、ドゥーム、ポストロック、アンビエント、80年代、サーフ、グランジ、リード、リズム、アコースティック</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>会話。</strong> <span class=say>もう一回</span> <span class=say>やりすぎ</span> <span class=say>少し…</span> <span class=say>かなり…</span>、1文に複数のコマンド</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>曲から音づくり。</strong> オフラインAIでも：測定した音がスマホ上で設定になります</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>音色とゲイン</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>テンポに合わせたディレイ</strong><span class="ex"><span class=say>120 bpmで付点8分のディレイ</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>リバーブ、モジュレーション、ダイナミクス</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>エフェクトを名前で</strong><span class="ex"><span class=say>フェイザーを追加</span> <span class=say>コーラスをフランジャーに替えて</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>ツマミを名前で</strong><span class="ex"><span class=say>ディレイのミックスを30%に</span> <span class=say>Timeを450 msに</span> <span class=say>ゲインを最大に</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19のスタイル</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>会話</strong><span class="ex"><span class=say>もう一回</span> <span class=say>やりすぎ</span> <span class=say>少し…</span> <span class=say>かなり…</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>曲から音づくり</strong></p></div>
 </div>
 <h3>複雑なものも含めた例</h3>
 <div class="tw"><table>
@@ -474,6 +471,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <ol><li>PedalChatでページ <em>サポート ♥</em> を開き、デバイスコードをコピー（<code>PP-ABCD-EFGH</code>).</li><li><strong>カード、Google Pay、Apple Pay</strong>: <a href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">Stripeで4.99ユーロを支払う</a>、デバイスコードを貼り付け： <strong>支払い直後に解放コードが表示されます</strong>.</li><li><strong>PayPal</strong>：下にデバイスコードを入力して4.99ユーロを支払う： <strong>支払い直後に解放コードが表示されます</strong> メールでも届きます。（またはPedalChat内のPayPalボタンを使用。）</li></ol>
 <div class="btns"><a class="btn" href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">カードで4.99ユーロを支払う</a> <input id="ppdev" placeholder="device code PP-ABCD-EFGH" size="18" style="font:inherit;padding:8px 10px;border-radius:8px;border:1px solid #888"> <a class="btn p" href="#" onclick="var d=document.getElementById('ppdev').value.replace(/[^A-Za-z0-9]/g,'');if(!(d.length==8||(d.length==10&&/^PP/i.test(d)))){alert('First type the device code (PP-ABCD-EFGH) shown on PedalChat's Support page.');return false}location.href='https://patchpilot-sblocco.autofonic-mixer.workers.dev/paypal?p=completa&amp;d='+encodeURIComponent(d);return false">PayPalで4.99ユーロを支払う</a></div>
 <small>パソコン1台につきコード1つ（Windows、macOS、Linux：デバイスコードは 設定 › 完全版 にあります）。Androidでは完全版はアプリ内でGoogle Playから購入します。</small>
+</div>
+<div class="note" style="border-left-color:var(--green)"><strong>🙏 協力してくれた皆さんに感謝</strong>
+<p>感謝： <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>）。ミュージシャンとしての経験とペダルを提供し、PedalChatの設計とテストに協力してくれました。</p>
+<p>また感謝： <strong>Stefano Napo D'Orazi</strong>。Zoom G6でPedalChatをPCとAndroid、BTA-1アダプターによるBluetoothでもテストし、動作に必要なログを送ってくれました。</p>
+<p>感謝： <strong>TJ Mac</strong>。Facebookグループ最初のテスター：Zoom G3XとNAMプロファイル入りMS-50Gのログで、G3/G3Xのパッチとカスタムエフェクトの読み取りが可能になりました。</p>
+<p>感謝： <strong>Ermanno</strong>。改造ファームウェアのMS-70CDRでPedalChatをテストし、そのレポートで改造ペダルでのセルフテストがより安全になりました。</p>
 </div>
 <h2 id="faq">よくある質問</h2>
 <details open><summary>ギターペダル用のAI、ペダルと話せるチャットはありますか？</summary><p>はい：PedalChatはマルチエフェクターのためのAIです。ペダルをUSBでAndroidスマホかパソコンにつなぎ、欲しい音をチャットに書くと（「もっと歪ませて」「80年代のディレイ」）、AIがペダルのエフェクトとツマミを設定します。Zoom 30機種、Boss Katana、GT-100、GT-1000、Valeton GP-200、NUX、すべてのMIDIペダルに対応。旧名PatchPilot。</p></details>

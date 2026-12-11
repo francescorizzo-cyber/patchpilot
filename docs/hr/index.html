@@ -266,6 +266,7 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 .safe div{background:linear-gradient(var(--panel2),var(--panel2)) padding-box,linear-gradient(140deg,#45b86e66,#2fd3c033 60%,transparent) border-box;border:1px solid transparent;border-radius:14px;padding:12px 14px}
 .video{position:relative;aspect-ratio:16/9;max-width:900px;margin:12px auto 18px;border-radius:16px;overflow:hidden;background:#000;box-shadow:var(--shadow),0 30px 80px -30px #2fd3c055}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:6px 0 10px}.tile{background:var(--cardbg) padding-box,linear-gradient(150deg,#ffb54766,#ffffff0a 45%,#2fd3c055) border-box;border:1px solid transparent;border-radius:20px;padding:20px 18px;text-align:center;box-shadow:0 10px 28px #0003;transition:transform .18s,box-shadow .18s}.tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0005,0 0 0 1px #ffb54755}.tile .ti{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border-radius:18px;font-size:28px;background:radial-gradient(circle at 30% 25%,#ffd79a55,transparent 60%),linear-gradient(140deg,#ffb5473d,#ff7a3d26);border:1px solid #ffb54766}.tile b{display:block;font-size:19px;line-height:1.25;margin-bottom:4px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.tile span:last-child{color:var(--muted);font-size:15px}.grid:has(.card.f){grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card.f{align-items:center;padding:14px 16px}.card.f .ico{width:40px;height:40px;font-size:20px}.card.f strong{font-size:17px}.safe strong{font-size:17px}.card .ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -281,73 +282,66 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <a class="btn p" href="#full">Puna verzija · 4,99 €</a>
 <a class="btn o" href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english">Vodič za test u 5 minuta</a>
 </div>
-<p class="note">Na računalu od verzije 0.9.39 gumb <strong>„⟳ Ažuriranja”</strong> gore javlja kad izađe nova verzija i preuzima je za tebe.</p>
 <img class="shot" src="../img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg" width="1100" height="800" alt="PedalChat: the pedal-shaped main screen for MS-50G+, G2 FOUR and G11" fetchpriority="high">
 <div class="stats"><div><b>37</b><span>pedala: 30 Zoom + 7 Boss, Valeton, NUX, Line 6</span></div><div><b>+</b><span>svaki MIDI pedal za setlistu</span></div><div><b>€4.99</b><span>jednokratno</span></div></div>
 </div></div>
 <main>
-<div class="note" style="border-left-color:var(--green)"><strong>🙏 Hvala onima koji nam pomažu</strong>
-<p>Hvala <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>), koji je dao svoje glazbeničko iskustvo i svoje pedale za osmišljavanje i testiranje PedalChata.</p>
-<p>Hvala i <strong>Stefano Napo D'Orazi</strong>, koji je testirao PedalChat sa svojim Zoom G6 na PC-u i Androidu, i preko Bluetootha s adapterom BTA-1, te poslao zapise zbog kojih je proradio.</p>
-<p>Hvala <strong>TJ Mac</strong>, prvom testeru iz Facebook grupa: njegovi zapisi sa Zoom G3X i MS-50G s NAM profilima omogućili su čitanje G3/G3X patcheva i vlastitih efekata.</p>
-<p>Hvala <strong>Ermanno</strong>, koji je testirao PedalChat na MS-70CDR s izmijenjenim firmwareom: njegova izvješća učinila su samotest sigurnijim na izmijenjenim pedalima.</p>
-</div>
-<p class="note">📦 <strong>Današnje preuzimanje je 0.9.39</strong> za Windows i Linux, Android na <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 i Axe-Fx III, MIDI kontroleri prepoznati automatski, vlastiti NAM efekti). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, stiže verzija potpisana od Applea.</p>
-<p class="note" style="border-left-color:var(--green)">🧪 <strong>Beta.</strong> Testirano na stvarnom <strong>Zoom MS-50G</strong> i, na Androidu, <strong>MS-70CDR</strong>; na ostalim modelima sve radi jednako, uz obavijest <em>„Model u testiranju”</em> i gumb <strong>„Pošalji zapis…”</strong> . Imaš ga? <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"><strong>Postani tester: 5 minuta, puna verzija besplatno</strong></a>.</p>
+<h2 id="in-breve">Što radi za tebe</h2>
+<div class="hl"><div class="tile"><span class="ti" aria-hidden="true">💬</span><b>Razgovaraj sa svojom pedalom</b><span>Napiši zvuk: sama se podesi</span></div><div class="tile"><span class="ti" aria-hidden="true">🎛️</span><b>Gumbi koje ti okrećeš</b><span>Bez izbornika, bez priručnika</span></div><div class="tile"><span class="ti" aria-hidden="true">🎵</span><b>Zvuk iz pjesme</b><span>Dovoljno je 20–30 sekundi</span></div><div class="tile"><span class="ti" aria-hidden="true">🎤</span><b>Setlista i scenski način</b><span>Pravi patch za svaku pjesmu</span></div><div class="tile"><span class="ti" aria-hidden="true">🛡️</span><b>Tvoji zvukovi su sigurni</b><span>Prvo sigurnosna kopija, nikad prepisano</span></div><div class="tile"><span class="ti" aria-hidden="true">📴</span><b>Radi i bez interneta</b><span>Jednostavne naredbe bez interneta</span></div><div class="tile"><span class="ti" aria-hidden="true">🎸</span><b>37 pedala + MIDI</b><span>Zoom, Boss, Valeton, NUX, Line 6</span></div><div class="tile"><span class="ti" aria-hidden="true">💻</span><b>Mobitel i računalo</b><span>Android, Windows, Mac, Linux</span></div></div>
 <h2 id="how">Kako radi: tri koraka</h2>
 <p class="lead">Ne moraš znati što je kompresor, koji gumb što radi ni kako izgledaju izbornici tvog modela.</p>
 <div class="steps">
-<div class="step"><span class="n">1</span><h3>🔌 Spoji</h3><p>PedalChat <strong>prepoznaje pedal</strong> i spaja se čim utakneš kabel. Čita <strong>sve tvoje patcheve</strong> i sprema <strong>sigurnosnu kopiju s datumom</strong> prije nego što išta dotakne. Bez biranja portova, bez kvačica. <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">2</span><h3>💬 Zatraži zvuk</h3><p>Dodirni <strong>Zatraži zvuk</strong> i napiši ga na svoj način: <span class=say>topli blues crunch</span> <span class=say>čisti zvuk iz 80-ih s chorusom</span>. AI ga gradi sa stvarnim efektima tvog pedala i <strong>PedalChat ga stavlja u pedal</strong> — efekti, uklj./isklj., gumbi. Ili učitaj <strong>20–30 sekundi pjesme</strong>. <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">3</span><h3>🎯 Doteraj razgovorom</h3><p><span class=say>previše mutno</span> <span class=say>kao prije, manje distorzirano</span> <span class=say>napravi ti</span>. <strong>AI</strong> mijenja samo ono što treba i objasni to u jednom retku. Svaki korak je <strong>varijanta</strong>: jedan klik i vraćaš se. <span class="new">0.9.1</span></p></div>
+<div class="step"><span class="n">1</span><h3>🔌 Spoji</h3><p>Sam prepozna pedalu i spoji se. Prvo napravi kopiju.</p></div>
+<div class="step"><span class="n">2</span><h3>💬 Zatraži zvuk</h3><p>Napiši na svoj način: <span class=say>topli blues crunch</span> AI ga postavi na pedalu.</p></div>
+<div class="step"><span class="n">3</span><h3>🎯 Doteraj razgovorom</h3><p><span class=say>previše mutno</span> Mijenja samo ono što treba. Jedan klik vraća natrag.</p></div>
 </div>
 <p>Onda sviraš: <strong>setlista, scenski način i pjesme koje prate tempo</strong> govore ti koji zvuk dolazi sljedeći.</p>
 <h3>🛡️ Tvoji spremljeni zvukovi nikad se ne prepisuju</h3>
-<div class="safe"><div><strong>🎚️ Samo trenutni patch</strong><br><small>PedalChat mijenja zvuk kao kad okrećeš gumbe na pedalu. Nikad ne sprema preko tvojih patcheva: sviđa ti se? spremi; ne? promijeni patch i sve je kao prije.</small></div><div><strong>💾 Prvo kopija</strong><br><small>Na pedalima koji to dopuštaju, svi tvoji patchevi spremaju se u datoteku s datumom i vremenom prije prve promjene — nikad prepisanu.</small></div><div><strong>⛔ Zauvijek blokirano</strong><br><small>Tvornički reset i brisanje datoteka na pedalu blokirani su u kodu. Spremanje u memoriju i slanje cijelih patcheva ostaju isključeni dok model nije testiran.</small></div></div>
+<div class="safe"><div><strong>🎚️ Samo trenutni patch</strong></div><div><strong>💾 Prvo kopija</strong></div><div><strong>⛔ Zauvijek blokirano</strong></div></div>
 <h2 id="features">Sve što radi</h2>
 <h3>Zvuk, bez priručnika</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Zatraži zvuk.</strong> Opiši ga i PedalChat ga gradi u pedalu. Na staroj MultiStomp obitelji može čak dodati efekte kojih patch nema. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>Razgovaraj s pedalom.</strong> Nastavi pričati: mijenja 1–3 stvari odjednom, kaže što je dirao i svaki korak se može poništiti. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>Objasni ovaj patch.</strong> Offline i besplatno: što radi svaki efekt i što rade njegovi glavni gumbi. <span class="new">novo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>Preslagivanje patcheva.</strong> Drži patch i odaberi njegovo novo mjesto: dva patcha zamijene se u pedalu, uz kopiju i provjeru (stari MultiStomp). <span class="new">novo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Ista glasnoća za sve patcheve.</strong> Mobitel sluša svaki patch i kaže koliko promijeniti njegov PATCH LEVEL. <span class="new">novo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>Knjižnica sa sviđanjima.</strong> Označi da ti se sviđaju patchevi zajednice i poredaj ih po najomiljenijima. <span class="new">novo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Zvuk iz pjesme.</strong> 20–30 s iz datoteke ili mikrofona: distorzija, boja, ponavljanja delaya, rep reverba i modulacija mjere se na tvom računalu — zvuk ga nikad ne napušta. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>Učitelj.</strong> <em>Objasni ovaj patch</em>: što radi svaki efekt i gumb, kako rade zajedno i mali eksperiment za isprobati. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Gumbi koje ti okrećeš.</strong> Pomakni gumb u uređivaču i pomakne se na pedalu. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>Varijante.</strong> <em>čista strofa</em>, <em>solo s više gaina</em>: više verzija istog patcha, spremljenih na tvom računalu. <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Zatraži zvuk</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>Razgovaraj s pedalom</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>Objasni ovaj patch</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>Preslagivanje patcheva</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Ista glasnoća za sve patcheve</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>Knjižnica sa sviđanjima</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Zvuk iz pjesme</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>Učitelj</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Gumbi koje ti okrećeš</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>Varijante</strong></p></div>
 </div>
 <h3>Pogledaj u svoj pedal</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Spaja se sam.</strong> Utakni i spojen je; izvuci i otpušta se. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>Svaki patch s imenom.</strong> Cijeli popis na prvi pogled, trenutni istaknut.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>Prava imena.</strong> Efekti i gumbi s pravim imenima i granicama, u prikazu gumba ili fadera.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>Štimer s kazaljkom.</strong> Velik na zaslonu, čitljiv s drugog kraja prostorije.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>Tvoj pedal na zaslonu.</strong> Početna stranica crta tvoj model, sa zaslonom, gumbima i nožnim prekidačima.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13 jezika.</strong> English, Italiano, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語. <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Spaja se sam</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>Svaki patch s imenom</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>Prava imena</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>Štimer s kazaljkom</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>Tvoj pedal na zaslonu</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13 jezika</strong></p></div>
 </div>
 <h3>Tvoji zvukovi, na sigurnom</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>Automatska kopija.</strong> Svaki patch u datoteci s datumom, može se otvoriti i bez pedala.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>Kartice zvuka.</strong> Čitljiva kartica za svaki patch, za ispis ili dijeljenje.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>Traži po efektu.</strong> „Gdje sam koristio taj delay?”</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>Usporedi.</strong> Dva patcha jedan uz drugi, samo razlike.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>Automatska kopija</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>Kartice zvuka</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>Traži po efektu</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>Usporedi</strong></p></div>
 </div>
 <h3>Na pozornici</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>Setlista.</strong> Patch za svaku pjesmu, po jedan za pedal ako koristiš više njih; kapodaster i bilješke.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>Traka pjesama.</strong> Kotačić miša, strelice, razmaknica ili USB/Bluetooth pedal za listanje; traženje po imenu.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Scenski način.</strong> Tamni zaslon, velika slova: što svirati sad i što dolazi poslije.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>Pjesme koje prate tempo.</strong> Dijelovi s taktovima, odbrojavanje i upozorenje „SPREMAN” prije svake promjene; vremena delaya u tempu.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Postupni prijelazi.</strong> Zvuk se mijenja malo-pomalo, kao virtualni pedal za ekspresiju.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>Setlista</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>Traka pjesama</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Scenski način</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>Pjesme koje prate tempo</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Postupni prijelazi</strong></p></div>
 </div>
 <h3>Glasnoća i zajednica</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Svi patchevi jednako glasni.</strong> Odsviraj isti riff sa svakim patchem: PedalChat mjeri glasnoću kako je čuje uho (LUFS) i kaže koju razinu postaviti.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>Mjerač razine i MIDI faderi.</strong> Vidi razinu signala; šalji glasnoću i ekspresiju MIDI pedalu.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>Knjižnica patcheva.</strong> Patchevi koje dijele korisnici, besplatni (CC0), po pjesmi, izvođaču, žanru i pedalu. Podijeli svoje jednim klikom.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>Stranica Tester.</strong> Nema tvog pedala? Vođeno snimanje koje samo sluša pomaže nam da ga dodamo.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Svi patchevi jednako glasni</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>Mjerač razine i MIDI faderi</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>Knjižnica patcheva</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>Stranica Tester</strong></p></div>
 </div>
 <h2 id="pedals">Podržani pedali: 37 + svaki MIDI pedal</h2>
 <p>Svaki pedal ima svoju stranicu: <a href="https://francescorizzo-cyber.github.io/patchpilot/pedals/">vidi što PedalChat radi s tvojim</a>.</p>
@@ -387,12 +381,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <h3>Novo u 0.9.2: razgovaraj sa svojim pedalom — isto na svakom pedalu koji se spoji <span class="new">0.9.2</span></h3>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ArSkYng9zXE" title="PedalChat" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Tvoj pedal odgovara.</strong> Govori u prvom licu i kaže ti što je promijenio, i na vlastitom zaslonu.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>Provjereno na pedalu.</strong> Nakon svake promjene aplikacija ponovno čita pedal: „✓ provjereno na pedalu”, ili jasno kaže što se nije promijenilo.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Samo stvarni efekti.</strong> Predlaže samo efekte koje tvoj model i firmware stvarno imaju, provjerene na stvarnim pedalima.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>＋ FX na zaslonu.</strong> Zaslon postaje pedal: dodirni ＋ FX za dodavanje efekta.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>Krivi odgovor?</strong> Dodirni 👎: taj razgovor stiže razvijatelju i pomaže ispraviti AI.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>Brze naredbe za tvoj pedal.</strong> Nema „Distortion” na pedalu bez distorzije; zajedničke rečenice čine offline AI pametnijim za sve s tvojim modelom.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Tvoj pedal odgovara</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>Provjereno na pedalu</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Samo stvarni efekti</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>＋ FX na zaslonu</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>Krivi odgovor?</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>Brze naredbe za tvoj pedal</strong></p></div>
 </div>
 <div class="gal">
 <figure><img src="../img/android-092-chat-en.jpg" width="540" height="960" loading="lazy" alt="PedalChat Android: chat with your pedal"></figure>
@@ -402,15 +396,18 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 </div>
 
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>Jedan prst.</strong> Povuci po pedalu: lijevo/desno mijenja model, gore/dolje mijenja pjesmu.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Samo ga utakni.</strong> Tvoj pedal prepoznaje se čim spojiš kabel: bez gumba, bez MIDI postavki.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Razgovaraj s pedalom.</strong> Napiši „više distorzije” ili „delay iz 80-ih”: AI okreće gumbe, uključuje efekte i dodaje one koji nedostaju, pa kaže što je napravio. Svaki korak se može poništiti. Koristi <a href="#senza-ai">offline AI za jednostavno, online za složeno, na 13 jezika</a>. Ono što radi na mobitelu je <strong>besplatno i neograničeno</strong>, i uči rečenice riješene online.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Zvuk iz pjesme.</strong> Odsviraj 20–30 sekundi: mobitel mjeri distorziju, delay, reverb i modulaciju, AI gradi patch. Zvuk nikad ne napušta mobitel.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>Štimer, uređivač, kopija.</strong> Čitanje patcheva s imenima efekata i parametara, varijante spremljene na mobitelu, patch objašnjen za početnike.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Setlista i scenski način.</strong> Dijelovi po tempu, upozorenje „SPREMAN”, Bluetooth pedali za listanje.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>Iste cijene kao na računalu.</strong> Puna verzija 4,99 € jednokratno, AI uključen 12 mjeseci; kupuje se u aplikaciji preko Google Playa, kao i 100 dodatnih upita.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>Jedan prst</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Samo ga utakni</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Razgovaraj s pedalom</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Zvuk iz pjesme</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>Štimer, uređivač, kopija</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Setlista i scenski način</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>Iste cijene kao na računalu</strong></p></div>
 </div>
 <figure style="max-width:520px;margin:16px auto 0"><img src="../img/patchpilot-app-android-pedali-zoom.jpg" width="900" height="1149" loading="lazy" alt="PedalChat for Android: drawings of the Zoom MS-50G+, G1X FOUR, G2 FOUR, G6, G11 and B6 pedals"><figcaption>Pedali kako ih crta Android aplikacija</figcaption></figure>
+<p class="note">📦 <strong>Današnje preuzimanje je 0.9.39</strong> za Windows i Linux, Android na <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 i Axe-Fx III, MIDI kontroleri prepoznati automatski, vlastiti NAM efekti). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, stiže verzija potpisana od Applea.</p>
+<p class="note" style="border-left-color:var(--green)">🧪 <strong>Beta.</strong> Testirano na stvarnom <strong>Zoom MS-50G</strong> i, na Androidu, <strong>MS-70CDR</strong>; na ostalim modelima sve radi jednako, uz obavijest <em>„Model u testiranju”</em> i gumb <strong>„Pošalji zapis…”</strong> . Imaš ga? <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"><strong>Postani tester: 5 minuta, puna verzija besplatno</strong></a>.</p>
+<p class="note">Na računalu od verzije 0.9.39 gumb <strong>„⟳ Ažuriranja”</strong> gore javlja kad izađe nova verzija i preuzima je za tebe.</p>
 <h2 id="install">Instalacija za minutu</h2>
 <div class="tw"><table><tr><td><strong>Windows 10/11</strong></td><td><code>…-windows-x64-setup.exe</code> ili prijenosni <code>.zip</code>. SmartScreen: <em>Više informacija → Ipak pokreni</em>.</td></tr><tr><td><strong>macOS</strong></td><td><code>…-macos-arm64.dmg</code> (M1–M4) ili <code>…-macos-x64.dmg</code> (Intel). Prvi put: <em>Postavke sustava → Privatnost i sigurnost → Ipak otvori</em>.</td></tr><tr><td><strong>Linux</strong></td><td><code>…-linux-x64.deb</code> (<code>sudo apt install ./PedalChat-….deb</code>) ili <code>.tar.gz</code>.</td></tr><tr><td><strong>Zatim</strong></td><td>Spoji pedal njegovim USB kabelom. To je sve. Prvo zatvori Guitar Lab: pedal razgovara s jednim programom odjednom.</td></tr></table></div>
 <h2>Besplatna i puna verzija</h2>
@@ -436,14 +433,14 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <p class="lead">AI sam odlučuje: koristi <strong>offline AI</strong> na mobitelu za jednostavnije radnje (više od 60 vrsta naredbi, bez interneta, bez trošenja upita) i <strong>online AI</strong> za složenije — uključen u probu od 7 dana i u punu verziju. Piši na svom jeziku: odgovara na jeziku aplikacije.</p>
 <p class="langs">🇮🇹 Italiano · 🇬🇧 English · 🇪🇸 Español · 🇫🇷 Français · 🇩🇪 Deutsch · 🇵🇹 Português · 🇸🇪 Svenska · 🇩🇰 Dansk · 🇸🇮 Slovenščina · 🇭🇷 Hrvatski · 🇵🇱 Polski · 🇳🇱 Nederlands · 🇯🇵 日本語</p>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>Boja i gain.</strong> Toplije, svjetlije, više/manje basa ili sredine, više distorzije, čišće, glasnije</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>Delay u tempu.</strong> <span class=say>delay na 120 bpm, osminke s točkom</span>, u ms, više ponavljanja, slapback</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Reverb, modulacija, dinamika.</strong> Duži rep, brži chorus, više kompresije, manje šuma, više wah</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>Efekti po imenu.</strong> Uključi/isključi, <span class=say>dodaj phaser</span>, <span class=say>zamijeni chorus flangerom</span>, tvorničke postavke</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Gumbi po imenu.</strong> <span class=say>mix delaya na 30 %</span> <span class=say>Time na 450 ms</span> <span class=say>gain na maksimum</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19 stilova.</strong> Metal, rock, blues, jazz, funky, country, punk, pop, reggae, dub, doom, post-rock, ambient, ’80s, surf, grunge, lead, rhythm, acoustic</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Razgovor.</strong> <span class=say>opet</span> <span class=say>previše</span> <span class=say>malo…</span> <span class=say>puno…</span>, više naredbi u jednoj rečenici</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Zvuk iz pjesme.</strong> I s offline AI: izmjereni zvuk postaje postavke na mobitelu</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>Boja i gain</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>Delay u tempu</strong><span class="ex"><span class=say>delay na 120 bpm, osminke s točkom</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Reverb, modulacija, dinamika</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>Efekti po imenu</strong><span class="ex"><span class=say>dodaj phaser</span> <span class=say>zamijeni chorus flangerom</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Gumbi po imenu</strong><span class="ex"><span class=say>mix delaya na 30 %</span> <span class=say>Time na 450 ms</span> <span class=say>gain na maksimum</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19 stilova</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Razgovor</strong><span class="ex"><span class=say>opet</span> <span class=say>previše</span> <span class=say>malo…</span> <span class=say>puno…</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Zvuk iz pjesme</strong></p></div>
 </div>
 <h3>Primjeri, i složeni</h3>
 <div class="tw"><table>
@@ -474,6 +471,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <ol><li>U PedalChatu otvori stranicu <em>Podrška ♥</em> i kopiraj kod uređaja (<code>PP-ABCD-EFGH</code>).</li><li><strong>Kartica, Google Pay ili Apple Pay</strong>: <a href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">plati 4,99 € preko Stripea</a>, zalijepi kod uređaja: <strong>kod za otključavanje pojavi se odmah nakon plaćanja</strong>.</li><li><strong>PayPal</strong>: upiši kod uređaja ispod i plati 4,99 €: <strong>kod za otključavanje pojavi se odmah nakon plaćanja</strong> i stiže i e-poštom. (Ili koristi PayPal gumb u PedalChatu.)</li></ol>
 <div class="btns"><a class="btn" href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">Plati 4,99 € karticom</a> <input id="ppdev" placeholder="device code PP-ABCD-EFGH" size="18" style="font:inherit;padding:8px 10px;border-radius:8px;border:1px solid #888"> <a class="btn p" href="#" onclick="var d=document.getElementById('ppdev').value.replace(/[^A-Za-z0-9]/g,'');if(!(d.length==8||(d.length==10&&/^PP/i.test(d)))){alert('First type the device code (PP-ABCD-EFGH) shown on PedalChat's Support page.');return false}location.href='https://patchpilot-sblocco.autofonic-mixer.workers.dev/paypal?p=completa&amp;d='+encodeURIComponent(d);return false">Plati 4,99 € PayPalom</a></div>
 <small>Jedan kod po računalu (Windows, macOS, Linux: kod uređaja je u Postavke › Puna verzija). Na Androidu se puna verzija kupuje u aplikaciji, preko Google Playa.</small>
+</div>
+<div class="note" style="border-left-color:var(--green)"><strong>🙏 Hvala onima koji nam pomažu</strong>
+<p>Hvala <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>), koji je dao svoje glazbeničko iskustvo i svoje pedale za osmišljavanje i testiranje PedalChata.</p>
+<p>Hvala i <strong>Stefano Napo D'Orazi</strong>, koji je testirao PedalChat sa svojim Zoom G6 na PC-u i Androidu, i preko Bluetootha s adapterom BTA-1, te poslao zapise zbog kojih je proradio.</p>
+<p>Hvala <strong>TJ Mac</strong>, prvom testeru iz Facebook grupa: njegovi zapisi sa Zoom G3X i MS-50G s NAM profilima omogućili su čitanje G3/G3X patcheva i vlastitih efekata.</p>
+<p>Hvala <strong>Ermanno</strong>, koji je testirao PedalChat na MS-70CDR s izmijenjenim firmwareom: njegova izvješća učinila su samotest sigurnijim na izmijenjenim pedalima.</p>
 </div>
 <h2 id="faq">Česta pitanja</h2>
 <details open><summary>Postoji li AI za gitarske pedale, chat za razgovor s pedalom?</summary><p>Da: PedalChat je AI za multiefekt pedale. Spoji pedal USB-om na Android mobitel ili računalo, napiši u chat zvuk koji želiš („više distorzije”, „delay iz 80-ih”) i AI podesi efekte i gumbe na pedalu. Radi s 30 Zoom pedala, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX i svakim MIDI pedalom. Prije PatchPilot.</p></details>

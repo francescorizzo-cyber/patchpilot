@@ -266,6 +266,7 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 .safe div{background:linear-gradient(var(--panel2),var(--panel2)) padding-box,linear-gradient(140deg,#45b86e66,#2fd3c033 60%,transparent) border-box;border:1px solid transparent;border-radius:14px;padding:12px 14px}
 .video{position:relative;aspect-ratio:16/9;max-width:900px;margin:12px auto 18px;border-radius:16px;overflow:hidden;background:#000;box-shadow:var(--shadow),0 30px 80px -30px #2fd3c055}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:6px 0 10px}.tile{background:var(--cardbg) padding-box,linear-gradient(150deg,#ffb54766,#ffffff0a 45%,#2fd3c055) border-box;border:1px solid transparent;border-radius:20px;padding:20px 18px;text-align:center;box-shadow:0 10px 28px #0003;transition:transform .18s,box-shadow .18s}.tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0005,0 0 0 1px #ffb54755}.tile .ti{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border-radius:18px;font-size:28px;background:radial-gradient(circle at 30% 25%,#ffd79a55,transparent 60%),linear-gradient(140deg,#ffb5473d,#ff7a3d26);border:1px solid #ffb54766}.tile b{display:block;font-size:19px;line-height:1.25;margin-bottom:4px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.tile span:last-child{color:var(--muted);font-size:15px}.grid:has(.card.f){grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card.f{align-items:center;padding:14px 16px}.card.f .ico{width:40px;height:40px;font-size:20px}.card.f strong{font-size:17px}.safe strong{font-size:17px}.card .ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -281,73 +282,66 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <a class="btn p" href="#full">Fullversion · 4,99 €</a>
 <a class="btn o" href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english">Testguide på 5 minuter</a>
 </div>
-<p class="note">På datorn säger knappen <strong>”⟳ Uppdateringar”</strong> högst upp sedan 0.9.39 till när en ny version kommer och laddar ner den åt dig.</p>
 <img class="shot" src="../img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg" width="1100" height="800" alt="PedalChat: the pedal-shaped main screen for MS-50G+, G2 FOUR and G11" fetchpriority="high">
 <div class="stats"><div><b>37</b><span>pedaler: 30 Zoom + 7 Boss, Valeton, NUX, Line 6</span></div><div><b>+</b><span>alla MIDI-pedaler för setlistan</span></div><div><b>€4.99</b><span>engångsbetalning</span></div></div>
 </div></div>
 <main>
-<div class="note" style="border-left-color:var(--green)"><strong>🙏 Tack till dem som hjälper oss</strong>
-<p>Tack till <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>), som bidrog med sin erfarenhet som musiker och sina pedaler för att utforma och testa PedalChat.</p>
-<p>Tack också till <strong>Stefano Napo D'Orazi</strong>, som testade PedalChat med sin Zoom G6 på PC och Android, även via Bluetooth med BTA-1-adaptern, och skickade loggarna som fick det att fungera.</p>
-<p>Tack till <strong>TJ Mac</strong>, den första testaren från Facebook-grupperna: hans loggar från en Zoom G3X och en MS-50G med NAM-profiler gjorde det möjligt att läsa G3/G3X-patchar och egna effekter.</p>
-<p>Tack till <strong>Ermanno</strong>, som testade PedalChat på en MS-70CDR med modifierad firmware: hans rapporter gjorde självtestet säkrare på modifierade pedaler.</p>
-</div>
-<p class="note">📦 <strong>Dagens nedladdning är 0.9.39</strong> för Windows och Linux, Android på <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 och Axe-Fx III, MIDI-kontroller upptäcks automatiskt, egna NAM-effekter). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, en version signerad av Apple är på väg.</p>
-<p class="note" style="border-left-color:var(--green)">🧪 <strong>Beta.</strong> Testad på en riktig <strong>Zoom MS-50G</strong> och, på Android, <strong>MS-70CDR</strong>; på de andra modellerna fungerar allt likadant, med ett meddelande <em>”Modell under test”</em> och en knapp <strong>”Skicka loggen…”</strong> . Har du en? <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"><strong>Bli testare: 5 minuter, fullversion gratis</strong></a>.</p>
+<h2 id="in-breve">Vad den gör för dig</h2>
+<div class="hl"><div class="tile"><span class="ti" aria-hidden="true">💬</span><b>Chatta med din pedal</b><span>Skriv ljudet: den ställer in sig själv</span></div><div class="tile"><span class="ti" aria-hidden="true">🎛️</span><b>Rattar som du vrider</b><span>Inga menyer, ingen manual</span></div><div class="tile"><span class="ti" aria-hidden="true">🎵</span><b>Ljudet från en låt</b><span>20–30 sekunder räcker</span></div><div class="tile"><span class="ti" aria-hidden="true">🎤</span><b>Setlista och scenläge</b><span>Rätt patch för varje låt</span></div><div class="tile"><span class="ti" aria-hidden="true">🛡️</span><b>Dina ljud är säkra</b><span>Säkerhetskopia först, skrivs aldrig över</span></div><div class="tile"><span class="ti" aria-hidden="true">📴</span><b>Fungerar även offline</b><span>Enkla kommandon utan internet</span></div><div class="tile"><span class="ti" aria-hidden="true">🎸</span><b>37 pedaler + MIDI</b><span>Zoom, Boss, Valeton, NUX, Line 6</span></div><div class="tile"><span class="ti" aria-hidden="true">💻</span><b>Mobil och dator</b><span>Android, Windows, Mac, Linux</span></div></div>
 <h2 id="how">Så fungerar det: tre steg</h2>
 <p class="lead">Du behöver inte veta vad en kompressor är, vilken ratt som gör vad eller hur menyerna i din modell ser ut.</p>
 <div class="steps">
-<div class="step"><span class="n">1</span><h3>🔌 Anslut</h3><p>PedalChat <strong>känner igen pedalen</strong> och ansluter så fort du kopplar in kabeln. Den läser <strong>alla dina patchar</strong> och sparar en <strong>daterad säkerhetskopia</strong> innan den rör något. Inga portar att välja, inga rutor att kryssa i. <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">2</span><h3>💬 Be om ett ljud</h3><p>Tryck på <strong>Be om ett ljud</strong> och skriv det på ditt sätt: <span class=say>varm blues-crunch</span> <span class=say>80-tals-clean med chorus</span>. AI:n bygger det med din pedals riktiga effekter och <strong>PedalChat lägger in det i pedalen</strong> — effekter, av/på, rattar. Eller ladda <strong>20–30 sekunder av en låt</strong>. <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">3</span><h3>🎯 Finjustera genom att prata</h3><p><span class=say>för grumligt</span> <span class=say>som förut, mindre distat</span> <span class=say>gör det du</span>. <strong>AI:n</strong> ändrar bara det som behövs och förklarar det på en rad. Varje steg är en <strong>variant</strong>: ett klick tar dig tillbaka. <span class="new">0.9.1</span></p></div>
+<div class="step"><span class="n">1</span><h3>🔌 Anslut</h3><p>Känner igen pedalen och ansluter själv. Säkerhetskopia först.</p></div>
+<div class="step"><span class="n">2</span><h3>💬 Be om ett ljud</h3><p>Skriv det på ditt sätt: <span class=say>varm blues-crunch</span> AI:n ställer in det på pedalen.</p></div>
+<div class="step"><span class="n">3</span><h3>🎯 Finjustera genom att prata</h3><p><span class=say>för grumligt</span> Ändrar bara det som behövs. Ett klick tar dig tillbaka.</p></div>
 </div>
 <p>Sedan spelar du: <strong>setlista, scenläge och låtar som följer tempot</strong> berättar vilket ljud som kommer härnäst.</p>
 <h3>🛡️ Dina sparade ljud skrivs aldrig över</h3>
-<div class="safe"><div><strong>🎚️ Bara den aktiva patchen</strong><br><small>PedalChat ändrar ljudet som när du vrider på pedalens rattar. Den sparar aldrig över dina patchar: gillar du det? spara; inte? byt patch så är allt som förut.</small></div><div><strong>💾 Först säkerhetskopian</strong><br><small>På pedaler som tillåter det sparas alla dina patchar i en fil med datum och tid före första ändringen — aldrig överskriven.</small></div><div><strong>⛔ Spärrat för alltid</strong><br><small>Fabriksåterställning och radering av filer på pedalen är spärrade i koden. Att spara i minnet och skicka hela patchar är avstängt tills en modell är testad.</small></div></div>
+<div class="safe"><div><strong>🎚️ Bara den aktiva patchen</strong></div><div><strong>💾 Först säkerhetskopian</strong></div><div><strong>⛔ Spärrat för alltid</strong></div></div>
 <h2 id="features">Allt den gör</h2>
 <h3>Ljudet, utan manualen</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Be om ett ljud.</strong> Beskriv det och PedalChat bygger det i pedalen. På den gamla MultiStomp-familjen kan den till och med lägga till effekter som patchen saknar. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>Chatta med pedalen.</strong> Fortsätt prata: den ändrar 1–3 saker i taget, säger vad den rörde och varje steg kan ångras. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>Förklara den här patchen.</strong> Offline och gratis: vad varje effekt gör och vad dess viktigaste rattar gör. <span class="new">nytt</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>Ändra ordning på patchar.</strong> Håll in en patch och välj dess nya plats: de två patcharna byter plats i pedalen, med säkerhetskopia och kontroll (gamla MultiStomp). <span class="new">nytt</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Samma volym för alla patchar.</strong> Mobilen lyssnar på varje patch och säger hur mycket du ska ändra dess PATCH LEVEL. <span class="new">nytt</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>Bibliotek med gillningar.</strong> Gilla communityns patchar och sortera dem efter de mest gillade. <span class="new">nytt</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Ljud från en låt.</strong> 20–30 s från en fil eller mikrofonen: dist, klang, delayrepetitioner, reverbsvans och modulation mäts på din dator — ljudet lämnar den aldrig. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>Läraren.</strong> <em>Förklara den här patchen</em>: vad varje effekt och ratt gör, hur de fungerar tillsammans, och ett litet experiment att prova. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Rattar som du vrider.</strong> Flytta en ratt i editorn så rör den sig på pedalen. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>Varianter.</strong> <em>clean vers</em>, <em>solo med mer gain</em>: flera versioner av samma patch, sparade på din dator. <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Be om ett ljud</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>Chatta med pedalen</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>Förklara den här patchen</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>Ändra ordning på patchar</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Samma volym för alla patchar</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>Bibliotek med gillningar</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Ljud från en låt</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>Läraren</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Rattar som du vrider</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>Varianter</strong></p></div>
 </div>
 <h3>Se in i din pedal</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Ansluter själv.</strong> Koppla in så är den ansluten; koppla ur så släpper den. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>Varje patch med namn.</strong> Hela listan med en blick, den aktuella markerad.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>Riktiga namn.</strong> Effekter och rattar med riktiga namn och gränser, i ratt- eller faderläge.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>Nålstämapparat.</strong> Stor på skärmen, läsbar från andra sidan rummet.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>Din pedal på skärmen.</strong> Startsidan ritar din modell, med display, rattar och fotomkopplare.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13 språk.</strong> English, Italiano, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語. <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Ansluter själv</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>Varje patch med namn</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>Riktiga namn</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>Nålstämapparat</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>Din pedal på skärmen</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13 språk</strong></p></div>
 </div>
 <h3>Dina ljud, säkra</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>Automatisk säkerhetskopia.</strong> Varje patch i en daterad fil, som kan öppnas även utan pedalen.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>Ljudkort.</strong> Ett läsbart kort för varje patch, att skriva ut eller dela.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>Sök efter effekt.</strong> ”Var använde jag den där delayn?”</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>Jämför.</strong> Två patchar sida vid sida, bara skillnaderna.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>Automatisk säkerhetskopia</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>Ljudkort</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>Sök efter effekt</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>Jämför</strong></p></div>
 </div>
 <h3>På scenen</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>Setlista.</strong> En patch för varje låt, en per pedal om du använder flera; kapo och anteckningar.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>Låtfält.</strong> Mushjul, piltangenter, mellanslag eller en USB/Bluetooth-bläddringspedal; sök på namn.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Scenläge.</strong> Mörk skärm, stora bokstäver: vad du ska spela nu och vad som kommer sedan.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>Låtar som följer tempot.</strong> Delar med sina takter, nedräkning och en varning ”REDO” före varje byte; delaytider i tempo.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Mjuka övergångar.</strong> Ljudet ändras lite i taget, som en virtuell expressionpedal.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>Setlista</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>Låtfält</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Scenläge</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>Låtar som följer tempot</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Mjuka övergångar</strong></p></div>
 </div>
 <h3>Volym och community</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Alla patchar lika starka.</strong> Spela samma riff med varje patch: PedalChat mäter volymen som örat hör den (LUFS) och säger vilken nivå du ska ställa in.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>Nivåmätare och MIDI-fadrar.</strong> Se signalnivån; skicka volym och expression till en MIDI-pedal.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>Patchbibliotek.</strong> Patchar delade av användare, gratis (CC0), efter låt, artist, genre och pedal. Dela dina med ett klick.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>Testarsida.</strong> Saknas din pedal? En guidad inspelning som bara lyssnar hjälper oss att lägga till den.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Alla patchar lika starka</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>Nivåmätare och MIDI-fadrar</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>Patchbibliotek</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>Testarsida</strong></p></div>
 </div>
 <h2 id="pedals">Pedaler som stöds: 37 + alla MIDI-pedaler</h2>
 <p>Varje pedal har sin egen sida: <a href="https://francescorizzo-cyber.github.io/patchpilot/pedals/">se vad PedalChat gör med din</a>.</p>
@@ -387,12 +381,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <h3>Nytt i 0.9.2: chatta med din pedal — likadant på alla pedaler som ansluter <span class="new">0.9.2</span></h3>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ArSkYng9zXE" title="PedalChat" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Din pedal svarar.</strong> Den pratar i första person och berättar vad den ändrade, även på sin egen display.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>Kontrollerat på pedalen.</strong> Efter varje ändring läser appen av pedalen igen: ”✓ kontrollerat på pedalen”, eller så säger den tydligt vad som inte ändrades.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Bara riktiga effekter.</strong> Den föreslår bara effekter som din modell och firmware verkligen har, kontrollerade på riktiga pedaler.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>＋ FX på skärmen.</strong> Skärmen blir pedalen: tryck på ＋ FX för att lägga till en effekt.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>Fel svar?</strong> Tryck på 👎: den växlingen når utvecklaren och hjälper till att rätta AI:n.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>Snabbkommandon för din pedal.</strong> Ingen ”Distortion” på en pedal utan dist; delade fraser gör offline-AI:n smartare för alla med din modell.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Din pedal svarar</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>Kontrollerat på pedalen</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Bara riktiga effekter</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>＋ FX på skärmen</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>Fel svar?</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>Snabbkommandon för din pedal</strong></p></div>
 </div>
 <div class="gal">
 <figure><img src="../img/android-092-chat-en.jpg" width="540" height="960" loading="lazy" alt="PedalChat Android: chat with your pedal"></figure>
@@ -402,15 +396,18 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 </div>
 
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>Ett finger.</strong> Svep på pedalen: vänster/höger byter modell, upp/ner byter låt.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Bara koppla in.</strong> Din pedal känns igen så fort du ansluter kabeln: inga knappar, inga MIDI-inställningar.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Chatta med pedalen.</strong> Skriv ”mer dist” eller ”80-talsdelay”: AI:n vrider rattarna, slår på effekter och lägger till de som saknas, och berättar sedan vad den gjorde. Varje steg kan ångras. Den använder <a href="#senza-ai">offline-AI för enkla saker, online för komplexa, på 13 språk</a>. Det som körs i mobilen är <strong>gratis och obegränsat</strong>, och lär sig fraserna som lösts online.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Ljud från en låt.</strong> Spela 20–30 sekunder: mobilen mäter dist, delay, reverb och modulation, AI:n bygger patchen. Ljudet lämnar aldrig mobilen.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>Stämapparat, editor, säkerhetskopia.</strong> Läsning av patchar med effekt- och parameternamn, varianter sparade i mobilen, patchen förklarad för nybörjare.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Setlista och scenläge.</strong> Tempodelar, varningen ”REDO”, Bluetooth-bläddringspedaler.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>Samma priser som på datorn.</strong> Fullversion 4,99 € engångsbetalning, AI ingår i 12 månader; köps i appen via Google Play, liksom de 100 extra förfrågningarna.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>Ett finger</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Bara koppla in</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Chatta med pedalen</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Ljud från en låt</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>Stämapparat, editor, säkerhetskopia</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Setlista och scenläge</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>Samma priser som på datorn</strong></p></div>
 </div>
 <figure style="max-width:520px;margin:16px auto 0"><img src="../img/patchpilot-app-android-pedali-zoom.jpg" width="900" height="1149" loading="lazy" alt="PedalChat for Android: drawings of the Zoom MS-50G+, G1X FOUR, G2 FOUR, G6, G11 and B6 pedals"><figcaption>Pedalerna som Android-appen ritar dem</figcaption></figure>
+<p class="note">📦 <strong>Dagens nedladdning är 0.9.39</strong> för Windows och Linux, Android på <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 och Axe-Fx III, MIDI-kontroller upptäcks automatiskt, egna NAM-effekter). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, en version signerad av Apple är på väg.</p>
+<p class="note" style="border-left-color:var(--green)">🧪 <strong>Beta.</strong> Testad på en riktig <strong>Zoom MS-50G</strong> och, på Android, <strong>MS-70CDR</strong>; på de andra modellerna fungerar allt likadant, med ett meddelande <em>”Modell under test”</em> och en knapp <strong>”Skicka loggen…”</strong> . Har du en? <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#english"><strong>Bli testare: 5 minuter, fullversion gratis</strong></a>.</p>
+<p class="note">På datorn säger knappen <strong>”⟳ Uppdateringar”</strong> högst upp sedan 0.9.39 till när en ny version kommer och laddar ner den åt dig.</p>
 <h2 id="install">Installera på en minut</h2>
 <div class="tw"><table><tr><td><strong>Windows 10/11</strong></td><td><code>…-windows-x64-setup.exe</code> eller den portabla <code>.zip</code>. SmartScreen: <em>Mer information → Kör ändå</em>.</td></tr><tr><td><strong>macOS</strong></td><td><code>…-macos-arm64.dmg</code> (M1–M4) eller <code>…-macos-x64.dmg</code> (Intel). Första gången: <em>Systeminställningar → Integritet och säkerhet → Öppna ändå</em>.</td></tr><tr><td><strong>Linux</strong></td><td><code>…-linux-x64.deb</code> (<code>sudo apt install ./PedalChat-….deb</code>) eller <code>.tar.gz</code>.</td></tr><tr><td><strong>Sedan</strong></td><td>Anslut pedalen med dess USB-kabel. Det är allt. Stäng Guitar Lab först: pedalen pratar med ett program i taget.</td></tr></table></div>
 <h2>Gratis- och fullversion</h2>
@@ -436,14 +433,14 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <p class="lead">AI:n bestämmer själv: den använder <strong>offline-AI</strong> i mobilen för de enklare åtgärderna (över 60 sorters kommandon, utan internet, utan att förbruka förfrågningar) och <strong>online-AI</strong> för de mer komplexa — ingår i 7-dagars provperioden och i fullversionen. Skriv på ditt språk: den svarar på appens språk.</p>
 <p class="langs">🇮🇹 Italiano · 🇬🇧 English · 🇪🇸 Español · 🇫🇷 Français · 🇩🇪 Deutsch · 🇵🇹 Português · 🇸🇪 Svenska · 🇩🇰 Dansk · 🇸🇮 Slovenščina · 🇭🇷 Hrvatski · 🇵🇱 Polski · 🇳🇱 Nederlands · 🇯🇵 日本語</p>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>Klang och gain.</strong> Varmare, ljusare, mer/mindre bas eller mellanregister, mer dist, renare, högre</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>Delay i tempo.</strong> <span class=say>delay på 120 bpm, punkterade åttondelar</span>, i ms, fler repetitioner, slapback</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Reverb, modulation, dynamik.</strong> Längre svans, snabbare chorus, mer kompression, mindre brus, mer wah</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>Effekter med namn.</strong> Slå på/av, <span class=say>lägg till en phaser</span>, <span class=say>byt chorus mot en flanger</span>, fabriksinställningar</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Rattar med namn.</strong> <span class=say>delaymix på 30 %</span> <span class=say>Time på 450 ms</span> <span class=say>gain på max</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19 stilar.</strong> Metal, rock, blues, jazz, funky, country, punk, pop, reggae, dub, doom, post-rock, ambient, ’80s, surf, grunge, lead, rhythm, acoustic</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Samtal.</strong> <span class=say>igen</span> <span class=say>för mycket</span> <span class=say>lite…</span> <span class=say>mycket…</span>, flera kommandon i en mening</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Ljud från en låt.</strong> Även med offline-AI: det uppmätta ljudet blir inställningar i mobilen</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>Klang och gain</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>Delay i tempo</strong><span class="ex"><span class=say>delay på 120 bpm, punkterade åttondelar</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Reverb, modulation, dynamik</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>Effekter med namn</strong><span class="ex"><span class=say>lägg till en phaser</span> <span class=say>byt chorus mot en flanger</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Rattar med namn</strong><span class="ex"><span class=say>delaymix på 30 %</span> <span class=say>Time på 450 ms</span> <span class=say>gain på max</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19 stilar</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Samtal</strong><span class="ex"><span class=say>igen</span> <span class=say>för mycket</span> <span class=say>lite…</span> <span class=say>mycket…</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Ljud från en låt</strong></p></div>
 </div>
 <h3>Exempel, även komplexa</h3>
 <div class="tw"><table>
@@ -474,6 +471,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <ol><li>Öppna sidan <em>Stöd ♥</em> i PedalChat och kopiera din enhetskod (<code>PP-ABCD-EFGH</code>).</li><li><strong>Kort, Google Pay eller Apple Pay</strong>: <a href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">betala 4,99 € med Stripe</a>, klistra in enhetskoden: <strong>upplåsningskoden visas direkt efter betalningen</strong>.</li><li><strong>PayPal</strong>: skriv in enhetskoden nedan och betala 4,99 €: <strong>upplåsningskoden visas direkt efter betalningen</strong> och kommer även via e-post. (Eller använd PayPal-knappen i PedalChat.)</li></ol>
 <div class="btns"><a class="btn" href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">Betala 4,99 € med kort</a> <input id="ppdev" placeholder="device code PP-ABCD-EFGH" size="18" style="font:inherit;padding:8px 10px;border-radius:8px;border:1px solid #888"> <a class="btn p" href="#" onclick="var d=document.getElementById('ppdev').value.replace(/[^A-Za-z0-9]/g,'');if(!(d.length==8||(d.length==10&&/^PP/i.test(d)))){alert('First type the device code (PP-ABCD-EFGH) shown on PedalChat's Support page.');return false}location.href='https://patchpilot-sblocco.autofonic-mixer.workers.dev/paypal?p=completa&amp;d='+encodeURIComponent(d);return false">Betala 4,99 € med PayPal</a></div>
 <small>En kod per dator (Windows, macOS, Linux: enhetskoden finns i Inställningar › Fullversion). På Android köps fullversionen i appen, via Google Play.</small>
+</div>
+<div class="note" style="border-left-color:var(--green)"><strong>🙏 Tack till dem som hjälper oss</strong>
+<p>Tack till <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>), som bidrog med sin erfarenhet som musiker och sina pedaler för att utforma och testa PedalChat.</p>
+<p>Tack också till <strong>Stefano Napo D'Orazi</strong>, som testade PedalChat med sin Zoom G6 på PC och Android, även via Bluetooth med BTA-1-adaptern, och skickade loggarna som fick det att fungera.</p>
+<p>Tack till <strong>TJ Mac</strong>, den första testaren från Facebook-grupperna: hans loggar från en Zoom G3X och en MS-50G med NAM-profiler gjorde det möjligt att läsa G3/G3X-patchar och egna effekter.</p>
+<p>Tack till <strong>Ermanno</strong>, som testade PedalChat på en MS-70CDR med modifierad firmware: hans rapporter gjorde självtestet säkrare på modifierade pedaler.</p>
 </div>
 <h2 id="faq">Vanliga frågor</h2>
 <details open><summary>Finns det en AI för gitarrpedaler, en chatt för att prata med pedalen?</summary><p>Ja: PedalChat är AI för multieffektpedaler. Anslut pedalen via USB till en Android-mobil eller en dator, skriv ljudet du vill ha i chatten (”mer dist”, ”80-talsdelay”) och AI:n ställer in effekter och rattar på pedalen. Fungerar med 30 Zoom-pedaler, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX och alla MIDI-pedaler. Tidigare PatchPilot.</p></details>

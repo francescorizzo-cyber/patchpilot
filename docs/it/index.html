@@ -266,6 +266,7 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 .safe div{background:linear-gradient(var(--panel2),var(--panel2)) padding-box,linear-gradient(140deg,#45b86e66,#2fd3c033 60%,transparent) border-box;border:1px solid transparent;border-radius:14px;padding:12px 14px}
 .video{position:relative;aspect-ratio:16/9;max-width:900px;margin:12px auto 18px;border-radius:16px;overflow:hidden;background:#000;box-shadow:var(--shadow),0 30px 80px -30px #2fd3c055}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:6px 0 10px}.tile{background:var(--cardbg) padding-box,linear-gradient(150deg,#ffb54766,#ffffff0a 45%,#2fd3c055) border-box;border:1px solid transparent;border-radius:20px;padding:20px 18px;text-align:center;box-shadow:0 10px 28px #0003;transition:transform .18s,box-shadow .18s}.tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0005,0 0 0 1px #ffb54755}.tile .ti{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border-radius:18px;font-size:28px;background:radial-gradient(circle at 30% 25%,#ffd79a55,transparent 60%),linear-gradient(140deg,#ffb5473d,#ff7a3d26);border:1px solid #ffb54766}.tile b{display:block;font-size:19px;line-height:1.25;margin-bottom:4px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.tile span:last-child{color:var(--muted);font-size:15px}.grid:has(.card.f){grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card.f{align-items:center;padding:14px 16px}.card.f .ico{width:40px;height:40px;font-size:20px}.card.f strong{font-size:17px}.safe strong{font-size:17px}.card .ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -281,73 +282,66 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <a class="btn p" href="#full">Versione completa · 4,99 €</a>
 <a class="btn o" href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#italiano">Guida di prova in 5 minuti</a>
 </div>
-<p class="note">Sul computer, dalla 0.9.39, il pulsante <strong>«⟳ Aggiornamenti»</strong> in alto ti avvisa quando esce una versione nuova e la scarica per te.</p>
 <img class="shot" src="../img/patchpilot-editor-pedali-zoom-windows-mac-linux.jpg" width="1100" height="800" alt="PedalChat: la schermata principale a forma di pedale per MS-50G+, G2 FOUR e G11" fetchpriority="high">
 <div class="stats"><div><b>37</b><span>pedali: 30 Zoom + 7 Boss, Valeton, NUX, Line 6</span></div><div><b>+</b><span>qualsiasi pedale MIDI per la scaletta</span></div><div><b>4,99 €</b><span>una volta sola</span></div></div>
 </div></div>
 <main>
-<div class="note" style="border-left-color:var(--green)"><strong>🙏 Grazie a chi ci aiuta</strong>
-<p>Grazie a <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>), che ha messo a disposizione la sua esperienza da musicista e i suoi pedali per progettare e provare PedalChat.</p>
-<p>Grazie anche a <strong>Stefano Napo D'Orazi</strong>, che ha provato PedalChat con il suo Zoom G6 su PC e Android, anche via Bluetooth con l'adattatore BTA-1, e ha mandato i registri che hanno permesso di farlo funzionare.</p>
-<p>Grazie a <strong>TJ Mac</strong>, il primo tester arrivato dai gruppi Facebook: i suoi registri da una Zoom G3X e da un MS-50G con profili NAM hanno permesso la lettura delle patch G3/G3X e il riconoscimento degli effetti personalizzati.</p>
-<p>Grazie a <strong>Ermanno</strong>, che ha provato PedalChat su un MS-70CDR con firmware modificato: i suoi rapporti hanno reso l'autotest più sicuro sui pedali modificati.</p>
-</div>
-<p class="note">📦 <strong>Il download di oggi è la 0.9.36</strong> per Windows e Linux, Android su <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 e Axe-Fx III, controller MIDI riconosciuti da soli, effetti NAM dei MultiStomp). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, in arrivo la versione firmata da Apple.</p>
-<p class="note" style="border-left-color:var(--green)">🧪 <strong>Beta.</strong> Provata su pedali veri: <strong>Zoom MS-50G</strong>, <strong>MS-70CDR</strong> e <strong>B3</strong>; sugli altri modelli funziona tutto allo stesso modo, con l'avviso <em>«Modello in prova»</em> e il pulsante <strong>«Manda il registro…»</strong>. Ne hai uno? <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#italiano"><strong>Diventa tester: 5 minuti, versione completa in regalo</strong></a>.</p>
+<h2 id="in-breve">Cosa fa per te</h2>
+<div class="hl"><div class="tile"><span class="ti" aria-hidden="true">💬</span><b>Chatta con il pedale</b><span>Scrivi il suono: si imposta da solo</span></div><div class="tile"><span class="ti" aria-hidden="true">🎛️</span><b>Manopole girate per te</b><span>Niente menu, niente manuale</span></div><div class="tile"><span class="ti" aria-hidden="true">🎵</span><b>Il suono di un brano</b><span>Bastano 20–30 secondi</span></div><div class="tile"><span class="ti" aria-hidden="true">🎤</span><b>Scaletta e modalità palco</b><span>La patch giusta per ogni brano</span></div><div class="tile"><span class="ti" aria-hidden="true">🛡️</span><b>I tuoi suoni al sicuro</b><span>Prima il backup, mai sovrascritti</span></div><div class="tile"><span class="ti" aria-hidden="true">📴</span><b>Funziona anche offline</b><span>Comandi semplici senza internet</span></div><div class="tile"><span class="ti" aria-hidden="true">🎸</span><b>37 pedali + MIDI</b><span>Zoom, Boss, Valeton, NUX, Line 6</span></div><div class="tile"><span class="ti" aria-hidden="true">💻</span><b>Telefono e computer</b><span>Android, Windows, Mac, Linux</span></div></div>
 <h2 id="come">Come funziona: tre passi</h2>
 <p class="lead">Non serve sapere cos'è un compressore, quale manopola è quale o come funzionano i menu del tuo modello.</p>
 <div class="steps">
-<div class="step"><span class="n">1</span><h3>🔌 Collega</h3><p>PedalChat <strong>riconosce il pedale</strong> e si collega appena attacchi il cavo. Legge <strong>tutte le tue patch</strong> e salva un <strong>backup con data e ora</strong> prima di toccare qualsiasi cosa. Niente porte da scegliere, niente caselle da spuntare. <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">2</span><h3>💬 Chiedi un suono</h3><p>Premi <strong>Chiedi un suono</strong> e scrivilo a modo tuo: <span class=say>crunch blues caldo</span> <span class=say>pulito anni '80 con chorus</span>. L'AI lo costruisce con gli effetti veri del tuo pedale e <strong>PedalChat lo mette sul pedale</strong> — effetti, acceso/spento, manopole. Oppure carica <strong>20–30 secondi di una canzone</strong>. <span class="new">0.9.1</span></p></div>
-<div class="step"><span class="n">3</span><h3>🎯 Rifinisci parlando</h3><p><span class=say>troppo impastato</span> <span class=say>come prima ma meno distorto</span> <span class=say>fallo tu</span>. L'<strong>AI</strong> cambia solo quello che serve e lo spiega in una riga. Ogni passo è una <strong>variante</strong>: con un clic torni indietro. <span class="new">0.9.1</span></p></div>
+<div class="step"><span class="n">1</span><h3>🔌 Collega</h3><p>Riconosce il pedale e si collega da solo. Prima fa il backup.</p></div>
+<div class="step"><span class="n">2</span><h3>💬 Chiedi un suono</h3><p>Scrivilo a modo tuo: <span class=say>crunch blues caldo</span> L'AI lo imposta sul pedale.</p></div>
+<div class="step"><span class="n">3</span><h3>🎯 Rifinisci parlando</h3><p><span class=say>troppo impastato</span> Cambia solo quello che serve. Con un clic torni indietro.</p></div>
 </div>
 <p>Poi suoni: <strong>scaletta, modalità palco e brani che seguono il tempo</strong> ti dicono qual è il suono successivo.</p>
 <h3>🛡️ I suoni che hai salvato non vengono mai sovrascritti</h3>
-<div class="safe"><div><strong>🎚️ Solo la patch in uso</strong><br><small>PedalChat cambia il suono come fai tu quando giri le manopole del pedale. Non salva mai sopra le tue patch: ti piace? la salvi; non ti piace? cambi patch e torna com'era.</small></div><div><strong>💾 Prima il backup</strong><br><small>Sui pedali che lo permettono, tutte le patch vengono salvate in un file con data e ora prima della prima modifica — mai sovrascritto.</small></div><div><strong>⛔ Vietati per sempre</strong><br><small>Ripristino di fabbrica e cancellazione di file nel pedale sono bloccati nel codice. Salvataggio in memoria e invio di patch intere restano spenti finché un modello non è provato.</small></div></div>
+<div class="safe"><div><strong>🎚️ Solo la patch in uso</strong></div><div><strong>💾 Prima il backup</strong></div><div><strong>⛔ Vietati per sempre</strong></div></div>
 <h2 id="funzioni">Tutto quello che fa</h2>
 <h3>Il suono, senza il manuale</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Chiedi un suono.</strong> Lo descrivi, PedalChat lo costruisce sul pedale. Sulla famiglia dei vecchi MultiStomp può anche aggiungere effetti che la patch non ha. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>Chatta con il pedale.</strong> Continui a parlare: cambia 1–3 cose alla volta, dice cosa ha toccato e ogni passo si può annullare. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>Spiegami questa patch.</strong> Offline e gratis: a cosa serve ogni effetto e cosa fanno le manopole principali. <span class="new">nuovo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>Riordinare le patch.</strong> Tieni premuta una patch e scegli il nuovo posto: le due patch si scambiano sul pedale, con backup e controllo (vecchi MultiStomp). <span class="new">nuovo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Volumi uguali fra le patch.</strong> Il telefono ascolta ogni patch e ti dice di quanto cambiare il PATCH LEVEL. <span class="new">nuovo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>Libreria con i voti.</strong> Metti ♥ alle patch della comunità e ordinale per le più votate. <span class="new">nuovo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Suono preso da un brano.</strong> 20–30 s da file o dal microfono: distorsione, timbro, ripetizioni del delay, coda del riverbero e modulazione misurati sul tuo computer — l'audio non esce mai. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>Il maestro.</strong> <em>Spiegami questa patch</em>: a cosa serve ogni effetto e ogni manopola, come lavorano insieme e un piccolo esperimento da provare. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Manopole girate per te.</strong> Muovi una manopola nell'editor e si muove sul pedale. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>Varianti.</strong> <em>strofa pulita</em>, <em>assolo con più gain</em>: più versioni della stessa patch, tenute sul tuo computer. <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Chiedi un suono</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎯</div><p><strong>Chatta con il pedale</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📖</div><p><strong>Spiegami questa patch</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">↕</div><p><strong>Riordinare le patch</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Volumi uguali fra le patch</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">♥</div><p><strong>Libreria con i voti</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Suono preso da un brano</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎓</div><p><strong>Il maestro</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Manopole girate per te</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📝</div><p><strong>Varianti</strong></p></div>
 </div>
 <h3>Guarda dentro il pedale</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Si collega da solo.</strong> Attacchi il cavo ed è collegato; lo stacchi e si scollega. <span class="new">0.9.1</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>Tutte le patch con il nome.</strong> L'elenco completo in un colpo d'occhio, quella in uso in evidenza.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>Nomi veri.</strong> Effetti e manopole con i loro nomi e limiti, a manopole o a fader.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>Accordatore a lancetta.</strong> Grande sullo schermo, si legge anche da lontano.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>Il tuo pedale sullo schermo.</strong> La pagina principale disegna il tuo modello, con display, manopole e interruttori.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13 lingue.</strong> Italiano, English, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語. <span class="new">0.9.1</span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Si collega da solo</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📋</div><p><strong>Tutte le patch con il nome</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🏷️</div><p><strong>Nomi veri</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>Accordatore a lancetta</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🖼️</div><p><strong>Il tuo pedale sullo schermo</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌍</div><p><strong>13 lingue</strong></p></div>
 </div>
 <h3>Suoni al sicuro</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>Backup automatico.</strong> Tutte le patch in un file con data, da riaprire anche senza pedale.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>Schede suono.</strong> Una scheda leggibile per ogni patch, da stampare o condividere.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>Ricerca per effetto.</strong> «Dove ho usato quel delay?»</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>Confronto.</strong> Due patch una accanto all'altra, solo le differenze.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💾</div><p><strong>Backup automatico</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📄</div><p><strong>Schede suono</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔎</div><p><strong>Ricerca per effetto</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚖️</div><p><strong>Confronto</strong></p></div>
 </div>
 <h3>Sul palco</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>Scaletta.</strong> Una patch per ogni brano, una per pedale se ne usi più di uno; capotasto e note.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>Barra dei brani.</strong> Rotella del mouse, frecce, barra spaziatrice o pedale volta-pagina USB/Bluetooth; ricerca per nome.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Modalità palco.</strong> Schermo scuro, caratteri grandi: cosa suonare adesso e cosa viene dopo.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>Brani che seguono il tempo.</strong> Sezioni con le loro battute, conteggio iniziale e avviso «PREPARA» prima di ogni cambio; tempi del delay per il tempo.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Passaggi graduali.</strong> Il suono cambia piano piano, come con un pedale d'espressione virtuale.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎶</div><p><strong>Scaletta</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏭️</div><p><strong>Barra dei brani</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Modalità palco</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🥁</div><p><strong>Brani che seguono il tempo</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Passaggi graduali</strong></p></div>
 </div>
 <h3>Volume e comunità</h3>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Tutte le patch allo stesso volume.</strong> Suoni lo stesso giro con ogni patch: PedalChat misura il volume come lo sente l'orecchio (LUFS) e ti dice il livello da impostare.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>Livello audio e fader MIDI.</strong> Vedi il livello del segnale; mandi volume ed espressione a un pedale MIDI.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>Libreria di patch.</strong> Patch condivise da chi usa PedalChat, libere (CC0), per brano, artista, genere e pedale. Condividi la tua con un clic.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>Pagina Tester.</strong> Il tuo pedale non c'è? Una registrazione guidata che ascolta soltanto ci aiuta ad aggiungerlo.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔊</div><p><strong>Tutte le patch allo stesso volume</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📈</div><p><strong>Livello audio e fader MIDI</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">📚</div><p><strong>Libreria di patch</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🙋</div><p><strong>Pagina Tester</strong></p></div>
 </div>
 <h2 id="pedali">Pedali supportati: 37 + qualsiasi pedale MIDI</h2>
 <p>Ogni pedale ha la sua pagina: <a href="https://francescorizzo-cyber.github.io/patchpilot/it/pedali/">guarda cosa fa PedalChat con il tuo</a>.</p>
@@ -387,12 +381,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <h3>Novità della 0.9.2: chatta con il tuo pedale — uguale su tutti i pedali che si collegano <span class="new">0.9.2</span></h3>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ArSkYng9zXE" title="PedalChat" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Il pedale ti risponde.</strong> Parla in prima persona e ti dice cosa ha cambiato, anche sul suo display.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>Verificato sul pedale.</strong> Dopo ogni modifica l'app rilegge il pedale: «✓ verificato sul pedale», oppure ti dice in chiaro cosa non è cambiato.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Solo effetti veri.</strong> Propone solo gli effetti che il tuo modello e firmware hanno davvero, verificati su pedali veri.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>＋ FX sullo schermo.</strong> Lo schermo diventa il pedale: tocca ＋ FX per aggiungere un effetto.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>Risposta sbagliata?</strong> Tocca 👎: quello scambio arriva allo sviluppatore e serve a correggere l'AI.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>Comandi rapidi per il tuo pedale.</strong> Niente «Distorsione» su un pedale senza distorsioni; le frasi condivise rendono più brava l'AI senza internet per chi ha il tuo modello.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Il pedale ti risponde</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">✅</div><p><strong>Verificato sul pedale</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Solo effetti veri</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">➕</div><p><strong>＋ FX sullo schermo</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👎</div><p><strong>Risposta sbagliata?</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⚡</div><p><strong>Comandi rapidi per il tuo pedale</strong></p></div>
 </div>
 <div class="gal">
 <figure><img src="../img/android-092-chat-it.jpg" width="540" height="960" loading="lazy" alt="PedalChat Android: chatta con il tuo pedale"></figure>
@@ -402,15 +396,18 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 </div>
 
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>Un dito solo.</strong> Scorri sul pedale: sinistra/destra cambia modello, su/giù cambia brano.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Collega e basta.</strong> Il pedale viene riconosciuto da solo appena attacchi il cavo: niente pulsanti, niente impostazioni MIDI.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Chatta con il pedale.</strong> Scrivi «più distorto» o «delay anni '80»: l'AI gira le manopole, accende gli effetti e aggiunge quelli che mancano, poi ti dice cosa ha fatto. Ogni passo si annulla. Usa l'<a href="#senza-ai">AI offline per le cose semplici, online per quelle complesse, in 13 lingue</a>. Quello che fa sul telefono è <strong>gratis e senza limiti</strong>, e impara le frasi risolte online.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Suono preso da un brano.</strong> Fai ascoltare 20–30 secondi: il telefono misura distorsione, delay, riverbero e modulazione, l'AI costruisce la patch. L'audio non esce dal telefono.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>Accordatore, editor, backup.</strong> Lettura delle patch con i nomi di effetti e parametri, varianti salvate sul telefono, spiegazione della patch per chi comincia.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Scaletta e palco.</strong> Sezioni a tempo, avviso «PREPARA», pedali volta-pagina Bluetooth.</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>Stessi prezzi del computer.</strong> Versione completa 4,99 € una volta sola, con l'AI inclusa per 12 mesi; si compra dentro l'app con Google Play, come le 100 richieste in più.</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">👆</div><p><strong>Un dito solo</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔌</div><p><strong>Collega e basta</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Chatta con il pedale</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Suono preso da un brano</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎼</div><p><strong>Accordatore, editor, backup</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌙</div><p><strong>Scaletta e palco</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔑</div><p><strong>Stessi prezzi del computer</strong></p></div>
 </div>
 <figure style="max-width:520px;margin:16px auto 0"><img src="../img/patchpilot-app-android-pedali-zoom.jpg" width="900" height="1149" loading="lazy" alt="PedalChat per Android: i disegni dei pedali Zoom MS-50G+, G1X FOUR, G2 FOUR, G6, G11 e B6"><figcaption>I pedali come li disegna l'app Android</figcaption></figure>
+<p class="note">📦 <strong>Il download di oggi è la 0.9.36</strong> per Windows e Linux, Android su <a href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Google Play</a> (Fractal Audio FM3, FM9 e Axe-Fx III, controller MIDI riconosciuti da soli, effetti NAM dei MultiStomp). Mac: <a href="https://github.com/francescorizzo-cyber/patchpilot/releases/tag/v0.9.10">0.9.10</a>, in arrivo la versione firmata da Apple.</p>
+<p class="note" style="border-left-color:var(--green)">🧪 <strong>Beta.</strong> Provata su pedali veri: <strong>Zoom MS-50G</strong>, <strong>MS-70CDR</strong> e <strong>B3</strong>; sugli altri modelli funziona tutto allo stesso modo, con l'avviso <em>«Modello in prova»</em> e il pulsante <strong>«Manda il registro…»</strong>. Ne hai uno? <a href="https://github.com/francescorizzo-cyber/patchpilot/blob/main/TEST.md#italiano"><strong>Diventa tester: 5 minuti, versione completa in regalo</strong></a>.</p>
+<p class="note">Sul computer, dalla 0.9.39, il pulsante <strong>«⟳ Aggiornamenti»</strong> in alto ti avvisa quando esce una versione nuova e la scarica per te.</p>
 <h2 id="install">Si installa in un minuto</h2>
 <div class="tw"><table><tr><td><strong>Windows 10/11</strong></td><td><code>…-windows-x64-setup.exe</code> oppure lo <code>.zip</code> senza installazione. SmartScreen: <em>Ulteriori informazioni → Esegui comunque</em>.</td></tr><tr><td><strong>macOS</strong></td><td><code>…-macos-arm64.dmg</code> (M1–M4) oppure <code>…-macos-x64.dmg</code> (Intel). La prima volta: <em>Impostazioni di Sistema → Privacy e sicurezza → Apri comunque</em>.</td></tr><tr><td><strong>Linux</strong></td><td><code>…-linux-x64.deb</code> (<code>sudo apt install ./PedalChat-….deb</code>) oppure <code>.tar.gz</code>.</td></tr><tr><td><strong>Poi</strong></td><td>Collega il pedale con il suo cavo USB. Basta così. Chiudi prima Guitar Lab: il pedale parla con un programma alla volta.</td></tr></table></div>
 <h2>Gratis e versione completa</h2>
@@ -436,14 +433,14 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <p class="lead">L'AI decide da sola: usa l'<strong>AI offline</strong> sul telefono per le operazioni più semplici (oltre 60 tipi di comandi, senza internet e senza consumare richieste) e l'<strong>AI online</strong> per quelle più complesse — compreso nei 7 giorni di prova e nella versione completa. Scrivi nella tua lingua: risponde nella lingua dell'app.</p>
 <p class="langs">🇮🇹 Italiano · 🇬🇧 English · 🇪🇸 Español · 🇫🇷 Français · 🇩🇪 Deutsch · 🇵🇹 Português · 🇸🇪 Svenska · 🇩🇰 Dansk · 🇸🇮 Slovenščina · 🇭🇷 Hrvatski · 🇵🇱 Polski · 🇳🇱 Nederlands · 🇯🇵 日本語</p>
 <div class="grid">
-<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>Timbro e gain.</strong> Più caldo, più brillante, più o meno bassi e medi, più distorto, più pulito, più volume</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>Delay a tempo.</strong> <span class=say>delay a 120 bpm ottavi puntati</span>, in ms, più ripetizioni, slapback</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Riverbero, modulazione, dinamica.</strong> Coda più lunga, chorus più veloce, più compressione, meno fruscio, più wah</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>Effetti per nome.</strong> Accendi e spegni, <span class=say>aggiungi un phaser</span>, <span class=say>sostituisci il chorus con un flanger</span>, valori di fabbrica</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Manopole per nome.</strong> <span class=say>Mix del delay al 30%</span> <span class=say>Time 450 ms</span> <span class=say>Gain al massimo</span></p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19 stili.</strong> Metal, rock, blues, jazz, funky, country, punk, pop, reggae, dub, doom, post-rock, ambient, anni ’80, surf, grunge, assolo, ritmica, acustico</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Conversazione.</strong> <span class=say>ancora</span> <span class=say>troppo</span> <span class=say>un po’…</span> <span class=say>molto…</span>, più comandi nella stessa frase</p></div>
-<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Suono da un brano.</strong> Anche con l'AI offline: il suono misurato diventa impostazioni sul telefono</p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎚️</div><p><strong>Timbro e gain</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">⏱️</div><p><strong>Delay a tempo</strong><span class="ex"><span class=say>delay a 120 bpm ottavi puntati</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🌊</div><p><strong>Riverbero, modulazione, dinamica</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🔁</div><p><strong>Effetti per nome</strong><span class="ex"><span class=say>aggiungi un phaser</span> <span class=say>sostituisci il chorus con un flanger</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎛️</div><p><strong>Manopole per nome</strong><span class="ex"><span class=say>Mix del delay al 30%</span> <span class=say>Time 450 ms</span> <span class=say>Gain al massimo</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎸</div><p><strong>19 stili</strong></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">💬</div><p><strong>Conversazione</strong><span class="ex"><span class=say>ancora</span> <span class=say>troppo</span> <span class=say>un po’…</span> <span class=say>molto…</span></span></p></div>
+<div class="card f"><div class="ico" aria-hidden="true">🎵</div><p><strong>Suono da un brano</strong></p></div>
 </div>
 <h3>Esempi, anche complessi</h3>
 <div class="tw"><table>
@@ -474,6 +471,12 @@ footer{margin-top:3em;font-size:15px;padding-top:16px;border-top:1px solid trans
 <ol><li>In PedalChat apri la pagina <em>Sostieni ♥</em> e copia il codice dispositivo (<code>PP-ABCD-EFGH</code>).</li><li><strong>Carta, Google Pay o Apple Pay</strong>: <a href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">paga 4,99 € con Stripe</a>, incolla il codice dispositivo: il <strong>codice di sblocco appare subito dopo il pagamento</strong>.</li><li><strong>PayPal</strong>: scrivi qui sotto il codice dispositivo e paga 4,99 €: il <strong>codice di sblocco appare subito dopo il pagamento</strong> e arriva anche per email. (Oppure usa il pulsante PayPal dentro PedalChat.)</li></ol>
 <div class="btns"><a class="btn" href="https://buy.stripe.com/00w6oG96j0DqcBG5DX63K01">Paga 4,99 € con carta</a> <input id="ppdev" placeholder="codice dispositivo PP-ABCD-EFGH" size="18" style="font:inherit;padding:8px 10px;border-radius:8px;border:1px solid #888"> <a class="btn p" href="#" onclick="var d=document.getElementById('ppdev').value.replace(/[^A-Za-z0-9]/g,'');if(!(d.length==8||(d.length==10&&/^PP/i.test(d)))){alert('Scrivi prima il codice dispositivo (PP-ABCD-EFGH) che trovi nella pagina Sostieni di PedalChat.');return false}location.href='https://patchpilot-sblocco.autofonic-mixer.workers.dev/paypal?p=completa&amp;d='+encodeURIComponent(d);return false">Paga 4,99 € con PayPal</a></div>
 <small>Un codice per ogni computer (Windows, macOS, Linux: il codice dispositivo è in Impostazioni › Versione completa). Su Android la versione completa si compra dentro l'app, con Google Play.</small>
+</div>
+<div class="note" style="border-left-color:var(--green)"><strong>🙏 Grazie a chi ci aiuta</strong>
+<p>Grazie a <strong>Leonardo Locaputo</strong> (<a href="https://www.facebook.com/share/19rLJ8WwcM/">After Work Trio</a>), che ha messo a disposizione la sua esperienza da musicista e i suoi pedali per progettare e provare PedalChat.</p>
+<p>Grazie anche a <strong>Stefano Napo D'Orazi</strong>, che ha provato PedalChat con il suo Zoom G6 su PC e Android, anche via Bluetooth con l'adattatore BTA-1, e ha mandato i registri che hanno permesso di farlo funzionare.</p>
+<p>Grazie a <strong>TJ Mac</strong>, il primo tester arrivato dai gruppi Facebook: i suoi registri da una Zoom G3X e da un MS-50G con profili NAM hanno permesso la lettura delle patch G3/G3X e il riconoscimento degli effetti personalizzati.</p>
+<p>Grazie a <strong>Ermanno</strong>, che ha provato PedalChat su un MS-70CDR con firmware modificato: i suoi rapporti hanno reso l'autotest più sicuro sui pedali modificati.</p>
 </div>
 <h2 id="faq">Domande frequenti</h2>
 <details open><summary>Esiste un&#x27;AI per pedali, una chat con cui parlare al pedale?</summary><p>Sì: PedalChat è un&#x27;AI per pedali multieffetto. Colleghi il pedale con il cavo USB al telefono Android o al computer, scrivi in chat il suono che vuoi («più distorto», «delay anni &#x27;80») e l&#x27;AI imposta effetti e manopole sul pedale. Funziona con 30 pedali Zoom, Boss Katana, GT-100, GT-1000, Valeton GP-200, NUX e qualsiasi pedale MIDI. Prima si chiamava PatchPilot.</p></details>
