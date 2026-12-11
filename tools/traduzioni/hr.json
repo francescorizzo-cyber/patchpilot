@@ -415,7 +415,7 @@
 "481": "Bez izbornika, bez priručnika",
 "482": "Zvuk iz pjesme",
 "483": "Dovoljno je 20–30 sekundi",
-"484": "Setlista i scenski način",
+"484": "Setlista i način za pozornicu",
 "485": "Pravi patch za svaku pjesmu",
 "486": "Tvoji zvukovi su sigurni",
 "487": "Prvo sigurnosna kopija, nikad prebrisani",
@@ -438,7 +438,7 @@
 "504": "Prava imena",
 "505": "Tvoj pedal na zaslonu",
 "506": "13 jezika",
-"507": "Automatska kopija",
+"507": "Automatska sigurnosna kopija",
 "508": "Kartice zvuka",
 "509": "Traži po efektu",
 "510": "Usporedi",
@@ -526,5 +526,13 @@
 "593": "5 isprobanih 💎 + 30 uskoro",
 "594": "Napiši zvuk: efekte i gumbe postavlja sam",
 "595": "Tvoji zvukovi su sigurni",
-"596": "Isprobano na 5 pedala 💎"
+"596": "Isprobano na 5 pedala 💎",
+"598": "Zvuk riječima",
+"599": "Zatraži zvuk u chatu",
+"600": "Tvoj pedal na zaslonu",
+"601": "Svi patchevi s imenima",
+"602": "Ugađač",
+"603": "Zvukovi na sigurnom",
+"604": "Spremljene varijante",
+"605": "Ista glasnoća u svim patchevima"
 }
