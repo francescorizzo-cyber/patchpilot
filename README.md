@@ -165,7 +165,7 @@ Then **plug the pedal in with its USB cable**: that's it. *(Close Guitar Lab or 
 | Setlist | 3 songs (without the pedal) | unlimited + stage mode |
 | Backup export and sound sheets, search, compare | — | ✅ |
 | Variants | — | ✅ |
-| AI: ask for a sound, coach, sound from a song, teacher | — | ✅ 300 AI requests in 12 months (up to 10 a day) |
+| AI: ask for a sound, coach, sound from a song, teacher | — | ✅ 2000 AI requests in 12 months (up to 50 a day) |
 
 1. In PedalChat open the **Support ♥** page and copy your device code (`PP-ABCD-EFGH`).
 2. Pay **€4.99**:
@@ -242,8 +242,8 @@ Every message to the assistant is one request: "Ask for a sound", every coach st
 | | Requests | Price |
 |---|---|---|
 | **Trial** (no code) | up to 50 a day for 7 days | free |
-| **Full version** | 300 in 12 months from first use (up to 10 a day) | included in €4.99 |
-| **AI renewal** after 12 months | 300 more in 12 months (up to 10 a day) | [€2.99](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
+| **Full version** | 2000 in 12 months from first use (up to 50 a day) | included in €4.99 |
+| **AI renewal** after 12 months | 2000 more in 12 months (up to 50 a day) | [€2.99](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
 | **100 extra requests** | never expire; used automatically when the day's requests or the included months run out | €2.99, as often as you like |
 
 The 100 requests work with the unlocked full version. On computers: **[💳 buy 100 requests by card (€2.99)](https://buy.stripe.com/aFadR8eqD0Dq7hm5DX63K06)** typing your device code, or use the button on the **Support ♥** page; they show up by themselves at your next request. Paid with PayPal? Write to us with your device code: you get an **AI code** to type on the **Support ♥** page. On Android they are bought inside the app with Google Play. When the AI is no longer active, the rest of PedalChat stays yours forever.
@@ -407,7 +407,7 @@ viene ancora **riconosciuto**, ma per comandarlo (lettura delle patch, manopole,
 | Scaletta | 3 brani (senza pedale) | senza limiti + modalità palco |
 | Esportazione del backup e schede suono, ricerca, confronto | — | ✅ |
 | Varianti | — | ✅ |
-| AI: chiedi un suono, coach, suono da un brano, maestro | — | ✅ 300 richieste AI in 12 mesi (massimo 10 al giorno) |
+| AI: chiedi un suono, coach, suono da un brano, maestro | — | ✅ 2000 richieste AI in 12 mesi (massimo 50 al giorno) |
 
 1. In PedalChat apri la pagina **Sostieni ♥** e copia il codice dispositivo (`PP-ABCD-EFGH`).
 2. Paga **4,99 €**:
@@ -482,8 +482,8 @@ Ogni messaggio all'assistente è una richiesta: «Chiedi un suono», ogni passo 
 | | Richieste | Prezzo |
 |---|---|---|
 | **Prova** (senza codice) | fino a 50 al giorno per 7 giorni | gratis |
-| **Versione completa** | 300 in 12 mesi dal primo uso (massimo 10 al giorno) | inclusa nei 4,99 € |
-| **Rinnovo AI** dopo i 12 mesi | altre 300 in 12 mesi (massimo 10 al giorno) | [2,99 €](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
+| **Versione completa** | 2000 in 12 mesi dal primo uso (massimo 50 al giorno) | inclusa nei 4,99 € |
+| **Rinnovo AI** dopo i 12 mesi | altre 2000 in 12 mesi (massimo 50 al giorno) | [2,99 €](https://buy.stripe.com/eVq9ASdmz85SdFKd6p63K04) |
 | **100 richieste in più** | non scadono mai; si usano da sole quando finiscono quelle del giorno o i mesi inclusi | 2,99 €, quante volte vuoi |
 
 Le 100 richieste valgono con la versione completa sbloccata. Sul computer: **[💳 compra 100 richieste con la carta (2,99 €)](https://buy.stripe.com/aFadR8eqD0Dq7hm5DX63K06)** scrivendo il codice dispositivo, oppure dal pulsante nella pagina **Sostieni ♥**; compaiono da sole alla richiesta successiva. Paghi con PayPal? Scrivici con il codice dispositivo: ricevi un **codice AI** da scrivere nella pagina **Sostieni ♥**. Su Android si comprano dentro l'app con Google Play. Quando l'AI non è più attiva, il resto di PedalChat resta tuo per sempre.
