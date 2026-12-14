@@ -92,6 +92,8 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 
 ## 🎚️ Supported pedals: 5 tested on a real pedal 💎, 30+ more coming
 
+🆕 **New models coming soon: support will extend to more pedals.**
+
 **💎 Tested on a real pedal** by the developer: everything works, PedalChat does it all for you. **🔜 Coming** = the pedal already connects and works in testing, with a “Model in testing” notice: it still needs confirming on a real pedal. Read-only ones unlock after the guided test. **🎛 MIDI** = patch changes and MIDI controls only.
 
 | Pedals | Status | What works | What's missing |
@@ -331,6 +333,8 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 - 🌍 **13 lingue** 🆕: italiano, English, Français, Español, Deutsch, Português, Svenska, Dansk, Slovenščina, Hrvatski, Polski, Nederlands, 日本語
 
 ## 🎚️ Pedali supportati: 5 provati su un pedale vero 💎, oltre 30 in arrivo
+
+🆕 **Nuovi modelli in arrivo: il supporto si estenderà ad altri pedali.**
 
 **💎 Provato su un pedale vero** dallo sviluppatore: funziona tutto, PedalChat fa tutto al posto tuo. **🔜 In arrivo** = il pedale si collega già e funziona in prova, con l'avviso «Modello in prova»: manca la conferma su un pedale vero. Quelli in sola lettura si sbloccano dopo la prova guidata. **🎛 MIDI** = solo cambio patch e comandi MIDI.
 
