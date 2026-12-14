@@ -540,5 +540,11 @@
 "608": "Se vad PedalChat gör med din pedal →",
 "609": "Kommer snart: Valeton GP-50.",
 "610": "Nyhet: Boss ME-90",
-"611": ", testad på en riktig pedal. Med USB-kabeln på Windows, Mac och Linux läser PedalChat patcharna, vrider på rattarna, byter effekter och sparar i pedalen. På Windows behövs Boss-drivrutinen. Nu även via Bluetooth, utan kabel, med Boss BT-DUAL-adaptern."
+"611": ", testad på en riktig pedal. Med USB-kabeln på Windows, Mac och Linux läser PedalChat patcharna, vrider på rattarna, byter effekter och sparar i pedalen. På Windows behövs Boss-drivrutinen. Nu även via Bluetooth, utan kabel, med Boss BT-DUAL-adaptern.",
+"612": "Röstkommandon utan händer.",
+"613": "Ge åtgärden ”Prata” till en knapp på din MIDI-kontroller: tryck på den och säg",
+"614": "nästa patch",
+"615": "eller",
+"616": "stämapparat",
+"617": "så gör PedalChat det. Varje annan mening går till chatten och svaret läses upp. På Android och iPad."
 }

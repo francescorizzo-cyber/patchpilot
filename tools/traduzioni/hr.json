@@ -540,5 +540,11 @@
 "608": "Pogledaj što PedalChat radi s tvojim pedalom →",
 "609": "Uskoro: Valeton GP-50.",
 "610": "Novo: Boss ME-90",
-"611": ", isprobano na pravom pedalu. S USB kabelom na Windowsu, Macu i Linuxu PedalChat čita patcheve, okreće gumbe, mijenja efekte i sprema u pedal. Na Windowsu treba Boss driver. Sada i preko Bluetootha, bez kabela, s adapterom Boss BT-DUAL."
+"611": ", isprobano na pravom pedalu. S USB kabelom na Windowsu, Macu i Linuxu PedalChat čita patcheve, okreće gumbe, mijenja efekte i sprema u pedal. Na Windowsu treba Boss driver. Sada i preko Bluetootha, bez kabela, s adapterom Boss BT-DUAL.",
+"612": "Glasovne naredbe bez ruku.",
+"613": "Dodijeli radnju „Govori” gumbu na svom MIDI kontroleru: pritisni ga i reci",
+"614": "sljedeći patch",
+"615": "ili",
+"616": "štimer",
+"617": "a PedalChat to napravi. Svaka druga rečenica ide u chat, a odgovor se čita naglas. Na Androidu i iPadu."
 }

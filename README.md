@@ -77,6 +77,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 
 **On stage**
 - 🎶 **Setlist** with a patch per song, one per pedal if you use several · ⏭️ song bar: mouse wheel, arrows, space bar or a USB/Bluetooth page-turner pedal
+- 🎙️ **Hands-free voice commands** (Android and iPad): give the *Talk* action to a button on your MIDI controller, press it and say “next patch”, “tuner” or “next song”; any other sentence goes to the chat and the answer is read out loud
 - 🌙 **Stage mode**: dark screen, big letters, what to play now and what comes next
 - 🥁 **Songs that follow the tempo**: sections with their bars, count-in and a **“GET READY: 1-03 Crunch”** warning before every change; delay times for the song's tempo
 - 🌊 **Gradual transitions**: the sound changes little by little, like a virtual expression pedal
@@ -316,6 +317,7 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 
 **Sul palco**
 - 🎶 **Scaletta** con una patch per brano, una per pedale se ne usi più di uno · ⏭️ barra dei brani: rotella del mouse, frecce, barra spaziatrice o pedale volta-pagina USB/Bluetooth
+- 🎙️ **Comandi a voce, a mani libere** (Android e iPad): assegna l'azione *Parla* a un pulsante del tuo controller MIDI, premilo e di' «prossima patch», «accordatore» o «brano successivo»; una frase libera va alla chat e la risposta ti arriva a voce
 - 🌙 **Modalità palco**: schermo scuro, caratteri grandi, cosa suonare adesso e cosa viene dopo
 - 🥁 **Brani che seguono il tempo**: sezioni con le loro battute, conteggio iniziale e avviso **«PREPARA: 1-03 Crunch»** prima di ogni cambio; tempi del delay per il tempo del brano
 - 🌊 **Passaggi graduali**: il suono cambia piano piano, come con un pedale d'espressione virtuale

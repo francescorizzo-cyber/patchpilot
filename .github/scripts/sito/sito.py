@@ -48,6 +48,7 @@ L["en"] = dict(
         ("🎯 Fine-tune by talking", f"<span class=say>too muddy</span> <span class=say>like before, less distorted</span> <span class=say>you do it</span>. The <strong>sound coach</strong> changes only what is needed and explains it in one line. Every step is a <strong>variant</strong>: one click takes you back. {N}"),
     ],
     then="Then you play: <strong>setlist, stage mode and songs that follow the tempo</strong> tell you which sound comes next.",
+    voice="🎙️ <strong>Hands-free voice commands.</strong> Give the Talk action to a button on your MIDI controller: press it and say <span class=say>next patch</span> or <span class=say>tuner</span> and PedalChat does it. Any other sentence goes to the chat and the answer is read out loud. On Android and iPad.",
     safe_h="Your saved sounds are never overwritten",
     safe=[
         ("🎚️ Patch in use only", "PedalChat changes the sound like you do when you turn the pedal's knobs. It never saves over your patches: like it? save it; don't? change patch and it's back."),
@@ -176,6 +177,7 @@ L["it"] = dict(
         ("🎯 Rifinisci parlando", f"<span class=say>troppo impastato</span> <span class=say>come prima ma meno distorto</span> <span class=say>fallo tu</span>. Il <strong>coach del suono</strong> cambia solo quello che serve e lo spiega in una riga. Ogni passo è una <strong>variante</strong>: con un clic torni indietro. {N}"),
     ],
     then="Poi suoni: <strong>scaletta, modalità palco e brani che seguono il tempo</strong> ti dicono qual è il suono successivo.",
+    voice="🎙️ <strong>Comandi a voce, a mani libere.</strong> Assegna l'azione «Parla» a un pulsante del tuo controller MIDI: premilo e di' <span class=say>prossima patch</span> o <span class=say>accordatore</span> e PedalChat lo fa. Una frase libera va alla chat e la risposta ti arriva a voce. Su Android e iPad.",
     safe_h="I suoni che hai salvato non vengono mai sovrascritti",
     safe=[
         ("🎚️ Solo la patch in uso", "PedalChat cambia il suono come fai tu quando giri le manopole del pedale. Non salva mai sopra le tue patch: ti piace? la salvi; non ti piace? cambi patch e torna com'era."),
@@ -332,6 +334,7 @@ def page(lang):
     for k, (h, t) in enumerate(d["steps"], 1):
         w(f'<div class="step"><span class="n">{k}</span><h3>{h}</h3><p>{t}</p></div>')
     w(f'</div>\n<p>{d["then"]}</p>')
+    w(f'<p>{d["voice"]}</p>')
     w(f'<h3>🛡️ {d["safe_h"]}</h3>\n<div class="safe">' + "".join(f'<div><strong>{a}</strong><br><small>{b}</small></div>' for a, b in d["safe"]) + '</div>')
     w(f'<h2 id="{i["feat"]}">{d["feat_h"]}</h2>')
     for g, items in d["groups"]:

@@ -539,5 +539,11 @@
 "608": "Veja o que o PedalChat faz com o seu pedal →",
 "609": "Em breve: Valeton GP-50.",
 "610": "Novidade: Boss ME-90",
-"611": ", testado num pedal real. Com o cabo USB no Windows, Mac e Linux o PedalChat lê os patches, gira os botões, troca os efeitos e salva no pedal. No Windows é preciso o driver da Boss. Agora também por Bluetooth, sem cabo, com o adaptador Boss BT-DUAL."
+"611": ", testado num pedal real. Com o cabo USB no Windows, Mac e Linux o PedalChat lê os patches, gira os botões, troca os efeitos e salva no pedal. No Windows é preciso o driver da Boss. Agora também por Bluetooth, sem cabo, com o adaptador Boss BT-DUAL.",
+"612": "Comandos de voz, mãos livres.",
+"613": "Atribua a ação «Falar» a um botão do seu controlador MIDI: pressione-o e diga",
+"614": "próximo patch",
+"615": "ou",
+"616": "afinador",
+"617": "e o PedalChat faz. Qualquer outra frase vai para o chat e a resposta é lida em voz alta. No Android e no iPad."
 }
