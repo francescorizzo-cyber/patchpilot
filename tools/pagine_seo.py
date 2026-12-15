@@ -167,7 +167,7 @@ def head(lang, title, desc, url, alternates, ld):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
-<meta property="og:image" content="{SITE}img/patchpilot-zoom-pedal-editor-windows-mac-linux.jpg">
+<meta property="og:image" content="{SITE}img/pedalchat-og-en.jpg">
 <meta property="og:site_name" content="PedalChat">
 <meta property="og:url" content="{url}">
 <meta name="twitter:card" content="summary_large_image">
