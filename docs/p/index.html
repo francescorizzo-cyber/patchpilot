@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Patch condivisa · PedalChat</title>
+<style>
+  :root { --bg:#0b2b33; --panel:#123c47; --line:#2a5560; --text:#eef4f3; --muted:#a9c2c0; --gold:#ffb547; --gold2:#e8962b; --green:#45b86e; }
+  * { box-sizing:border-box }
+  body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text);
+         background:linear-gradient(180deg,#113a45,#0c2f38 45%,#071f26); display:flex; justify-content:center; padding:28px 16px; }
+  main { width:100%; max-width:460px }
+  .brand { display:flex; align-items:center; gap:10px; color:var(--muted); font-weight:600; margin-bottom:18px }
+  .dot { width:34px; height:34px; border-radius:50%; background:linear-gradient(135deg,var(--gold),var(--gold2)); display:grid; place-items:center; color:#14110a; font-size:18px }
+  .card { background:var(--panel); border:1px solid rgba(255,255,255,.08); border-radius:20px; padding:22px }
+  h1 { margin:0 0 4px; font-size:26px }
+  .model { color:var(--muted); margin:0 0 16px }
+  ol { margin:0; padding:0; list-style:none; counter-reset:fx }
+  li { counter-increment:fx; display:flex; align-items:center; gap:12px; padding:9px 0; border-top:1px solid rgba(255,255,255,.06) }
+  li:first-child { border-top:0 }
+  li::before { content:counter(fx); width:26px; height:26px; border-radius:50%; background:var(--gold); color:#14110a; font-weight:700; font-size:13px; display:grid; place-items:center; flex:none }
+  li.off { color:var(--muted) } li.off::before { background:var(--line); color:var(--muted) }
+  .steps { margin:18px 0 0; color:var(--muted); line-height:1.5 }
+  button, .btn { display:block; width:100%; text-align:center; border:0; border-radius:14px; padding:14px; font:inherit; font-weight:700; cursor:pointer; text-decoration:none; margin-top:12px }
+  button { background:linear-gradient(90deg,var(--gold),var(--gold2)); color:#14110a }
+  .btn { background:#1d5261; color:var(--text) }
+  .err { color:#ffb547 }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="dot">🎸</span> PedalChat</div>
+  <div class="card" id="card">
+    <h1 id="name">Patch condivisa</h1>
+    <p class="model" id="model"></p>
+    <ol id="fx"></ol>
+    <p class="steps" id="steps">Apri PedalChat, collega il pedale e incolla questo link nella chat: la patch si carica sul tuo pedale. Se hai un pedale di un'altra marca, PedalChat la rifà con gli effetti più simili.</p>
+    <button id="copy">📋 Copia il link</button>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=it.rizzo.patchpilot">Android · Google Play</a>
+    <a class="btn" href="https://apps.apple.com/app/id6842989316">iPhone e iPad · App Store</a>
+    <a class="btn" href="https://francescorizzo-cyber.github.io/patchpilot/">Windows, Mac, Linux</a>
+  </div>
+</main>
+<script>
+  // Lo stesso formato di PatchShare.kt: PC1|modello|nome|volume|effetti|nomi, in base64 «url safe» senza «=».
+  function unb64(s) {
+    s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '=';
+    try { return new TextDecoder().decode(Uint8Array.from(atob(s), c => c.charCodeAt(0))); } catch (e) { return null; }
+  }
+  const unesc = t => t.replace(/%0D/g,'\r').replace(/%0A/g,'\n').replace(/%09/g,'\t').replace(/%2E/g,'.').replace(/%2F/g,'/')
+                      .replace(/%2C/g,',').replace(/%7C/g,'|').replace(/%3B/g,';').replace(/%25/g,'%');
+  const text = unb64(location.hash.slice(1));
+  const p = text ? text.split('|') : [];
+  if (p.length >= 5 && p[0] === 'PC1') {
+    document.getElementById('name').textContent = unesc(p[2]) || 'Patch condivisa';
+    document.getElementById('model').textContent = unesc(p[1]);
+    const slots = p[4] ? p[4].split('/') : [];
+    const names = p.length > 5 && p[5] ? p[5].split('/').map(unesc) : [];
+    const ol = document.getElementById('fx');
+    slots.forEach((s, i) => {
+      const li = document.createElement('li');
+      const on = s.split(',')[1] === '1';
+      li.textContent = (names[i] || ('Effetto ' + (i + 1))) + (on ? '' : ' · spento');
+      if (!on) li.className = 'off';
+      ol.appendChild(li);
+    });
+  } else {
+    document.getElementById('name').textContent = 'Link non valido';
+    document.getElementById('steps').innerHTML = '<span class="err">Questo link è rovinato o incompleto: chiedi a chi te l\'ha mandato di condividerlo di nuovo.</span>';
+  }
+  document.getElementById('copy').onclick = async e => {
+    try { await navigator.clipboard.writeText(location.href); e.target.textContent = '✓ Link copiato'; } catch (_) { prompt('Copia il link:', location.href); }
+  };
+  // In inglese se il telefono non è in italiano.
+  if (!(navigator.language || 'it').toLowerCase().startsWith('it')) {
+    document.documentElement.lang = 'en';
+    const en = { steps: "Open PedalChat, connect your pedal and paste this link in the chat: the patch loads on your pedal. If your pedal is another brand, PedalChat rebuilds it with the closest effects." };
+    if (p.length >= 5) document.getElementById('steps').textContent = en.steps;
+    document.getElementById('copy').textContent = '📋 Copy the link';
+    document.querySelectorAll('li.off').forEach(li => li.textContent = li.textContent.replace(' · spento', ' · off'));
+  }
+</script>
+</body>
+</html>
