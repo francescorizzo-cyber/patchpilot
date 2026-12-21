@@ -102,6 +102,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 | **Zoom MS-50G · MS-70CDR** | 💎 tried on a real pedal | read and backup, patch change, knobs, effects on/off, add and change effects, AI chat, **save to the pedal** (type “save”) | — |
 | **Zoom B3** | 💎 tried on a real pedal | reads patches with their 3 effects and names, knob values as on the display, knobs, effects on/off, add and change effects, patch name and level, AI chat, save to the pedal (type “save”) | — |
 | **Zoom G6** (USB cable or Bluetooth BTA-1) | 💎 tested on a real pedal | read, patch change, knobs, effects on/off, **add**, change, move and **remove** effects, rename and **save** the patch in the pedal, move and clear patches, bank names, output EQ, display, tuner, looper and drum machine from the chat, also over Bluetooth on Android and iPhone/iPad, AI chat | — |
+| **Zoom G11 · B6** (USB cable or Bluetooth BTA-1) | ✅ supported like the G6 (same Zoom commands) | everything the G6 does; the whole patch is rewritten only when the pedal shows the same patch format as the G6 (808 bytes, valid CRC) | — |
 | **Zoom MS-50G+** | 💎 tested on a real pedal | read, tuner, knobs, effects on/off, add and change effects, AI chat | saving to the pedal |
 | **🔜 Coming: they already connect and work in testing — help us confirm them** | | | |
 | **Zoom MS-60B** | 🔜 in testing, controls on | as the MS-50G | saving to the pedal |
@@ -113,7 +114,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 | **Valeton GP-200** | 🔜 in testing, controls on | read, patch change, knobs, effects on/off, AI chat | saving |
 | **Sonicake Pocket Master** | 🔜 in testing, controls on | sound in use, preset change, knobs, blocks on/off, AI chat | saving |
 | **Fractal FM3 · FM9 · Axe-Fx III** | 🔜 in testing, controls on | presets, scenes, blocks on/off, channels, knobs of Amp, Drive, Delay, Reverb and Compressor (in test), AI chat | other knobs, saving |
-| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔜 coming, read-only for now | recognition, reading patches, “Explain this patch” | commands to the pedal: unlocked for everyone when 2 users complete the **guided test** (Settings › 🧪) |
+| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔜 coming, read-only for now | recognition, reading patches, “Explain this patch” | commands to the pedal: unlocked for everyone when 2 users complete the **guided test** (Settings › 🧪) |
 | **🎛 Patch changes with MIDI commands only** | | | |
 | **Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · any MIDI pedal** | 🎛 MIDI commands | patch change for each song, MIDI controls | reading patches (not available over MIDI) |
 
@@ -344,6 +345,7 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 | **Zoom MS-50G · MS-70CDR** | 💎 provato su un pedale vero | lettura e backup, cambio patch, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI, **salvataggio nel pedale** (scrivi «salva») | — |
 | **Zoom B3** | 💎 provato su un pedale vero | lettura delle patch con i 3 effetti e i loro nomi, valori delle manopole come sul display, manopole, effetti accesi/spenti, aggiunta e cambio effetti, nome e livello della patch, chat AI, salvataggio nel pedale (scrivi «salva») | — |
 | **Zoom G6** (cavo USB o Bluetooth BTA-1) | 💎 provato su un pedale vero | lettura, cambio patch, manopole, effetti accesi/spenti, **aggiunta**, cambio, spostamento e **rimozione** di effetti, rinomina e **salvataggio** della patch nel pedale, sposta e svuota patch, nomi dei banchi, EQ di uscita, display, accordatore, looper e batteria dalla chat, anche in Bluetooth su Android e iPhone/iPad, chat AI | — |
+| **Zoom G11 · B6** (cavo USB o Bluetooth BTA-1) | ✅ supportati come il G6 (stessi comandi Zoom) | tutto quello che fa il G6; la patch intera si riscrive solo se il pedale mostra lo stesso formato del G6 (808 byte, CRC giusto) | — |
 | **Zoom MS-50G+** | 💎 provato su un pedale vero | lettura, accordatore, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI | salvataggio nel pedale |
 | **🔜 In arrivo: si collegano già e funzionano in prova, aiutaci a confermarli** | | | |
 | **Zoom MS-60B** | 🔜 in prova, comandi attivi | come l'MS-50G | salvataggio nel pedale |
@@ -355,7 +357,7 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 | **Valeton GP-200** | 🔜 in prova, comandi attivi | lettura, cambio patch, manopole, effetti accesi/spenti, chat AI | salvataggio |
 | **Sonicake Pocket Master** | 🔜 in prova, comandi attivi | suono in uso, cambio preset, manopole, blocchi accesi/spenti, chat AI | salvataggio |
 | **Fractal FM3 · FM9 · Axe-Fx III** | 🔜 in prova, comandi attivi | preset, scene, blocchi accesi/spenti, canali, manopole di Amp, Drive, Delay, Riverbero e Compressore (in prova), chat AI | altre manopole, salvataggio |
-| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · G11 · B6 · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔜 in arrivo, per ora solo lettura | riconoscimento, lettura delle patch, «Spiegami questa patch» | comandi al pedale: si sbloccano per tutti quando 2 utenti fanno la **prova guidata** (Impostazioni › 🧪) |
+| **Zoom MS-80IR+ · MS-200D+ · MS-90LP+ · G1on · G1Xon · B1on · B1Xon · G1X FOUR · B1 FOUR · B1X FOUR · G2 FOUR · G2X FOUR · B2 FOUR · G3n · G3Xn · G5n · B3n · Boss Katana MkI · NUX Mighty Lite BT MkII · Valeton GP-5** | 🔜 in arrivo, per ora solo lettura | riconoscimento, lettura delle patch, «Spiegami questa patch» | comandi al pedale: si sbloccano per tutti quando 2 utenti fanno la **prova guidata** (Impostazioni › 🧪) |
 | **🎛 Solo cambio patch con i comandi MIDI** | | | |
 | **Sonicake Matribox II · II Pro · NUX Mighty Plug Pro · Mighty Space · Line 6 HX Stomp · qualsiasi pedale MIDI** | 🎛 comandi MIDI | cambio patch per ogni brano, comandi MIDI | lettura delle patch (il pedale non la permette via MIDI) |
 

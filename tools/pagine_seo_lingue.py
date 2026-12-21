@@ -19,19 +19,19 @@ _EXTRA = {
     "es": dict(dia="probado por el desarrollador en un pedal real: funciona todo, guardado incluido", dia_b3="probado por el desarrollador en un pedal real",
                b3_read="todos los patches, con los 3 efectos y sus nombres", b3_sets="potenciómetros, interruptores y efectos en directo — también puede añadir o cambiar efectos",
                g6_sets="potenciómetros, interruptores y efectos; añade, cambia, mueve y quita efectos; renombra y guarda el patch en el pedal, mueve y vacía patches, nombres de bancos; EQ de salida, pantalla, afinador, looper y caja de ritmos desde el chat",
-               g6_status="probado por el desarrollador en un pedal real, con cable USB y Bluetooth (BTA-1) en Android e iPhone/iPad"),
+               g6s_status="mismos comandos que el G6: cable USB o Bluetooth (BTA-1), en Android, iPhone/iPad y ordenador", g6_status="probado por el desarrollador en un pedal real, con cable USB y Bluetooth (BTA-1) en Android e iPhone/iPad"),
     "fr": dict(dia="testé par le développeur sur une vraie pédale : tout fonctionne, sauvegarde comprise", dia_b3="testé par le développeur sur une vraie pédale",
                b3_read="tous les patchs, avec les 3 effets et leurs noms", b3_sets="potards, interrupteurs et effets en direct — il peut aussi ajouter ou remplacer des effets",
                g6_sets="potards, interrupteurs et effets ; ajoute, change, déplace et retire des effets ; renomme et enregistre le patch dans la pédale, déplace et vide des patchs, noms des banques ; EQ de sortie, écran, accordeur, looper et boîte à rythmes depuis le chat",
-               g6_status="testé par le développeur sur une vraie pédale, en câble USB et en Bluetooth (BTA-1) sur Android et iPhone/iPad"),
+               g6s_status="mêmes commandes que le G6 : câble USB ou Bluetooth (BTA-1), sur Android, iPhone/iPad et ordinateur", g6_status="testé par le développeur sur une vraie pédale, en câble USB et en Bluetooth (BTA-1) sur Android et iPhone/iPad"),
     "de": dict(dia="vom Entwickler am echten Pedal getestet: alles funktioniert, Speichern inklusive", dia_b3="vom Entwickler am echten Pedal getestet",
                b3_read="alle Patches, mit den 3 Effekten und ihren Namen", b3_sets="Regler, Schalter und Effekte live — kann auch Effekte hinzufügen oder tauschen",
                g6_sets="Regler, Schalter und Effekte; fügt Effekte hinzu, tauscht, verschiebt und entfernt sie; benennt den Patch um und speichert ihn im Pedal, verschiebt und leert Patches, Banknamen; Ausgangs-EQ, Display, Stimmgerät, Looper und Drumcomputer aus dem Chat",
-               g6_status="vom Entwickler am echten Pedal getestet, per USB-Kabel und Bluetooth (BTA-1) auf Android und iPhone/iPad"),
+               g6s_status="dieselben Befehle wie beim G6: USB-Kabel oder Bluetooth (BTA-1), auf Android, iPhone/iPad und Computer", g6_status="vom Entwickler am echten Pedal getestet, per USB-Kabel und Bluetooth (BTA-1) auf Android und iPhone/iPad"),
     "pt": dict(dia="testado pelo desenvolvedor em uma pedaleira real: tudo funciona, salvamento incluído", dia_b3="testado pelo desenvolvedor em uma pedaleira real",
                b3_read="todos os patches, com os 3 efeitos e seus nomes", b3_sets="knobs, chaves e efeitos ao vivo — também pode adicionar ou trocar efeitos",
                g6_sets="knobs, chaves e efeitos; adiciona, troca, move e remove efeitos; renomeia e salva o patch na pedaleira, move e esvazia patches, nomes dos bancos; EQ de saída, visor, afinador, looper e bateria pelo chat",
-               g6_status="testado pelo desenvolvedor em uma pedaleira real, com cabo USB e Bluetooth (BTA-1) no Android e iPhone/iPad"),
+               g6s_status="mesmos comandos do G6: cabo USB ou Bluetooth (BTA-1), no Android, iPhone/iPad e computador", g6_status="testado pelo desenvolvedor em uma pedaleira real, com cabo USB e Bluetooth (BTA-1) no Android e iPhone/iPad"),
 }
 
 CAP = {
@@ -63,11 +63,12 @@ for _l, _x in _EXTRA.items():
     _c["classic_t"] = dict(_c["classic_t"], status=f"💎 {_x['dia']}")
     _c["b3"] = dict(_c["classic"], read=f"✅ {_x['b3_read']}", sets=f"✅ {_x['b3_sets']}", status=f"💎 {_x['dia']}")
     _c["g6"] = dict(_c["plus"], tuner="✅", sets=f"✅ {_x['g6_sets']}", status=f"💎 {_x['g6_status']}")
+    _c["g6s"] = dict(_c["g6"], rec="✅", status=f"✅ {_x['g6s_status']}")      # (21/12/2026) G11 e B6 come il G6
     _c["plus_t"] = dict(_c["plus"], status=f"💎 {_x['dia_b3']}")      # (10/12/2026) MS-50G+ in mano a Francesco
 
 
 def _bk(all50, allp_every, first, inuse, midi):
-    return {"classic_t": all50, "classic": allp_every, "b3": allp_every, "g6": first, "plus": first, "plus_t": first, "four": first, "fourc": first, "g": first,
+    return {"classic_t": all50, "classic": allp_every, "b3": allp_every, "g6": first, "g6s": first, "plus": first, "plus_t": first, "four": first, "fourc": first, "g": first,
             "brand": inuse, "brand_m": inuse, "midi": midi}
 
 

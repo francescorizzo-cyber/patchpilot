@@ -25,7 +25,7 @@ PEDALS = [
     ("Zoom G2 FOUR", "four", False), ("Zoom G2X FOUR", "four", False), ("Zoom B2 FOUR", "four", True),
     ("Zoom G1 FOUR", "fourc", False), ("Zoom G1X FOUR", "fourc", False), ("Zoom B1 FOUR", "fourc", True), ("Zoom B1X FOUR", "fourc", True),
     ("Zoom G3n", "fourc", False), ("Zoom G3Xn", "fourc", False), ("Zoom G5n", "fourc", False), ("Zoom B3n", "fourc", True),
-    ("Zoom G6", "g6", False), ("Zoom G11", "g", False), ("Zoom B6", "g", True),
+    ("Zoom G6", "g6", False), ("Zoom G11", "g6s", False), ("Zoom B6", "g6s", True),   # (21/12/2026) G11 e B6 come il G6
     ("Boss Katana MkII", "brand", False), ("Boss GT-100", "brand", False), ("Boss GT-1000 / GT-1000CORE", "brand", False),
     ("Valeton GP-200", "brand", False), ("Boss Katana MkI", "brand_m", False), ("NUX Mighty Lite BT MkII", "brand_m", False),
     ("Line 6 HX Stomp", "midi", False),
@@ -47,6 +47,7 @@ CAP = {
         "classic_t": dict(rec="✅", read="✅ all 50 patches", backup="✅ all patches, at every connection", sets="✅ effects, switches and knobs in one go — it can also add or swap effects", tuner="—", status="💎 tried by the developer on a real pedal: it all works, saving included"),
         "b3": dict(rec="✅", read="✅ all patches, with the 3 effects and their names", backup="✅ all patches, at every connection", sets="✅ knobs, switches and effects live — it can also add or swap effects", tuner="—", status="💎 tried by the developer on a real pedal: it all works, saving included"),
         "g6": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects; adds, changes, moves and removes effects; renames and saves the patch in the pedal, moves and clears patches, bank names; output EQ, display, tuner, looper and drum machine from the chat", tuner="✅ type and calibration from the chat", status="💎 tried by the developer on a real pedal, with USB cable and Bluetooth (BTA-1) on Android and iPhone/iPad"),
+        "g6s": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects; adds, changes, moves and removes effects; renames and saves the patch in the pedal, moves and clears patches, bank names; output EQ, display, tuner, looper and drum machine from the chat", tuner="✅ type and calibration from the chat", status="✅ same commands as the G6: USB cable or Bluetooth (BTA-1), on Android, iPhone/iPad and computer"),
         "classic": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at every connection", sets="✅ effects, switches and knobs in one go — it can also add or swap effects", tuner="—", status="🧪 in test: works like the MS-50G, with a “send the log” button"),
         "plus": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects, one change at a time", tuner="✅", status="🧪 in test"),
         "plus_t": dict(rec="✅", read="✅ all patches", backup="✅ all patches, at first connection", sets="✅ knobs, switches and effects, one change at a time", tuner="✅", status="💎 tried by the developer on a real pedal"),
@@ -61,6 +62,7 @@ CAP = {
         "classic_t": dict(rec="✅", read="✅ tutte le 50 patch", backup="✅ tutte le patch, a ogni collegamento", sets="✅ effetti, interruttori e manopole in un colpo — può anche aggiungere o sostituire effetti", tuner="—", status="💎 provato dallo sviluppatore su un pedale vero: funziona tutto, salvataggio compreso"),
         "b3": dict(rec="✅", read="✅ tutte le patch, con i 3 effetti e i loro nomi", backup="✅ tutte le patch, a ogni collegamento", sets="✅ manopole, interruttori ed effetti dal vivo — può anche aggiungere o sostituire effetti", tuner="—", status="💎 provato dallo sviluppatore su un pedale vero: funziona tutto, salvataggio compreso"),
         "g6": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti; aggiunge, cambia, sposta e toglie effetti; rinomina e salva la patch nel pedale, sposta e svuota patch, nomi dei banchi; EQ di uscita, display, accordatore, looper e batteria dalla chat", tuner="✅ tipo e calibrazione dalla chat", status="💎 provato dallo sviluppatore su un pedale vero, col cavo USB e in Bluetooth (BTA-1) su Android e iPhone/iPad"),
+        "g6s": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti; aggiunge, cambia, sposta e toglie effetti; rinomina e salva la patch nel pedale, sposta e svuota patch, nomi dei banchi; EQ di uscita, display, accordatore, looper e batteria dalla chat", tuner="✅ tipo e calibrazione dalla chat", status="✅ stessi comandi del G6: cavo USB o Bluetooth (BTA-1), su Android, iPhone/iPad e computer"),
         "classic": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, a ogni collegamento", sets="✅ effetti, interruttori e manopole in un colpo — può anche aggiungere o sostituire effetti", tuner="—", status="🧪 in prova: funziona come l'MS-50G, con il pulsante «invia il registro»"),
         "plus": dict(rec="✅", read="✅ tutte le patch", backup="✅ tutte le patch, al primo collegamento", sets="✅ manopole, interruttori ed effetti, un cambio alla volta", tuner="✅", status="🧪 in prova"),
 
@@ -124,11 +126,11 @@ T = {
 }
 
 BACKUP_SENTENCE = {
-    "en": {"b3": "PedalChat reads all the patches and saves a backup at every connection", "g6": "PedalChat reads all the patches and saves a backup at the first connection", "classic_t": "PedalChat reads all 50 patches and saves a backup at every connection", "classic": "PedalChat reads all the patches and saves a backup at every connection",
+    "en": {"b3": "PedalChat reads all the patches and saves a backup at every connection", "g6": "PedalChat reads all the patches and saves a backup at the first connection", "g6s": "PedalChat reads all the patches and saves a backup at the first connection", "classic_t": "PedalChat reads all 50 patches and saves a backup at every connection", "classic": "PedalChat reads all the patches and saves a backup at every connection",
            "plus": "At the first connection PedalChat reads all the patches and saves a backup", "plus_t": "At the first connection PedalChat reads all the patches and saves a backup", "four": "At the first connection PedalChat reads all the patches and saves a backup",
            "fourc": "At the first connection PedalChat reads all the patches and saves a backup", "g": "At the first connection PedalChat reads all the patches and saves a backup",
            "brand": "PedalChat saves the patch in use before changing it", "brand_m": "PedalChat saves the patch in use before changing it", "midi": "This pedal only receives patch changes, so there is nothing to back up"},
-    "it": {"b3": "PedalChat legge tutte le patch e salva il backup a ogni collegamento", "g6": "PedalChat legge tutte le patch e salva il backup al primo collegamento", "classic_t": "PedalChat legge tutte le 50 patch e salva il backup a ogni collegamento", "classic": "PedalChat legge tutte le patch e salva il backup a ogni collegamento",
+    "it": {"b3": "PedalChat legge tutte le patch e salva il backup a ogni collegamento", "g6": "PedalChat legge tutte le patch e salva il backup al primo collegamento", "g6s": "PedalChat legge tutte le patch e salva il backup al primo collegamento", "classic_t": "PedalChat legge tutte le 50 patch e salva il backup a ogni collegamento", "classic": "PedalChat legge tutte le patch e salva il backup a ogni collegamento",
            "plus": "Al primo collegamento PedalChat legge tutte le patch e salva il backup", "plus_t": "Al primo collegamento PedalChat legge tutte le patch e salva il backup", "four": "Al primo collegamento PedalChat legge tutte le patch e salva il backup",
            "fourc": "Al primo collegamento PedalChat legge tutte le patch e salva il backup", "g": "Al primo collegamento PedalChat legge tutte le patch e salva il backup",
            "brand": "PedalChat salva la patch in uso prima di cambiarla", "brand_m": "PedalChat salva la patch in uso prima di cambiarla", "midi": "Questo pedale riceve solo i cambi patch, quindi non c'è niente da salvare"},
@@ -260,22 +262,22 @@ def pedal_page(lang, name, kind, bass):
 # (11/12/2026, Francesco: «questa tabella falla carina») Pagina dei pedali a schede per famiglia, come la home:
 # per ogni famiglia cosa fa PedalChat e i pedali come pastiglie (💎 provato su un pedale vero, 🧪 in prova, 🎛 MIDI).
 FAMILIES = [
-    ("classic", ["classic_t", "classic", "b3"]), ("plus", ["plus_t", "plus"]), ("g", ["g6", "g"]),
+    ("classic", ["classic_t", "classic", "b3"]), ("plus", ["plus_t", "plus"]), ("g", ["g6", "g6s", "g"]),
     ("fourc", ["fourc"]), ("four", ["four"]), ("boss", None), ("other", None), ("midi", ["midi"]),
 ]
 FAM_NAME = {
     "en": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Any MIDI pedal",
-               legend="<strong>💎</strong> tried by the developer on a real pedal · <strong>🧪</strong> in test: it already connects and works · <strong>🎛</strong> patch change via MIDI", tried="tried", intest="in test", pick="Tap your pedal to see everything it does."),
+               legend="<strong>💎</strong> tried by the developer on a real pedal · <strong>✅</strong> supported · <strong>🧪</strong> in test: it already connects and works · <strong>🎛</strong> patch change via MIDI", tried="tried", intest="in test", pick="Tap your pedal to see everything it does."),
     "it": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Qualsiasi pedale MIDI",
-               legend="<strong>💎</strong> provato dallo sviluppatore su un pedale vero · <strong>🧪</strong> in prova: si collega già e funziona · <strong>🎛</strong> cambio patch via MIDI", tried="provati", intest="in prova", pick="Tocca il tuo pedale per vedere tutto quello che fa."),
+               legend="<strong>💎</strong> provato dallo sviluppatore su un pedale vero · <strong>✅</strong> supportato · <strong>🧪</strong> in prova: si collega già e funziona · <strong>🎛</strong> cambio patch via MIDI", tried="provati", intest="in prova", pick="Tocca il tuo pedale per vedere tutto quello che fa."),
     "es": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Cualquier pedal MIDI",
-               legend="<strong>💎</strong> probado por el desarrollador en un pedal real · <strong>🧪</strong> en prueba: ya se conecta y funciona · <strong>🎛</strong> cambio de patch por MIDI", tried="probados", intest="en prueba", pick="Toca tu pedal para ver todo lo que hace."),
+               legend="<strong>💎</strong> probado por el desarrollador en un pedal real · <strong>✅</strong> compatible · <strong>🧪</strong> en prueba: ya se conecta y funciona · <strong>🎛</strong> cambio de patch por MIDI", tried="probados", intest="en prueba", pick="Toca tu pedal para ver todo lo que hace."),
     "fr": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Toute pédale MIDI",
-               legend="<strong>💎</strong> testé par le développeur sur une vraie pédale · <strong>🧪</strong> en test : se connecte déjà et fonctionne · <strong>🎛</strong> changement de patch en MIDI", tried="testées", intest="en test", pick="Touche ta pédale pour voir tout ce qu'il fait."),
+               legend="<strong>💎</strong> testé par le développeur sur une vraie pédale · <strong>✅</strong> compatible · <strong>🧪</strong> en test : se connecte déjà et fonctionne · <strong>🎛</strong> changement de patch en MIDI", tried="testées", intest="en test", pick="Touche ta pédale pour voir tout ce qu'il fait."),
     "de": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Jedes MIDI-Pedal",
-               legend="<strong>💎</strong> vom Entwickler an einem echten Pedal getestet · <strong>🧪</strong> im Test: verbindet sich schon und funktioniert · <strong>🎛</strong> Patchwechsel per MIDI", tried="getestet", intest="im Test", pick="Tippe auf dein Pedal, um alles zu sehen, was es kann."),
+               legend="<strong>💎</strong> vom Entwickler an einem echten Pedal getestet · <strong>✅</strong> unterstützt · <strong>🧪</strong> im Test: verbindet sich schon und funktioniert · <strong>🎛</strong> Patchwechsel per MIDI", tried="getestet", intest="im Test", pick="Tippe auf dein Pedal, um alles zu sehen, was es kann."),
     "pt": dict(classic="Zoom MultiStomp · G1on · G3 · B3", plus="Zoom MultiStomp +", g="Zoom G6 · G11 · B6", fourc="Zoom G1 FOUR · G3n · G5n · B3n", four="Zoom G2 FOUR · B2 FOUR", boss="Boss", other="Valeton · NUX", midi="Qualquer pedal MIDI",
-               legend="<strong>💎</strong> testado pelo desenvolvedor num pedal real · <strong>🧪</strong> em teste: já liga e funciona · <strong>🎛</strong> troca de patch por MIDI", tried="testados", intest="em teste", pick="Toque no seu pedal para ver tudo o que ele faz."),
+               legend="<strong>💎</strong> testado pelo desenvolvedor num pedal real · <strong>✅</strong> compatível · <strong>🧪</strong> em teste: já liga e funciona · <strong>🎛</strong> troca de patch por MIDI", tried="testados", intest="em teste", pick="Toque no seu pedal para ver tudo o que ele faz."),
 }
 LIST_CSS = ("<style>.chips a{font-size:14px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);color:var(--text);text-decoration:none;white-space:nowrap}"
             ".chips a.cD{border-color:#2fd3c0;background:#2fd3c024;font-weight:700}.chips a.cV{border-color:#45b86e88}.chips a.cU{border-color:#ffb54788}"
@@ -307,6 +309,7 @@ def list_page(lang):
             st = CAP[lang][kind]["status"]
             if kind == "midi": cls, ic = "cU", "🎛"
             elif st.startswith("💎"): cls, ic = "cD", "💎"; tried += 1
+            elif st.startswith("✅"): cls, ic = "cD", "✅"
             else: cls, ic = "cV", "🧪"
             chips.append(f'<a class="{cls}" href="{url}{slug(n)}/">{ic} {E(short(n).replace("Zoom ", "").replace("Boss ", "").replace("Valeton ", "").replace("NUX ", ""))}</a>')
         what = CAP[lang][peds[0][1]]["sets"]
