@@ -18,20 +18,20 @@ def _cap(all50, allp, every, first, inuse, one, sets_classic, sets_change, sets_
 _EXTRA = {
     "es": dict(dia="probado por el desarrollador en un pedal real: funciona todo, guardado incluido", dia_b3="probado por el desarrollador en un pedal real",
                b3_read="todos los patches, con los 3 efectos y sus nombres", b3_sets="potenciómetros, interruptores y efectos en directo — también puede añadir o cambiar efectos",
-               g6_sets="potenciómetros, interruptores y efectos; añade, cambia y quita efectos, también a mano (reescribe el patch guardado tras tu confirmación)",
-               g6_status="probado por el desarrollador en un pedal real (cable USB); Bluetooth BTA-1 en el ordenador aún en prueba"),
+               g6_sets="potenciómetros, interruptores y efectos; añade, cambia, mueve y quita efectos; renombra y guarda el patch en el pedal, mueve y vacía patches, nombres de bancos; EQ de salida, pantalla, afinador, looper y caja de ritmos desde el chat",
+               g6_status="probado por el desarrollador en un pedal real, con cable USB y Bluetooth (BTA-1) en Android e iPhone/iPad"),
     "fr": dict(dia="testé par le développeur sur une vraie pédale : tout fonctionne, sauvegarde comprise", dia_b3="testé par le développeur sur une vraie pédale",
                b3_read="tous les patchs, avec les 3 effets et leurs noms", b3_sets="potards, interrupteurs et effets en direct — il peut aussi ajouter ou remplacer des effets",
-               g6_sets="potards, interrupteurs et effets ; ajoute, change et retire des effets, aussi à la main (réécrit le patch enregistré après ta confirmation)",
-               g6_status="testé par le développeur sur une vraie pédale (câble USB) ; Bluetooth BTA-1 sur ordinateur encore en test"),
+               g6_sets="potards, interrupteurs et effets ; ajoute, change, déplace et retire des effets ; renomme et enregistre le patch dans la pédale, déplace et vide des patchs, noms des banques ; EQ de sortie, écran, accordeur, looper et boîte à rythmes depuis le chat",
+               g6_status="testé par le développeur sur une vraie pédale, en câble USB et en Bluetooth (BTA-1) sur Android et iPhone/iPad"),
     "de": dict(dia="vom Entwickler am echten Pedal getestet: alles funktioniert, Speichern inklusive", dia_b3="vom Entwickler am echten Pedal getestet",
                b3_read="alle Patches, mit den 3 Effekten und ihren Namen", b3_sets="Regler, Schalter und Effekte live — kann auch Effekte hinzufügen oder tauschen",
-               g6_sets="Regler, Schalter und Effekte; fügt Effekte hinzu, tauscht und entfernt sie, auch von Hand (schreibt den gespeicherten Patch nach deiner Bestätigung neu)",
-               g6_status="vom Entwickler am echten Pedal getestet (USB-Kabel); Bluetooth BTA-1 am Computer noch im Test"),
+               g6_sets="Regler, Schalter und Effekte; fügt Effekte hinzu, tauscht, verschiebt und entfernt sie; benennt den Patch um und speichert ihn im Pedal, verschiebt und leert Patches, Banknamen; Ausgangs-EQ, Display, Stimmgerät, Looper und Drumcomputer aus dem Chat",
+               g6_status="vom Entwickler am echten Pedal getestet, per USB-Kabel und Bluetooth (BTA-1) auf Android und iPhone/iPad"),
     "pt": dict(dia="testado pelo desenvolvedor em uma pedaleira real: tudo funciona, salvamento incluído", dia_b3="testado pelo desenvolvedor em uma pedaleira real",
                b3_read="todos os patches, com os 3 efeitos e seus nomes", b3_sets="knobs, chaves e efeitos ao vivo — também pode adicionar ou trocar efeitos",
-               g6_sets="knobs, chaves e efeitos; adiciona, troca e remove efeitos, também à mão (reescreve o patch salvo após a sua confirmação)",
-               g6_status="testado pelo desenvolvedor em uma pedaleira real (cabo USB); Bluetooth BTA-1 no computador ainda em teste"),
+               g6_sets="knobs, chaves e efeitos; adiciona, troca, move e remove efeitos; renomeia e salva o patch na pedaleira, move e esvazia patches, nomes dos bancos; EQ de saída, visor, afinador, looper e bateria pelo chat",
+               g6_status="testado pelo desenvolvedor em uma pedaleira real, com cabo USB e Bluetooth (BTA-1) no Android e iPhone/iPad"),
 }
 
 CAP = {
@@ -62,7 +62,7 @@ for _l, _x in _EXTRA.items():
     _c = CAP[_l]
     _c["classic_t"] = dict(_c["classic_t"], status=f"💎 {_x['dia']}")
     _c["b3"] = dict(_c["classic"], read=f"✅ {_x['b3_read']}", sets=f"✅ {_x['b3_sets']}", status=f"💎 {_x['dia']}")
-    _c["g6"] = dict(_c["plus"], tuner="—", sets=f"✅ {_x['g6_sets']}", status=f"💎 {_x['g6_status']}")
+    _c["g6"] = dict(_c["plus"], tuner="✅", sets=f"✅ {_x['g6_sets']}", status=f"💎 {_x['g6_status']}")
     _c["plus_t"] = dict(_c["plus"], status=f"💎 {_x['dia_b3']}")      # (10/12/2026) MS-50G+ in mano a Francesco
 
 

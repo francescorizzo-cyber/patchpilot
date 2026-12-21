@@ -101,7 +101,7 @@ Then you play: **setlist, stage mode and songs that follow the tempo** tell you 
 | **💎 Tested on a real pedal** | | | |
 | **Zoom MS-50G · MS-70CDR** | 💎 tried on a real pedal | read and backup, patch change, knobs, effects on/off, add and change effects, AI chat, **save to the pedal** (type “save”) | — |
 | **Zoom B3** | 💎 tried on a real pedal | reads patches with their 3 effects and names, knob values as on the display, knobs, effects on/off, add and change effects, patch name and level, AI chat, save to the pedal (type “save”) | — |
-| **Zoom G6** (USB cable) | 💎 tested on a real pedal | read, patch change, knobs, effects on/off, **add**, change and **remove** effects, also by hand (new effects go into empty BYPASS blocks first; rewrites the saved patch after you confirm, max 9 blocks and 100% load), patch change also from the G6 footswitches, AI chat | saving knob changes from the chat; Bluetooth BTA-1 on a computer still in test |
+| **Zoom G6** (USB cable or Bluetooth BTA-1) | 💎 tested on a real pedal | read, patch change, knobs, effects on/off, **add**, change, move and **remove** effects, rename and **save** the patch in the pedal, move and clear patches, bank names, output EQ, display, tuner, looper and drum machine from the chat, also over Bluetooth on Android and iPhone/iPad, AI chat | — |
 | **Zoom MS-50G+** | 💎 tested on a real pedal | read, tuner, knobs, effects on/off, add and change effects, AI chat | saving to the pedal |
 | **🔜 Coming: they already connect and work in testing — help us confirm them** | | | |
 | **Zoom MS-60B** | 🔜 in testing, controls on | as the MS-50G | saving to the pedal |
@@ -343,7 +343,7 @@ Poi suoni: **scaletta, modalità palco e brani che seguono il tempo** ti dicono 
 | **💎 Provati su un pedale vero** | | | |
 | **Zoom MS-50G · MS-70CDR** | 💎 provato su un pedale vero | lettura e backup, cambio patch, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI, **salvataggio nel pedale** (scrivi «salva») | — |
 | **Zoom B3** | 💎 provato su un pedale vero | lettura delle patch con i 3 effetti e i loro nomi, valori delle manopole come sul display, manopole, effetti accesi/spenti, aggiunta e cambio effetti, nome e livello della patch, chat AI, salvataggio nel pedale (scrivi «salva») | — |
-| **Zoom G6** (cavo USB) | 💎 provato su un pedale vero | lettura, cambio patch, manopole, effetti accesi/spenti, **aggiunta**, cambio e **rimozione** di effetti, anche a mano (gli effetti nuovi vanno prima nei blocchi vuoti BYPASS; riscrive la patch salvata dopo la tua conferma, massimo 9 blocchi e 100% di carico), cambio patch anche dai pedali del G6, chat AI | salvare le manopole girate dalla chat; Bluetooth BTA-1 sul computer ancora in prova |
+| **Zoom G6** (cavo USB o Bluetooth BTA-1) | 💎 provato su un pedale vero | lettura, cambio patch, manopole, effetti accesi/spenti, **aggiunta**, cambio, spostamento e **rimozione** di effetti, rinomina e **salvataggio** della patch nel pedale, sposta e svuota patch, nomi dei banchi, EQ di uscita, display, accordatore, looper e batteria dalla chat, anche in Bluetooth su Android e iPhone/iPad, chat AI | — |
 | **Zoom MS-50G+** | 💎 provato su un pedale vero | lettura, accordatore, manopole, effetti accesi/spenti, aggiunta e cambio effetti, chat AI | salvataggio nel pedale |
 | **🔜 In arrivo: si collegano già e funzionano in prova, aiutaci a confermarli** | | | |
 | **Zoom MS-60B** | 🔜 in prova, comandi attivi | come l'MS-50G | salvataggio nel pedale |
