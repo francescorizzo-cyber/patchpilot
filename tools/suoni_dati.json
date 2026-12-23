@@ -1,0 +1,546 @@
+[
+ {
+  "name": "Gilmour",
+  "it": "Alla Gilmour: overdrive cremoso, delay lungo e riverbero ampio.",
+  "ex": {
+   "it": "alla Gilmour",
+   "en": "like Gilmour",
+   "es": "como Gilmour",
+   "fr": "façon Gilmour",
+   "de": "wie Gilmour",
+   "pt": "estilo Gilmour"
+  },
+  "en": "Like Gilmour: creamy overdrive, long delay and wide reverb.",
+  "es": "Como Gilmour: overdrive cremoso, delay largo y reverb amplia.",
+  "fr": "Façon Gilmour : overdrive crémeux, delay long et reverb ample.",
+  "de": "Wie Gilmour: cremiger Overdrive, langes Delay und weiter Hall.",
+  "pt": "Estilo Gilmour: overdrive cremoso, delay longo e reverb ampla."
+ },
+ {
+  "name": "Hendrix",
+  "it": "Alla Hendrix: fuzz deciso, medi avanti e, se c'è, il wah.",
+  "ex": {
+   "it": "alla Hendrix",
+   "en": "like Hendrix",
+   "es": "como Hendrix",
+   "fr": "façon Hendrix",
+   "de": "wie Hendrix",
+   "pt": "estilo Hendrix"
+  },
+  "en": "Like Hendrix: strong fuzz, mids forward and the wah, if there is one.",
+  "es": "Como Hendrix: fuzz potente, medios delante y, si hay, el wah.",
+  "fr": "Façon Hendrix : fuzz franc, médiums en avant et, s'il y en a un, le wah.",
+  "de": "Wie Hendrix: kräftiger Fuzz, Mitten vorn und, falls vorhanden, das Wah.",
+  "pt": "Estilo Hendrix: fuzz forte, médios à frente e, se houver, o wah."
+ },
+ {
+  "name": "Slash",
+  "it": "Alla Slash: crunch caldo e saturo, tanti medi.",
+  "ex": {
+   "it": "alla Slash",
+   "en": "like Slash",
+   "es": "como Slash",
+   "fr": "façon Slash",
+   "de": "wie Slash",
+   "pt": "estilo Slash"
+  },
+  "en": "Like Slash: warm, saturated crunch, lots of mids.",
+  "es": "Como Slash: crunch cálido y saturado, muchos medios.",
+  "fr": "Façon Slash : crunch chaud et saturé, beaucoup de médiums.",
+  "de": "Wie Slash: warmer, satter Crunch, viele Mitten.",
+  "pt": "Estilo Slash: crunch quente e saturado, muitos médios."
+ },
+ {
+  "name": "The Edge",
+  "it": "Alla The Edge: poco gain, brillante e delay ritmico in ottavi puntati.",
+  "ex": {
+   "it": "alla The Edge",
+   "en": "like The Edge",
+   "es": "como The Edge",
+   "fr": "façon The Edge",
+   "de": "wie The Edge",
+   "pt": "estilo The Edge"
+  },
+  "en": "Like The Edge: little gain, bright, rhythmic dotted-eighth delay.",
+  "es": "Como The Edge: poco gain, brillante y delay rítmico en corcheas con puntillo.",
+  "fr": "Façon The Edge : peu de gain, brillant et delay rythmique en croches pointées.",
+  "de": "Wie The Edge: wenig Gain, hell, rhythmisches Delay in punktierten Achteln.",
+  "pt": "Estilo The Edge: pouco gain, brilhante e delay rítmico em colcheias pontuadas."
+ },
+ {
+  "name": "SRV",
+  "it": "Alla SRV: overdrive con tanti medi, grosso e un filo di riverbero.",
+  "ex": {
+   "it": "alla SRV",
+   "en": "like SRV",
+   "es": "como SRV",
+   "fr": "façon SRV",
+   "de": "wie SRV",
+   "pt": "estilo SRV"
+  },
+  "en": "Like SRV: overdrive with lots of mids, big, a touch of reverb.",
+  "es": "Como SRV: overdrive con muchos medios, gordo y un toque de reverb.",
+  "fr": "Façon SRV : overdrive avec beaucoup de médiums, gros et une touche de reverb.",
+  "de": "Wie SRV: Overdrive mit vielen Mitten, fett, ein Hauch Hall.",
+  "pt": "Estilo SRV: overdrive com muitos médios, encorpado e um toque de reverb."
+ },
+ {
+  "name": "Santana",
+  "it": "Alla Santana: lead caldo e cantato, tanto sustain.",
+  "ex": {
+   "it": "alla Santana",
+   "en": "like Santana",
+   "es": "como Santana",
+   "fr": "façon Santana",
+   "de": "wie Santana",
+   "pt": "estilo Santana"
+  },
+  "en": "Like Santana: warm singing lead, lots of sustain.",
+  "es": "Como Santana: lead cálido y cantarín, mucho sustain.",
+  "fr": "Façon Santana : lead chaud et chantant, beaucoup de sustain.",
+  "de": "Wie Santana: warmer, singender Lead, viel Sustain.",
+  "pt": "Estilo Santana: lead quente e cantado, muito sustain."
+ },
+ {
+  "name": "Brian May",
+  "it": "Alla Brian May: crunch con medi molto presenti, un po' di delay.",
+  "ex": {
+   "it": "alla Brian May",
+   "en": "like Brian May",
+   "es": "como Brian May",
+   "fr": "façon Brian May",
+   "de": "wie Brian May",
+   "pt": "estilo Brian May"
+  },
+  "en": "Like Brian May: crunch with very present mids, a bit of delay.",
+  "es": "Como Brian May: crunch con medios muy presentes, algo de delay.",
+  "fr": "Façon Brian May : crunch aux médiums très présents, un peu de delay.",
+  "de": "Wie Brian May: Crunch mit sehr präsenten Mitten, etwas Delay.",
+  "pt": "Estilo Brian May: crunch com médios bem presentes, um pouco de delay."
+ },
+ {
+  "name": "Knopfler",
+  "it": "Alla Knopfler: quasi pulito, compresso e definito.",
+  "ex": {
+   "it": "alla Knopfler",
+   "en": "like Knopfler",
+   "es": "como Knopfler",
+   "fr": "façon Knopfler",
+   "de": "wie Knopfler",
+   "pt": "estilo Knopfler"
+  },
+  "en": "Like Knopfler: almost clean, compressed and defined.",
+  "es": "Como Knopfler: casi limpio, comprimido y definido.",
+  "fr": "Façon Knopfler : presque clair, compressé et précis.",
+  "de": "Wie Knopfler: fast clean, komprimiert und klar.",
+  "pt": "Estilo Knopfler: quase limpo, comprimido e definido."
+ },
+ {
+  "name": "Clapton",
+  "it": "Alla Clapton: overdrive caldo e morbido, alti arrotondati.",
+  "ex": {
+   "it": "alla Clapton",
+   "en": "like Clapton",
+   "es": "como Clapton",
+   "fr": "façon Clapton",
+   "de": "wie Clapton",
+   "pt": "estilo Clapton"
+  },
+  "en": "Like Clapton: warm, smooth overdrive, rounded treble.",
+  "es": "Como Clapton: overdrive cálido y suave, agudos redondeados.",
+  "fr": "Façon Clapton : overdrive chaud et doux, aigus arrondis.",
+  "de": "Wie Clapton: warmer, weicher Overdrive, runde Höhen.",
+  "pt": "Estilo Clapton: overdrive quente e suave, agudos arredondados."
+ },
+ {
+  "name": "Van Halen",
+  "it": "Alla Van Halen: high gain «brown sound», un filo di modulazione.",
+  "ex": {
+   "it": "alla Van Halen",
+   "en": "like Van Halen",
+   "es": "como Van Halen",
+   "fr": "façon Van Halen",
+   "de": "wie Van Halen",
+   "pt": "estilo Van Halen"
+  },
+  "en": "Like Van Halen: high-gain “brown sound”, a touch of modulation.",
+  "es": "Como Van Halen: high gain «brown sound», un toque de modulación.",
+  "fr": "Façon Van Halen : high gain « brown sound », une touche de modulation.",
+  "de": "Wie Van Halen: High Gain „Brown Sound“, ein Hauch Modulation.",
+  "pt": "Estilo Van Halen: high gain «brown sound», um toque de modulação."
+ },
+ {
+  "name": "Metallica",
+  "it": "Alla Metallica: tanto gain, medi molto scavati, bassi pieni.",
+  "ex": {
+   "it": "alla Metallica",
+   "en": "like Metallica",
+   "es": "como Metallica",
+   "fr": "façon Metallica",
+   "de": "wie Metallica",
+   "pt": "estilo Metallica"
+  },
+  "en": "Like Metallica: lots of gain, deeply scooped mids, full bass.",
+  "es": "Como Metallica: mucho gain, medios muy recortados, graves llenos.",
+  "fr": "Façon Metallica : beaucoup de gain, médiums très creusés, basses pleines.",
+  "de": "Wie Metallica: viel Gain, stark ausgehöhlte Mitten, volle Bässe.",
+  "pt": "Estilo Metallica: muito gain, médios bem cavados, graves cheios."
+ },
+ {
+  "name": "Nirvana",
+  "it": "Alla Nirvana: distorsione grezza, medi giù, un po' di chorus.",
+  "ex": {
+   "it": "alla Nirvana",
+   "en": "like Nirvana",
+   "es": "como Nirvana",
+   "fr": "façon Nirvana",
+   "de": "wie Nirvana",
+   "pt": "estilo Nirvana"
+  },
+  "en": "Like Nirvana: raw distortion, mids down, a bit of chorus.",
+  "es": "Como Nirvana: distorsión cruda, medios abajo, algo de chorus.",
+  "fr": "Façon Nirvana : distorsion brute, médiums en bas, un peu de chorus.",
+  "de": "Wie Nirvana: rohe Verzerrung, Mitten runter, etwas Chorus.",
+  "pt": "Estilo Nirvana: distorção crua, médios em baixo, um pouco de chorus."
+ },
+ {
+  "name": "Frusciante",
+  "it": "Alla Frusciante: pulito brillante e un po' di modulazione.",
+  "ex": {
+   "it": "alla Frusciante",
+   "en": "like Frusciante",
+   "es": "como Frusciante",
+   "fr": "façon Frusciante",
+   "de": "wie Frusciante",
+   "pt": "estilo Frusciante"
+  },
+  "en": "Like Frusciante: bright clean and a bit of modulation.",
+  "es": "Como Frusciante: limpio brillante y algo de modulación.",
+  "fr": "Façon Frusciante : clair brillant et un peu de modulation.",
+  "de": "Wie Frusciante: heller Clean-Sound und etwas Modulation.",
+  "pt": "Estilo Frusciante: limpo brilhante e um pouco de modulação."
+ },
+ {
+  "name": "Jimmy Page",
+  "it": "Alla Jimmy Page: crunch rock vintage, medi presenti.",
+  "ex": {
+   "it": "alla Jimmy Page",
+   "en": "like Jimmy Page",
+   "es": "como Jimmy Page",
+   "fr": "façon Jimmy Page",
+   "de": "wie Jimmy Page",
+   "pt": "estilo Jimmy Page"
+  },
+  "en": "Like Jimmy Page: vintage rock crunch, present mids.",
+  "es": "Como Jimmy Page: crunch de rock vintage, medios presentes.",
+  "fr": "Façon Jimmy Page : crunch rock vintage, médiums présents.",
+  "de": "Wie Jimmy Page: Vintage-Rock-Crunch, präsente Mitten.",
+  "pt": "Estilo Jimmy Page: crunch de rock vintage, médios presentes."
+ },
+ {
+  "name": "AC/DC",
+  "it": "Alla AC/DC: crunch asciutto e potente, poco riverbero.",
+  "ex": {
+   "it": "alla AC/DC",
+   "en": "like AC/DC",
+   "es": "como AC/DC",
+   "fr": "façon AC/DC",
+   "de": "wie AC/DC",
+   "pt": "estilo AC/DC"
+  },
+  "en": "Like AC/DC: dry, powerful crunch, little reverb.",
+  "es": "Como AC/DC: crunch seco y potente, poca reverb.",
+  "fr": "Façon AC/DC : crunch sec et puissant, peu de reverb.",
+  "de": "Wie AC/DC: trockener, kräftiger Crunch, wenig Hall.",
+  "pt": "Estilo AC/DC: crunch seco e potente, pouca reverb."
+ },
+ {
+  "name": "John Mayer",
+  "it": "Alla John Mayer: blues leggero, compresso, un filo di riverbero.",
+  "ex": {
+   "it": "alla John Mayer",
+   "en": "like John Mayer",
+   "es": "como John Mayer",
+   "fr": "façon John Mayer",
+   "de": "wie John Mayer",
+   "pt": "estilo John Mayer"
+  },
+  "en": "Like John Mayer: light blues, compressed, a touch of reverb.",
+  "es": "Como John Mayer: blues ligero, comprimido, un toque de reverb.",
+  "fr": "Façon John Mayer : blues léger, compressé, une touche de reverb.",
+  "de": "Wie John Mayer: leichter Blues, komprimiert, ein Hauch Hall.",
+  "pt": "Estilo John Mayer: blues leve, comprimido, um toque de reverb."
+ },
+ {
+  "name": "Gary Moore",
+  "it": "Alla Gary Moore: lead caldo e saturo, tanto sustain e un po' di delay.",
+  "ex": {
+   "it": "alla Gary Moore",
+   "en": "like Gary Moore",
+   "es": "como Gary Moore",
+   "fr": "façon Gary Moore",
+   "de": "wie Gary Moore",
+   "pt": "estilo Gary Moore"
+  },
+  "en": "Like Gary Moore: warm, saturated lead, lots of sustain and a little delay.",
+  "es": "Como Gary Moore: lead cálido y saturado, mucho sustain y algo de delay.",
+  "fr": "Façon Gary Moore : lead chaud et saturé, beaucoup de sustain et un peu de delay.",
+  "de": "Wie Gary Moore: warmer, gesättigter Lead, viel Sustain und etwas Delay.",
+  "pt": "Estilo Gary Moore: lead quente e saturado, muito sustain e um pouco de delay."
+ },
+ {
+  "name": "B.B. King",
+  "it": "Alla B.B. King: quasi pulito, caldo e cantato, un filo di riverbero.",
+  "ex": {
+   "it": "alla B.B. King",
+   "en": "like B.B. King",
+   "es": "como B.B. King",
+   "fr": "façon B.B. King",
+   "de": "wie B.B. King",
+   "pt": "estilo B.B. King"
+  },
+  "en": "Like B.B. King: almost clean, warm and singing, a touch of reverb.",
+  "es": "Como B.B. King: casi limpio, cálido y cantarín, un toque de reverb.",
+  "fr": "Façon B.B. King : presque clair, chaud et chantant, une touche de reverb.",
+  "de": "Wie B.B. King: fast clean, warm und singend, ein Hauch Hall.",
+  "pt": "Estilo B.B. King: quase limpo, quente e cantado, um toque de reverb."
+ },
+ {
+  "name": "Malmsteen",
+  "it": "Alla Malmsteen: distorsione vintage piena di medi, delay leggero.",
+  "ex": {
+   "it": "alla Malmsteen",
+   "en": "like Malmsteen",
+   "es": "como Malmsteen",
+   "fr": "façon Malmsteen",
+   "de": "wie Malmsteen",
+   "pt": "estilo Malmsteen"
+  },
+  "en": "Like Malmsteen: vintage distortion full of mids, light delay.",
+  "es": "Como Malmsteen: distorsión vintage llena de medios, delay ligero.",
+  "fr": "Façon Malmsteen : distorsion vintage pleine de médiums, delay léger.",
+  "de": "Wie Malmsteen: Vintage-Verzerrung voller Mitten, leichtes Delay.",
+  "pt": "Estilo Malmsteen: distorção vintage cheia de médios, delay leve."
+ },
+ {
+  "name": "Satriani",
+  "it": "Alla Satriani: lead liscio e saturo, delay e riverbero morbidi.",
+  "ex": {
+   "it": "alla Satriani",
+   "en": "like Satriani",
+   "es": "como Satriani",
+   "fr": "façon Satriani",
+   "de": "wie Satriani",
+   "pt": "estilo Satriani"
+  },
+  "en": "Like Satriani: smooth, saturated lead, soft delay and reverb.",
+  "es": "Como Satriani: lead suave y saturado, delay y reverb suaves.",
+  "fr": "Façon Satriani : lead lisse et saturé, delay et reverb doux.",
+  "de": "Wie Satriani: weicher, gesättigter Lead, sanftes Delay und Hall.",
+  "pt": "Estilo Satriani: lead suave e saturado, delay e reverb macios."
+ },
+ {
+  "name": "Steve Vai",
+  "it": "Alla Steve Vai: lead brillante e saturo, delay e riverbero ampi.",
+  "ex": {
+   "it": "alla Steve Vai",
+   "en": "like Steve Vai",
+   "es": "como Steve Vai",
+   "fr": "façon Steve Vai",
+   "de": "wie Steve Vai",
+   "pt": "estilo Steve Vai"
+  },
+  "en": "Like Steve Vai: bright, saturated lead, wide delay and reverb.",
+  "es": "Como Steve Vai: lead brillante y saturado, delay y reverb amplios.",
+  "fr": "Façon Steve Vai : lead brillant et saturé, delay et reverb amples.",
+  "de": "Wie Steve Vai: brillanter, gesättigter Lead, weites Delay und Hall.",
+  "pt": "Estilo Steve Vai: lead brilhante e saturado, delay e reverb amplos."
+ },
+ {
+  "name": "Black Sabbath",
+  "it": "Alla Black Sabbath: distorsione scura e pesante, medi avanti.",
+  "ex": {
+   "it": "alla Black Sabbath",
+   "en": "like Black Sabbath",
+   "es": "como Black Sabbath",
+   "fr": "façon Black Sabbath",
+   "de": "wie Black Sabbath",
+   "pt": "estilo Black Sabbath"
+  },
+  "en": "Like Black Sabbath: dark, heavy distortion, mids forward.",
+  "es": "Como Black Sabbath: distorsión oscura y pesada, medios al frente.",
+  "fr": "Façon Black Sabbath : distorsion sombre et lourde, médiums en avant.",
+  "de": "Wie Black Sabbath: dunkle, schwere Verzerrung, Mitten nach vorn.",
+  "pt": "Estilo Black Sabbath: distorção escura e pesada, médios à frente."
+ },
+ {
+  "name": "Deep Purple",
+  "it": "Alla Deep Purple: crunch rock anni '70, medi e alti presenti.",
+  "ex": {
+   "it": "alla Deep Purple",
+   "en": "like Deep Purple",
+   "es": "como Deep Purple",
+   "fr": "façon Deep Purple",
+   "de": "wie Deep Purple",
+   "pt": "estilo Deep Purple"
+  },
+  "en": "Like Deep Purple: '70s rock crunch, present mids and highs.",
+  "es": "Como Deep Purple: crunch rock de los 70, medios y agudos presentes.",
+  "fr": "Façon Deep Purple : crunch rock années 70, médiums et aigus présents.",
+  "de": "Wie Deep Purple: 70er-Rock-Crunch, präsente Mitten und Höhen.",
+  "pt": "Estilo Deep Purple: crunch rock anos 70, médios e agudos presentes."
+ },
+ {
+  "name": "Pantera",
+  "it": "Alla Pantera: high gain tagliente, medi scavati, noise gate.",
+  "ex": {
+   "it": "alla Pantera",
+   "en": "like Pantera",
+   "es": "como Pantera",
+   "fr": "façon Pantera",
+   "de": "wie Pantera",
+   "pt": "estilo Pantera"
+  },
+  "en": "Like Pantera: cutting high gain, scooped mids, noise gate.",
+  "es": "Como Pantera: high gain cortante, medios recortados, noise gate.",
+  "fr": "Façon Pantera : high gain tranchant, médiums creusés, noise gate.",
+  "de": "Wie Pantera: schneidender High Gain, ausgehöhlte Mitten, Noise Gate.",
+  "pt": "Estilo Pantera: high gain cortante, médios cavados, noise gate."
+ },
+ {
+  "name": "Tom Morello",
+  "it": "Alla Tom Morello: crunch secco e medioso, pronto per wah ed effetti.",
+  "ex": {
+   "it": "alla Tom Morello",
+   "en": "like Tom Morello",
+   "es": "como Tom Morello",
+   "fr": "façon Tom Morello",
+   "de": "wie Tom Morello",
+   "pt": "estilo Tom Morello"
+  },
+  "en": "Like Tom Morello: dry, mid-heavy crunch, ready for wah and effects.",
+  "es": "Como Tom Morello: crunch seco y con medios, listo para wah y efectos.",
+  "fr": "Façon Tom Morello : crunch sec et médium, prêt pour le wah et les effets.",
+  "de": "Wie Tom Morello: trockener, mittiger Crunch, bereit für Wah und Effekte.",
+  "pt": "Estilo Tom Morello: crunch seco e com médios, pronto para wah e efeitos."
+ },
+ {
+  "name": "Muse",
+  "it": "Alla Muse: fuzz grosso e moderno, bassi pieni.",
+  "ex": {
+   "it": "alla Muse",
+   "en": "like Muse",
+   "es": "como Muse",
+   "fr": "façon Muse",
+   "de": "wie Muse",
+   "pt": "estilo Muse"
+  },
+  "en": "Like Muse: big, modern fuzz, full lows.",
+  "es": "Como Muse: fuzz grande y moderno, graves llenos.",
+  "fr": "Façon Muse : fuzz gros et moderne, basses pleines.",
+  "de": "Wie Muse: fetter, moderner Fuzz, volle Bässe.",
+  "pt": "Estilo Muse: fuzz grande e moderno, graves cheios."
+ },
+ {
+  "name": "Green Day",
+  "it": "Alla Green Day: distorsione punk diretta, poco riverbero.",
+  "ex": {
+   "it": "alla Green Day",
+   "en": "like Green Day",
+   "es": "como Green Day",
+   "fr": "façon Green Day",
+   "de": "wie Green Day",
+   "pt": "estilo Green Day"
+  },
+  "en": "Like Green Day: straight punk distortion, little reverb.",
+  "es": "Como Green Day: distorsión punk directa, poca reverb.",
+  "fr": "Façon Green Day : distorsion punk directe, peu de reverb.",
+  "de": "Wie Green Day: direkte Punk-Verzerrung, wenig Hall.",
+  "pt": "Estilo Green Day: distorção punk direta, pouca reverb."
+ },
+ {
+  "name": "Arctic Monkeys",
+  "it": "Alla Arctic Monkeys: crunch secco e brillante, poco riverbero.",
+  "ex": {
+   "it": "alla Arctic Monkeys",
+   "en": "like Arctic Monkeys",
+   "es": "como Arctic Monkeys",
+   "fr": "façon Arctic Monkeys",
+   "de": "wie Arctic Monkeys",
+   "pt": "estilo Arctic Monkeys"
+  },
+  "en": "Like Arctic Monkeys: dry, bright crunch, little reverb.",
+  "es": "Como Arctic Monkeys: crunch seco y brillante, poca reverb.",
+  "fr": "Façon Arctic Monkeys : crunch sec et brillant, peu de reverb.",
+  "de": "Wie Arctic Monkeys: trockener, heller Crunch, wenig Hall.",
+  "pt": "Estilo Arctic Monkeys: crunch seco e brilhante, pouca reverb."
+ },
+ {
+  "name": "Oasis",
+  "it": "Alla Oasis: distorsione britpop piena, un po' di riverbero.",
+  "ex": {
+   "it": "alla Oasis",
+   "en": "like Oasis",
+   "es": "como Oasis",
+   "fr": "façon Oasis",
+   "de": "wie Oasis",
+   "pt": "estilo Oasis"
+  },
+  "en": "Like Oasis: full britpop distortion, some reverb.",
+  "es": "Como Oasis: distorsión britpop llena, algo de reverb.",
+  "fr": "Façon Oasis : distorsion britpop pleine, un peu de reverb.",
+  "de": "Wie Oasis: volle Britpop-Verzerrung, etwas Hall.",
+  "pt": "Estilo Oasis: distorção britpop cheia, um pouco de reverb."
+ },
+ {
+  "name": "Pino Daniele",
+  "it": "Alla Pino Daniele: pulito caldo e compresso, un velo di chorus.",
+  "ex": {
+   "it": "alla Pino Daniele",
+   "en": "like Pino Daniele",
+   "es": "como Pino Daniele",
+   "fr": "façon Pino Daniele",
+   "de": "wie Pino Daniele",
+   "pt": "estilo Pino Daniele"
+  },
+  "en": "Like Pino Daniele: warm, compressed clean, a hint of chorus.",
+  "es": "Como Pino Daniele: limpio cálido y comprimido, un toque de chorus.",
+  "fr": "Façon Pino Daniele : clair chaud et compressé, une pointe de chorus.",
+  "de": "Wie Pino Daniele: warmer, komprimierter Clean, ein Hauch Chorus.",
+  "pt": "Estilo Pino Daniele: limpo quente e comprimido, um toque de chorus."
+ },
+ {
+  "name": "Ligabue",
+  "it": "Alla Ligabue: rock crunch deciso, medi presenti.",
+  "ex": {
+   "it": "alla Ligabue",
+   "en": "like Ligabue",
+   "es": "como Ligabue",
+   "fr": "façon Ligabue",
+   "de": "wie Ligabue",
+   "pt": "estilo Ligabue"
+  },
+  "en": "Like Ligabue: solid rock crunch, present mids.",
+  "es": "Como Ligabue: crunch rock decidido, medios presentes.",
+  "fr": "Façon Ligabue : crunch rock affirmé, médiums présents.",
+  "de": "Wie Ligabue: kräftiger Rock-Crunch, präsente Mitten.",
+  "pt": "Estilo Ligabue: crunch rock decidido, médios presentes."
+ },
+ {
+  "name": "Måneskin",
+  "it": "Alla Måneskin: rock saturo e grintoso, bassi pieni.",
+  "ex": {
+   "it": "alla Måneskin",
+   "en": "like Måneskin",
+   "es": "como Måneskin",
+   "fr": "façon Måneskin",
+   "de": "wie Måneskin",
+   "pt": "estilo Måneskin"
+  },
+  "en": "Like Måneskin: saturated, gritty rock, full lows.",
+  "es": "Como Måneskin: rock saturado y con garra, graves llenos.",
+  "fr": "Façon Måneskin : rock saturé et rageur, basses pleines.",
+  "de": "Wie Måneskin: gesättigter, rauer Rock, volle Bässe.",
+  "pt": "Estilo Måneskin: rock saturado e com garra, graves cheios."
+ }
+]

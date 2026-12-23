@@ -185,7 +185,13 @@ def head(lang, title, desc, url, alternates, ld):
 def nav(t, other_url, other_label):
     return (f'<nav><div class="in"><img src="{SITE}img/icona.png" width="30" height="30" alt=""><b>PEDALCHAT</b>'
             f'<a href="{t["home"]}">{"Home"}</a><a href="{t["list_url"]}">{t["list_h1"]}</a>'
+            f'<a href="{SUONI.get(t.get("lang"), SUONI["en"])[0]}">{SUONI.get(t.get("lang"), SUONI["en"])[1]}</a>'
             f'<a href="{t["home"]}#senza-ai">{"AI"}</a><span class="sp"></span><a href="{other_url}">{other_label}</a></div></nav>\n')
+
+
+# (23/12/2026) Link alle pagine «Suona come…» nella barra in alto
+SUONI = {"en": (SITE + "sounds/", "Play like…"), "it": (SITE + "it/suoni/", "Suona come…"), "es": (SITE + "es/sonidos/", "Suena como…"),
+         "fr": (SITE + "fr/sons/", "Joue comme…"), "de": (SITE + "de/sounds/", "Spiel wie…"), "pt": (SITE + "pt/timbres/", "Toque como…")}
 
 
 # Offri un caffè (24/11/2026)
@@ -435,5 +441,7 @@ if __name__ == "__main__":
         urls.append(list_page(lang))
         urls += [pedal_page(lang, n, k, b) for n, k, b in PEDALS]
     urls += [SITE + "libreria/", SITE + "it/libreria/", SITE + "privacy.html"]
+    import pagine_suoni                      # (23/12/2026) pagine «Suona come…»
+    urls += pagine_suoni.all_pages()
     sitemap(urls)
     print(len(urls), "pagine nella sitemap")
