@@ -4,7 +4,7 @@
 
 ## Italiano
 
-PedalChat è sviluppata da Francesco Rizzo (autofonic.mixer@gmail.com).
+PedalChat è sviluppata da ericiusdevelop (autofonic.mixer@gmail.com).
 
 PedalChat **non raccoglie dati personali, non li vende e non li condivide per pubblicità**. Non richiede account, non contiene pubblicità e non usa strumenti di analisi. Usa Internet **solo** per le funzioni dell'assistente AI, e solo quando le usi tu.
 
@@ -23,7 +23,7 @@ Domande: autofonic.mixer@gmail.com
 
 ## English
 
-PedalChat is developed by Francesco Rizzo (autofonic.mixer@gmail.com).
+PedalChat is developed by ericiusdevelop (autofonic.mixer@gmail.com).
 
 PedalChat **does not collect personal data, does not sell it and does not share it for advertising**. It requires no account, contains no ads and uses no analytics. It uses the internet **only** for the AI assistant functions, and only when you use them.
 

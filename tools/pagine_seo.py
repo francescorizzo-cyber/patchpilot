@@ -205,7 +205,7 @@ def foot(t):
             f'<a href="{SITE}">English</a> · <a href="{SITE}it/">Italiano</a> · <a href="{SITE}es/">Español</a> · <a href="{SITE}fr/">Français</a> · '
             f'<a href="{SITE}de/">Deutsch</a> · <a href="{SITE}pt/">Português</a> · <a href="{SITE}nl/">Nederlands</a> · <a href="{SITE}pl/">Polski</a> · '
             f'<a href="{SITE}sv/">Svenska</a> · <a href="{SITE}da/">Dansk</a> · <a href="{SITE}hr/">Hrvatski</a> · <a href="{SITE}sl/">Slovenščina</a> · <a href="{SITE}ja/">日本語</a></p>'
-            f'<p>{t["indep"]}<br>Made by Francesco Rizzo.</p></footer>\n</main>\n</body>\n</html>\n')
+            f'<p>{t["indep"]}<br>Made by ericiusdevelop.</p></footer>\n</main>\n</body>\n</html>\n')
 
 
 def app_ld(t, url, name_extra):
@@ -213,7 +213,7 @@ def app_ld(t, url, name_extra):
             "operatingSystem": "Android, Windows, macOS, Linux", "applicationCategory": "MultimediaApplication",
             "applicationSubCategory": f"{name_extra} editor and AI tone assistant",
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-            "downloadUrl": RELEASES, "author": {"@type": "Person", "name": "Francesco Rizzo"},
+            "downloadUrl": RELEASES, "author": {"@type": "Person", "name": "ericiusdevelop"},
             "inLanguage": ["en", "it", "es", "fr", "de", "pt", "nl", "pl", "sv", "da", "sl", "hr", "ja"]}
 
 

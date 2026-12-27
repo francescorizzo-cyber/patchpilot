@@ -152,7 +152,7 @@ L["en"] = dict(
          ("How much does it cost?", "Download is free. From 0.9.1: 7 days with everything on, then PedalChat only recognizes the pedal: to control it you need the full version. The full version is €4.99, once per device."),
          ("Is PedalChat made by Zoom?", "No. PedalChat is an independent project, not affiliated with Zoom, Boss/Roland, Valeton, NUX or Line 6.")],
     foot=(f"<a href=\"{GH}\">Project page and downloads on GitHub</a> · <a href=\"{GH}/blob/main/PRIVACY.md\">Privacy</a> · <a href=\"{GH}/issues/new/choose\">Report a problem</a> · Contact: <a href=\"mailto:{MAIL}\">{MAIL}</a>",
-          "PedalChat is an independent project, not affiliated with ZOOM Corporation, Boss/Roland, Valeton, NUX or Line 6. Brand and model names are trademarks of their owners.<br>Made by Francesco Rizzo."),
+          "PedalChat is an independent project, not affiliated with ZOOM Corporation, Boss/Roland, Valeton, NUX or Line 6. Brand and model names are trademarks of their owners.<br>Made by ericiusdevelop."),
 )
 
 L["it"] = dict(
@@ -281,7 +281,7 @@ L["it"] = dict(
          ("Quanto costa?", "Il download è gratis. Dalla 0.9.1: 7 giorni con tutto acceso, poi PedalChat riconosce soltanto il pedale: per comandarlo serve la versione completa. La versione completa costa 4,99 €, una volta per dispositivo."),
          ("PedalChat è fatto da Zoom?", "No. PedalChat è un progetto indipendente, non affiliato a Zoom, Boss/Roland, Valeton, NUX o Line 6.")],
     foot=(f"<a href=\"{GH}\">Pagina del progetto e download su GitHub</a> · <a href=\"{GH}/blob/main/PRIVACY.md\">Privacy</a> · <a href=\"{GH}/issues/new/choose\">Segnala un problema</a> · Contatti: <a href=\"mailto:{MAIL}\">{MAIL}</a>",
-          "PedalChat è un progetto indipendente, non affiliato a ZOOM Corporation, Boss/Roland, Valeton, NUX o Line 6. I nomi di marche e modelli sono marchi dei rispettivi proprietari.<br>Realizzato da Francesco Rizzo."),
+          "PedalChat è un progetto indipendente, non affiliato a ZOOM Corporation, Boss/Roland, Valeton, NUX o Line 6. I nomi di marche e modelli sono marchi dei rispettivi proprietari.<br>Realizzato da ericiusdevelop."),
 )
 
 ID = {"en": dict(how="how", feat="features", ped="pedals", scr="screens"), "it": dict(how="come", feat="funzioni", ped="pedali", scr="schermate")}
@@ -299,7 +299,7 @@ def page(lang):
            "applicationSubCategory": "Guitar multi-effects pedal editor with AI tone assistant",
            "description": d["desc"], "image": BASE + d["og"], "downloadUrl": GH + "/releases/latest",
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free download; full version 4.99 EUR one-time per device"},
-           "author": {"@type": "Person", "name": "Francesco Rizzo"}, "softwareVersion": "0.9.0", "url": d["url"],
+           "author": {"@type": "Person", "name": "ericiusdevelop"}, "softwareVersion": "0.9.0", "url": d["url"],
            "inLanguage": ["en", "it", "fr", "es", "de", "pt", "sv", "da", "sl", "hr"],
            "featureList": [strip(t) for _, items in d["groups"] for _, t, _ in items],
            "screenshot": [BASE + s[0] for s in d["shots"]]}
